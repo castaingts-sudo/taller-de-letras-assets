@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@137e781/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f074c73/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_roller.glb",
@@ -798,7 +798,7 @@
    "ok": false
   },
   "6a849b8df9dccd922e392622": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#b4b7bb:0.3",
    "r": [
@@ -1006,25 +1006,25 @@
    "ok": false
   },
   "6a849b8df9dccd922e3925f9": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#8a2233:0.34",
    "ok": false
   },
   "6a849b8df9dccd922e3925f7": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#1c5a86:0.3",
    "ok": false
   },
   "6a849b8df9dccd922e3925f6": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#5e7d55:0.34",
    "ok": false
   },
   "6a849b8df9dccd922e3925f5": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#0a87a3:0.34",
    "ok": false
@@ -1084,7 +1084,7 @@
    "ok": false
   },
   "6a849b8df9dccd922e3925eb": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#b5a642:0.34",
    "ok": false
@@ -1122,43 +1122,43 @@
    "ok": false
   },
   "6a849b8df9dccd922e3925e6": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#5b7fa6:0.34",
    "ok": false
   },
   "6a849b8df9dccd922e3925e5": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#c0c0c0:0.34",
    "ok": false
   },
   "6a849b8df9dccd922e3925e4": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#b76e79:0.34",
    "ok": false
   },
   "6a849b8df9dccd922e3925e3": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#b9bbbd:0.34",
    "ok": false
   },
   "6a849b8df9dccd922e3925e2": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#7e1f25:0.34",
    "ok": false
   },
   "6a849b8df9dccd922e3925e1": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#1a1a1a:0.34",
    "ok": false
   },
   "6a849b8df9dccd922e3925e0": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
    "t": "metal:#3b3e42:0.34",
    "ok": false
