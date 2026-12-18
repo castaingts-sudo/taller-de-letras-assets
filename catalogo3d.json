@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@6d7b294/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a26c255/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_roller.glb",
@@ -144,97 +144,97 @@
   "6afbceab9916ea11a21168e6": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#2a2a2a",
+   "t": "metal:#2a2a2a:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168e5": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#9cc8e8",
+   "t": "metal:#9cc8e8:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168e4": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#9cc8e8",
+   "t": "metal:#9cc8e8:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168e3": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#eef1f3",
+   "t": "metal:#eef1f3:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168e2": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#eef1f3",
+   "t": "metal:#eef1f3:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168e1": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#c0282d",
+   "t": "metal:#c0282d:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168e0": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#c0282d",
+   "t": "metal:#c0282d:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168df": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#2a55b0",
+   "t": "metal:#2a55b0:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168de": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#2a55b0",
+   "t": "metal:#2a55b0:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168dd": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#3f9e5a",
+   "t": "metal:#3f9e5a:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168dc": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#7a3e9d",
+   "t": "metal:#b9a3d6:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168db": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#f07a26",
+   "t": "metal:#f07a26:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168da": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#f07a26",
+   "t": "metal:#f07a26:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168d9": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#f2a1b8",
+   "t": "metal:#f2a1b8:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168d8": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#111111",
+   "t": "metal:#111111:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168d7": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "#111111",
+   "t": "metal:#111111:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168d6": {
@@ -266,13 +266,13 @@
   "6ac0595a9b00a05607510afc": {
    "m": "modelos/pelikan_toledo.glb",
    "p": "Pelikan",
-   "t": "metal:#b6ada0:0.34",
+   "t": "metal:#c9cbce:0.3",
    "ok": false
   },
   "6abe7215232d60c4dab074ed": {
    "m": "modelos/pelikan_toledo.glb",
    "p": "Pelikan",
-   "t": "metal:#b6ada0:0.34",
+   "t": "metal:#c9cbce:0.3",
    "ok": false
   },
   "6a9b43f57b6bebb22e2117d8": {
@@ -893,6 +893,10 @@
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
    "t": "#1a1a1a",
+   "r": [
+    "renders_tienda/6a849b8df9dccd922e392615-cerrada.webp",
+    "renders_tienda/6a849b8df9dccd922e392615-abierta.webp"
+   ],
    "ok": false
   },
   "6a849b8df9dccd922e392614": {
@@ -923,6 +927,10 @@
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
    "t": "#4e6b58",
+   "r": [
+    "renders_tienda/6a849b8df9dccd922e392609-cerrada.webp",
+    "renders_tienda/6a849b8df9dccd922e392609-abierta.webp"
+   ],
    "ok": false
   },
   "6a849b8df9dccd922e392608": {
