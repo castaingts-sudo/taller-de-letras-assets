@@ -21,7 +21,7 @@ for pid in ids:
     if not e: print('NO_EN_CATALOGO', pid, file=log, flush=True); continue
     obj = e['p'] == 'Objeto'
     nombres = ('frente', 'tres_cuartos') if obj else ('cerrada', 'capuchon', 'abierta', 'plumin')
-    if all(os.path.exists(f'{R}/renders_tienda/{pid}-{k}.webp') for k in nombres): continue
+    if all(os.path.exists(f'{R}/{SAL}/{pid}-{k}.webp') for k in nombres): continue
     t0 = time.time(); glb = f'{R}/{e["m"]}'; base = f'{tmp}/{pid}'
     if obj:
         xj = '-'
