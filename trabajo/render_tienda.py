@@ -92,6 +92,42 @@ EXT = '.webp' if WEBP else '.png'
 sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'None'
 
 cap = objs.get('cap')
+# --blend <ruta>: en vez de renderizar, cada toma queda congelada como un cuadro (1, 2, 3...) de una .blend
+# autocontenida que la cola de Macs renderiza sin scripts (vigilante: -b --disable-autoexec -a)
+BLEND = a[a.index('--blend') + 1] if '--blend' in a else None
+TOMAS = []
+def toma(nombre):
+    if not BLEND:
+        sc.render.filepath = OUTB + '-' + nombre + EXT; bpy.ops.render.render(write_still=True); return
+    bpy.context.view_layer.update(); k = len(TOMAS) + 1; dups = []
+    for o in [o for o in bpy.data.objects if o.type == 'MESH' and o is not floor and not o.hide_render and not o.name.startswith('v')]:
+        d = bpy.data.objects.new(f'v{k}_{o.name}', o.data); sc.collection.objects.link(d); d.matrix_world = o.matrix_world.copy()
+        dups.append(d)
+    cd = cam_d.copy(); co = bpy.data.objects.new(f'v{k}_cam', cd); sc.collection.objects.link(co); co.matrix_world = cam.matrix_world.copy()
+    m = sc.timeline_markers.new(nombre, frame=k); m.camera = co
+    TOMAS.append((nombre, dups))
+def cerrar_blend():
+    if not BLEND: return
+    n = len(TOMAS)
+    for o in bpy.data.objects:
+        if o.type == 'MESH' and o is not floor and not o.name.startswith('v'):
+            o.hide_render = True; o.hide_viewport = True
+    for k, (nombre, dups) in enumerate(TOMAS, 1):
+        for d in dups:
+            for f in range(1, n + 1):
+                d.hide_render = (f != k); d.keyframe_insert('hide_render', frame=f)
+            if d.animation_data and d.animation_data.action:
+                for fc in getattr(d.animation_data.action, 'fcurves', []):
+                    for kp in fc.keyframe_points: kp.interpolation = 'CONSTANT'
+    sc.frame_start = 1; sc.frame_end = n; sc.frame_set(1); sc.camera = TOMAS and sc.timeline_markers[0].camera or cam
+    sc.render.use_persistent_data = False
+    try:
+        bpy.ops.file.pack_all()
+    except Exception as e:
+        print('PACK', e)
+    bpy.ops.wm.save_as_mainfile(filepath=BLEND, compress=True)
+    open(BLEND + '.tomas', 'w').write('\n'.join(t[0] for t in TOMAS))
+    print('BLEND_OK', BLEND, n)
 PHI = math.radians(52)   # pluma en diagonal: plumín abajo-izquierda
 
 def pose(abierta):
@@ -172,14 +208,14 @@ if SOLO == 'marca':
     sc.render.filepath = OUTB + '-marca' + EXT; bpy.ops.render.render(write_still=True)
     print('RENDER_OK', OUTB); raise SystemExit
 if SOLO in (None, 'cerrada'):
-    sc.render.filepath = OUTB + '-cerrada' + EXT; bpy.ops.render.render(write_still=True)
+    toma('cerrada')
 if SOLO in (None, 'capuchon') and cap:
     # punta del capuchón (lado contrario al plumín) con clip/aro
     vs = [o.matrix_world @ v.co for o in con_hijos(cap) for v in o.data.vertices]
     nb = objs.get('nib'); lo_n, hi_n = bbox([nb]) if nb else bbox(pieces); pn = (lo_n + hi_n) / 2
     far = max(vs, key=lambda v: (v - pn).length); dirv = (far - pn).normalized()
     macro(con_hijos(cap), 60, far - dirv * 22)
-    sc.render.filepath = OUTB + '-capuchon' + EXT; bpy.ops.render.render(write_still=True)
+    toma('capuchon')
     encuadrar()
 if SOLO in (None, 'abierta', 'plumin') and cap:
     # quitar el capuchón y ponerlo al lado, paralelo
@@ -200,11 +236,12 @@ if SOLO in (None, 'abierta', 'plumin') and cap:
     bpy.context.view_layer.update()
     encuadrar()
     if SOLO in (None, 'abierta'):
-        sc.render.filepath = OUTB + '-abierta' + EXT; bpy.ops.render.render(write_still=True)
+        toma('abierta')
     nib = objs.get('nib')
     if nib and SOLO in (None, 'plumin'):
         cap.hide_render = True
         for h in cap.children_recursive: h.hide_render = True
         macro(con_hijos(nib) + ([objs['section']] if 'section' in objs else []), 48)
-        sc.render.filepath = OUTB + '-plumin' + EXT; bpy.ops.render.render(write_still=True)
+        toma('plumin')
+cerrar_blend()
 print('RENDER_OK', OUTB)

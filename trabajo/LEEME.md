@@ -18,3 +18,7 @@ Scripts: `render_tienda.py` (plumas), `render_objeto.py` (tintas/accesorios), `r
 
 ## Nota 18-dic
 La M1 no arrancó: la Studio toma sus 21 piezas (m1.txt). Si la M3 ya empezó con la versión de 2 vistas, haga git pull y relance: completará capuchon y plumin.
+
+## Nota 18-dic (noche): M3 → trabajo/m3c.txt
+Las listas m1/m3/m3b tenían familias que todavía no pasan la revisión (Skeleton, Antique, Pocket, Travia, Cambridge…).
+La M3 deja m3.txt y corre `python3 trabajo/render_lista.py trabajo/m3c.txt --samples 48` (7 Izumo + 8 Plaisir, ya revisadas en forma y color). Primero `git pull`.
