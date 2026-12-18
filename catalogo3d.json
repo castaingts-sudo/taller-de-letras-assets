@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a26c255/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@db33964/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_roller.glb",
@@ -803,7 +803,9 @@
    "t": "metal:#b4b7bb:0.3",
    "r": [
     "renders_tienda/6a849b8df9dccd922e392622-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e392622-abierta.webp"
+    "renders_tienda/6a849b8df9dccd922e392622-abierta.webp",
+    "renders_tienda/6a849b8df9dccd922e392622-capuchon.webp",
+    "renders_tienda/6a849b8df9dccd922e392622-plumin.webp"
    ],
    "ok": false
   },
@@ -1676,6 +1678,14 @@
    "m": "modelos/laban_greek_50.glb",
    "p": "Objeto",
    "t": "#6b4a2b",
+   "ok": false
+  },
+  "6afbd1aa9cd5d9708fe46cac": {
+   "m": "modelos/laban_taroko.glb",
+   "p": "Laban",
+   "x": {
+    "cuerpo": "texturas/laban_taroko/laban_taroko_fountain_pen_gr.webp"
+   },
    "ok": false
   }
  }
