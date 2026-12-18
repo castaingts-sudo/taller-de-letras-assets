@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5867f666a7fa74aae0c7c87a18f20997d1de586/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@00ae714c83d2ed90dd4e102e4c2a1c9356b2817b/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -7,7 +7,13 @@
    "x": {
     "cuerpo": "texturas/laban_mirage/laban_midnight_mirage_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbd1aa9cd5d9708fe46cb0-cerrada.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46cb0-abierta.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46cb0-capuchon.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46cb0-plumin.webp"
+   ],
+   "ok": true
   },
   "6afbd1aa9cd5d9708fe46caf": {
    "m": "modelos/laban_mirage_roller.glb",
@@ -15,7 +21,13 @@
    "x": {
     "cuerpo": "texturas/laban_mirage/laban_blue_mirage_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbd1aa9cd5d9708fe46caf-cerrada.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46caf-abierta.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46caf-capuchon.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46caf-plumin.webp"
+   ],
+   "ok": true
   },
   "6afbd1aa9cd5d9708fe46cae": {
    "m": "modelos/laban_mirage_roller.glb",
@@ -23,7 +35,13 @@
    "x": {
     "cuerpo": "texturas/laban_mirage/laban_desert_mirage_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbd1aa9cd5d9708fe46cae-cerrada.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46cae-abierta.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46cae-capuchon.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46cae-plumin.webp"
+   ],
+   "ok": true
   },
   "6afbd1aa9cd5d9708fe46cad": {
    "m": "modelos/laban_mirage_negra.glb",
@@ -31,7 +49,13 @@
    "x": {
     "cuerpo": "texturas/laban_mirage/laban_midnight_mirage_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbd1aa9cd5d9708fe46cad-cerrada.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46cad-abierta.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46cad-capuchon.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46cad-plumin.webp"
+   ],
+   "ok": true
   },
   "6afbd1aa9cd5d9708fe46cab": {
    "m": "modelos/laban_gloria_roller.glb",
@@ -73,13 +97,25 @@
    "m": "modelos/laban_oceana.glb",
    "p": "Laban",
    "t": "metal:#d4a85a:0.22",
-   "ok": false
+   "r": [
+    "renders_tienda/6afbd1aa9cd5d9708fe46ca8-cerrada.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46ca8-abierta.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46ca8-capuchon.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46ca8-plumin.webp"
+   ],
+   "ok": true
   },
   "6afbd1aa9cd5d9708fe46ca7": {
    "m": "modelos/laban_oceana.glb",
    "p": "Laban",
    "t": "metal:#c8c9cc:0.2",
-   "ok": false
+   "r": [
+    "renders_tienda/6afbd1aa9cd5d9708fe46ca7-cerrada.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46ca7-abierta.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46ca7-capuchon.webp",
+    "renders_tienda/6afbd1aa9cd5d9708fe46ca7-plumin.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168f3": {
    "m": "modelos/platinum_biso.glb",
@@ -397,7 +433,13 @@
    "x": {
     "cuerpo": "texturas/laban_mirage/laban_desert_mirage_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6ac1c1112c68e2d4209da2a2-cerrada.webp",
+    "renders_tienda/6ac1c1112c68e2d4209da2a2-abierta.webp",
+    "renders_tienda/6ac1c1112c68e2d4209da2a2-capuchon.webp",
+    "renders_tienda/6ac1c1112c68e2d4209da2a2-plumin.webp"
+   ],
+   "ok": true
   },
   "6ac0595a9b00a05607510afc": {
    "m": "modelos/pelikan_toledo.glb",
@@ -479,7 +521,13 @@
    "x": {
     "cuerpo": "texturas/laban_estaciones/laban_sun_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a850383c81e846e91471af5-cerrada.webp",
+    "renders_tienda/6a850383c81e846e91471af5-abierta.webp",
+    "renders_tienda/6a850383c81e846e91471af5-capuchon.webp",
+    "renders_tienda/6a850383c81e846e91471af5-plumin.webp"
+   ],
+   "ok": true
   },
   "6a850376972350c59be55770": {
    "m": "modelos/laban_skeleton.glb",
@@ -525,7 +573,7 @@
     "renders_tienda/6a850335e4dcccd7a69678d9-capuchon.webp",
     "renders_tienda/6a850335e4dcccd7a69678d9-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a85032636e2017d90eae961": {
    "m": "modelos/laban_estaciones.glb",
@@ -665,7 +713,7 @@
     "renders_tienda/6a8502a8df5adfa042c699d1-capuchon.webp",
     "renders_tienda/6a8502a8df5adfa042c699d1-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a85029a144331f436f3787f": {
    "m": "modelos/laban_antique_ii.glb",
@@ -896,9 +944,12 @@
     "cuerpo": "texturas/laban_estaciones/laban_lagoon_fountain_pen.webp"
    },
    "r": [
-    "renders_tienda/6a8501adffefa79c329e3c71-cerrada.webp"
+    "renders_tienda/6a8501adffefa79c329e3c71-cerrada.webp",
+    "renders_tienda/6a8501adffefa79c329e3c71-abierta.webp",
+    "renders_tienda/6a8501adffefa79c329e3c71-capuchon.webp",
+    "renders_tienda/6a8501adffefa79c329e3c71-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a85019e85782572224bc984": {
    "m": "modelos/platinum_izumo.glb",
@@ -912,7 +963,13 @@
    "m": "modelos/laban_gloria.glb",
    "p": "Laban",
    "t": "#1d3b50",
-   "ok": false
+   "r": [
+    "renders_tienda/6a85018f36e2017d90eae27c-cerrada.webp",
+    "renders_tienda/6a85018f36e2017d90eae27c-abierta.webp",
+    "renders_tienda/6a85018f36e2017d90eae27c-capuchon.webp",
+    "renders_tienda/6a85018f36e2017d90eae27c-plumin.webp"
+   ],
+   "ok": true
   },
   "6a8501807157c1505f7cf7e8": {
    "m": "modelos/laban_gloria.glb",
@@ -932,19 +989,37 @@
    "x": {
     "cuerpo": "texturas/laban_estaciones/laban_ginkgo_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a85016f9723f207b0e40de3-cerrada.webp",
+    "renders_tienda/6a85016f9723f207b0e40de3-abierta.webp",
+    "renders_tienda/6a85016f9723f207b0e40de3-capuchon.webp",
+    "renders_tienda/6a85016f9723f207b0e40de3-plumin.webp"
+   ],
+   "ok": true
   },
   "6a8501624b597d03b93da981": {
    "m": "modelos/laban_galileo_marfil.glb",
    "p": "Laban",
    "t": "metal:#c8907e:0.25",
-   "ok": false
+   "r": [
+    "renders_tienda/6a8501624b597d03b93da981-cerrada.webp",
+    "renders_tienda/6a8501624b597d03b93da981-abierta.webp",
+    "renders_tienda/6a8501624b597d03b93da981-capuchon.webp",
+    "renders_tienda/6a8501624b597d03b93da981-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85014c70f122da033354ea": {
    "m": "modelos/laban_galileo.glb",
    "p": "Laban",
    "t": "metal:#c8c9cc:0.22",
-   "ok": false
+   "r": [
+    "renders_tienda/6a85014c70f122da033354ea-cerrada.webp",
+    "renders_tienda/6a85014c70f122da033354ea-abierta.webp",
+    "renders_tienda/6a85014c70f122da033354ea-capuchon.webp",
+    "renders_tienda/6a85014c70f122da033354ea-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85013d4b6d5d0819203cbb": {
    "m": "modelos/laban_estaciones.glb",
@@ -952,7 +1027,13 @@
    "x": {
     "cuerpo": "texturas/laban_estaciones/laban_forest_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a85013d4b6d5d0819203cbb-cerrada.webp",
+    "renders_tienda/6a85013d4b6d5d0819203cbb-abierta.webp",
+    "renders_tienda/6a85013d4b6d5d0819203cbb-capuchon.webp",
+    "renders_tienda/6a85013d4b6d5d0819203cbb-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85012e6e90b7773a8a254e": {
    "m": "modelos/laban_flora.glb",
@@ -978,7 +1059,13 @@
    "x": {
     "cuerpo": "texturas/laban_estaciones/laban_flame_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a85010144e876e1a131ffcb-cerrada.webp",
+    "renders_tienda/6a85010144e876e1a131ffcb-abierta.webp",
+    "renders_tienda/6a85010144e876e1a131ffcb-capuchon.webp",
+    "renders_tienda/6a85010144e876e1a131ffcb-plumin.webp"
+   ],
+   "ok": true
   },
   "6a8500e805934c1d6b7700c6": {
    "m": "modelos/laban_mirage.glb",
@@ -986,7 +1073,13 @@
    "x": {
     "cuerpo": "texturas/laban_mirage/laban_desert_mirage_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a8500e805934c1d6b7700c6-cerrada.webp",
+    "renders_tienda/6a8500e805934c1d6b7700c6-abierta.webp",
+    "renders_tienda/6a8500e805934c1d6b7700c6-capuchon.webp",
+    "renders_tienda/6a8500e805934c1d6b7700c6-plumin.webp"
+   ],
+   "ok": true
   },
   "6a8500d9b512b39b4d93738d": {
    "m": "modelos/laban_estaciones.glb",
@@ -1098,7 +1191,13 @@
    "x": {
     "cuerpo": "texturas/laban_mirage/laban_blue_mirage_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a85006f87a2e52193df6268-cerrada.webp",
+    "renders_tienda/6a85006f87a2e52193df6268-abierta.webp",
+    "renders_tienda/6a85006f87a2e52193df6268-capuchon.webp",
+    "renders_tienda/6a85006f87a2e52193df6268-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85005f9c90918bb9b4ee15": {
    "m": "modelos/laban_antique_ii.glb",
@@ -1986,13 +2085,25 @@
    "m": "modelos/laban_formosa_roller.glb",
    "p": "Laban",
    "t": "metal:#c8c9cc:0.18",
-   "ok": false
+   "r": [
+    "renders_tienda/6a848aa2c8f5b250af830e77-cerrada.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e77-abierta.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e77-capuchon.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e77-plumin.webp"
+   ],
+   "ok": true
   },
   "6a848aa2c8f5b250af830e76": {
    "m": "modelos/laban_formosa.glb",
    "p": "Laban",
    "t": "metal:#c8c9cc:0.18",
-   "ok": false
+   "r": [
+    "renders_tienda/6a848aa2c8f5b250af830e76-cerrada.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e76-abierta.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e76-capuchon.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e76-plumin.webp"
+   ],
+   "ok": true
   },
   "6a848aa2c8f5b250af830e74": {
    "m": "modelos/laban_mop.glb",
