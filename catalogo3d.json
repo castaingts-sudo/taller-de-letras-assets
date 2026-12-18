@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e7d7c23d6d56e2681f63076ae2c480b41d05b0ef/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@6459951a51332af37a09befc0413b0bdc4d7064c/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -2612,7 +2612,11 @@
    "x": {
     "caja": "texturas/objetos/ref_kit_mezclar_caja.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168d5-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168d5-tres_cuartos.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168d4": {
    "m": "modelos/platinum_mixable_60.glb",
