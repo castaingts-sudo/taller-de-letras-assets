@@ -1,0 +1,574 @@
+{
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@ee2a388/",
+ "piezas": {
+  "6afbceab9916ea11a21168e6": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#2a2a2a"
+  },
+  "6afbceab9916ea11a21168e5": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#9cc8e8"
+  },
+  "6afbceab9916ea11a21168e4": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#9cc8e8"
+  },
+  "6afbceab9916ea11a21168e3": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#eef1f3"
+  },
+  "6afbceab9916ea11a21168e2": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#eef1f3"
+  },
+  "6afbceab9916ea11a21168e1": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#c0282d"
+  },
+  "6afbceab9916ea11a21168e0": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#c0282d"
+  },
+  "6afbceab9916ea11a21168df": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#2a55b0"
+  },
+  "6afbceab9916ea11a21168de": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#2a55b0"
+  },
+  "6afbceab9916ea11a21168dd": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#3f9e5a"
+  },
+  "6afbceab9916ea11a21168dc": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#7a3e9d"
+  },
+  "6afbceab9916ea11a21168db": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#f07a26"
+  },
+  "6afbceab9916ea11a21168da": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#f07a26"
+  },
+  "6afbceab9916ea11a21168d9": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#f2a1b8"
+  },
+  "6afbceab9916ea11a21168d8": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#111111"
+  },
+  "6afbceab9916ea11a21168d7": {
+   "m": "modelos/platinum_plaisir.glb",
+   "p": "Platinum",
+   "t": "#111111"
+  },
+  "6a8503c39a2a2f3d65ab99d8": {
+   "m": "modelos/laban_taroko.glb",
+   "p": "Laban",
+   "t": "#1f3b2d"
+  },
+  "6a8503b9ae04ef63db79f31b": {
+   "m": "modelos/laban_taroko.glb",
+   "p": "Laban",
+   "t": "#4a7a8c"
+  },
+  "6a8503a751ec8612cbff6a4e": {
+   "m": "modelos/laban_taroko.glb",
+   "p": "Laban",
+   "t": "#6b6e73"
+  },
+  "6a85039d6504591bd9b45243": {
+   "m": "modelos/laban_taroko.glb",
+   "p": "Laban",
+   "t": "#1e7a4f"
+  },
+  "6a85038d527feeb7843ad597": {
+   "m": "modelos/laban_taroko.glb",
+   "p": "Laban",
+   "t": "#9c2f22"
+  },
+  "6a85031a770a35ef88ccc054": {
+   "m": "modelos/laban_rosa.glb",
+   "p": "Laban",
+   "t": "#e9c23a"
+  },
+  "6a85030ddd1204cc8f5802ad": {
+   "m": "modelos/laban_rosa.glb",
+   "p": "Laban",
+   "t": "#e57a44"
+  },
+  "6a85030069664760a100965c": {
+   "m": "modelos/laban_rosa.glb",
+   "p": "Laban",
+   "t": "#8fbf6a"
+  },
+  "6a8502f15abbbc4493c228f0": {
+   "m": "modelos/laban_rosa.glb",
+   "p": "Laban",
+   "t": "#7db6e0"
+  },
+  "6a8502e003f9760caf3878ac": {
+   "m": "modelos/laban_rosa.glb",
+   "p": "Laban",
+   "t": "#b3192b"
+  },
+  "6a8502d42ca27507611cb495": {
+   "m": "modelos/laban_rosa.glb",
+   "p": "Laban",
+   "t": "#b49acb"
+  },
+  "6a8502c343764e564bc76861": {
+   "m": "modelos/laban_rosa.glb",
+   "p": "Laban",
+   "t": "#cfe3ea"
+  },
+  "6a8502b50453309893ff4656": {
+   "m": "modelos/laban_rosa.glb",
+   "p": "Laban",
+   "t": "#3c5e8c"
+  },
+  "6a85029a144331f436f3787f": {
+   "m": "modelos/laban_antique_ii.glb",
+   "p": "Laban",
+   "t": "#c9a646"
+  },
+  "6a8502714b4dbe54fec5e628": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#e8d23a"
+  },
+  "6a850267454658486dbd9a33": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#c9772b"
+  },
+  "6a85025cde789cde94320bd4": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#d9a15a"
+  },
+  "6a85025063c3685d8f1a2236": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#d97a3a"
+  },
+  "6a850246aa6880fec3b41b8b": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#c0262d"
+  },
+  "6a85023aab2b15b247525efb": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#b8692e"
+  },
+  "6a85022ebf6812081fcbd65e": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#9c86c4"
+  },
+  "6a85020e19d6bf38070c22fd": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#8a5ba8"
+  },
+  "6a850203631f7113903bda35": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#8c6243"
+  },
+  "6a8501f6fce7b328ecab1e8e": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#b7a0d0"
+  },
+  "6a8501eb384170703b35dd57": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#3e9a55"
+  },
+  "6a8501e0b5b1cc9369f5f537": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#e8d9c4"
+  },
+  "6a8501d3a4e3d5a7df3b9ae5": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#2e5fa3"
+  },
+  "6a8501c8811de9a05e5d5a43": {
+   "m": "modelos/laban_mento.glb",
+   "p": "Laban",
+   "t": "#3d6fb6"
+  },
+  "6a85018f36e2017d90eae27c": {
+   "m": "modelos/laban_gloria.glb",
+   "p": "Laban",
+   "t": "#1f3f8f"
+  },
+  "6a8501807157c1505f7cf7e8": {
+   "m": "modelos/laban_gloria.glb",
+   "p": "Laban",
+   "t": "#9b1b30"
+  },
+  "6a8500ca5494f59e66086c94": {
+   "m": "modelos/laban_canyon.glb",
+   "p": "Laban",
+   "t": "#1f3b2d"
+  },
+  "6a8500bf74db798123981510": {
+   "m": "modelos/laban_canyon.glb",
+   "p": "Laban",
+   "t": "#e57a44"
+  },
+  "6a8500b4e0318a79135cf65e": {
+   "m": "modelos/laban_canyon.glb",
+   "p": "Laban",
+   "t": "#e0632e"
+  },
+  "6a8500a820a160140367a2e4": {
+   "m": "modelos/laban_canyon.glb",
+   "p": "Laban",
+   "t": "#cfe3ea"
+  },
+  "6a85009da9d03d2625e63714": {
+   "m": "modelos/laban_canyon.glb",
+   "p": "Laban",
+   "t": "#8c7a6b"
+  },
+  "6a85005f9c90918bb9b4ee15": {
+   "m": "modelos/laban_antique_ii.glb",
+   "p": "Laban",
+   "t": "#e6c84a"
+  },
+  "6a85004f1f181ac8aea6f375": {
+   "m": "modelos/laban_antique_ii.glb",
+   "p": "Laban",
+   "t": "#f2efe8"
+  },
+  "6a85003f407bfa1be23b2dac": {
+   "m": "modelos/laban_antique_ii.glb",
+   "p": "Laban",
+   "t": "#b76e79"
+  },
+  "6a8500223f7c1c487e266cdb": {
+   "m": "modelos/laban_antique_ii.glb",
+   "p": "Laban",
+   "t": "#a6252b"
+  },
+  "6a850016c1af20d6450489ba": {
+   "m": "modelos/laban_antique_ii.glb",
+   "p": "Laban",
+   "t": "#7f8287"
+  },
+  "6a85000805934c1d6b76ef4d": {
+   "m": "modelos/laban_antique_ii.glb",
+   "p": "Laban",
+   "t": "#2f6b45"
+  },
+  "6a84feeb730f9f31c4c14a77": {
+   "m": "modelos/laban_antique_ii.glb",
+   "p": "Laban",
+   "t": "#4a4d52"
+  },
+  "6a849b8df9dccd922e392622": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#b4b7bb:0.3"
+  },
+  "6a849b8df9dccd922e392621": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#1a1a1a"
+  },
+  "6a849b8df9dccd922e39261d": {
+   "m": "modelos/kaweco_special.glb",
+   "p": "Kaweco",
+   "t": "metal:#b5a642:0.34"
+  },
+  "6a849b8df9dccd922e39261c": {
+   "m": "modelos/kaweco_special.glb",
+   "p": "Kaweco",
+   "t": "metal:#1a1a1a:0.34"
+  },
+  "6a849b8df9dccd922e39261a": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#f0a8c0"
+  },
+  "6a849b8df9dccd922e392619": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#a8dcc8"
+  },
+  "6a849b8df9dccd922e392618": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#b8977a"
+  },
+  "6a849b8df9dccd922e392617": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#8a8d91"
+  },
+  "6a849b8df9dccd922e392616": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#c8642e"
+  },
+  "6a849b8df9dccd922e392615": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#1a1a1a"
+  },
+  "6a849b8df9dccd922e392614": {
+   "m": "modelos/kaweco_perkeo.glb",
+   "p": "Kaweco",
+   "t": "#e3a5b8"
+  },
+  "6a849b8df9dccd922e39260d": {
+   "m": "modelos/kaweco_perkeo.glb",
+   "p": "Kaweco",
+   "t": "#1a1a1a"
+  },
+  "6a849b8df9dccd922e39260b": {
+   "m": "modelos/kaweco_original.glb",
+   "p": "Kaweco",
+   "t": "#262626"
+  },
+  "6a849b8df9dccd922e39260a": {
+   "m": "modelos/kaweco_original.glb",
+   "p": "Kaweco",
+   "t": "#1a1a1a"
+  },
+  "6a849b8df9dccd922e392609": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#4e6b58"
+  },
+  "6a849b8df9dccd922e392608": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#4e6380"
+  },
+  "6a849b8df9dccd922e392607": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#b7d8b0"
+  },
+  "6a849b8df9dccd922e392606": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#a9c8e6"
+  },
+  "6a849b8df9dccd922e392605": {
+   "m": "modelos/kaweco_liliput.glb",
+   "p": "Kaweco",
+   "t": "metal:#a9acb0:0.34"
+  },
+  "6a849b8df9dccd922e392604": {
+   "m": "modelos/kaweco_liliput.glb",
+   "p": "Kaweco",
+   "t": "metal:#c0c0c0:0.34"
+  },
+  "6a849b8df9dccd922e392603": {
+   "m": "modelos/kaweco_liliput.glb",
+   "p": "Kaweco",
+   "t": "metal:#3b4fa0:0.34"
+  },
+  "6a849b8df9dccd922e392602": {
+   "m": "modelos/kaweco_liliput.glb",
+   "p": "Kaweco",
+   "t": "metal:#b87333:0.34"
+  },
+  "6a849b8df9dccd922e392601": {
+   "m": "modelos/kaweco_liliput.glb",
+   "p": "Kaweco",
+   "t": "metal:#b5a642:0.34"
+  },
+  "6a849b8df9dccd922e392600": {
+   "m": "modelos/kaweco_liliput.glb",
+   "p": "Kaweco",
+   "t": "metal:#1a1a1a:0.34"
+  },
+  "6a849b8df9dccd922e3925fd": {
+   "m": "modelos/kaweco_dia2.glb",
+   "p": "Kaweco",
+   "t": "#141414"
+  },
+  "6a849b8df9dccd922e3925fc": {
+   "m": "modelos/kaweco_dia2.glb",
+   "p": "Kaweco",
+   "t": "#141414"
+  },
+  "6a849b8df9dccd922e3925fb": {
+   "m": "modelos/kaweco_special.glb",
+   "p": "Kaweco",
+   "t": "metal:#6e1a1f:0.34"
+  },
+  "6a849b8df9dccd922e3925fa": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#6f8a7d"
+  },
+  "6a849b8df9dccd922e3925f9": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#8a2233:0.34"
+  },
+  "6a849b8df9dccd922e3925f7": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#1c5a86:0.3"
+  },
+  "6a849b8df9dccd922e3925f6": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#5e7d55:0.34"
+  },
+  "6a849b8df9dccd922e3925f5": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#0a87a3:0.34"
+  },
+  "6a849b8df9dccd922e3925f4": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#b5801f"
+  },
+  "6a849b8df9dccd922e3925f3": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#cfa47c"
+  },
+  "6a849b8df9dccd922e3925f2": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#f4f2ee"
+  },
+  "6a849b8df9dccd922e3925f1": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#b3192b"
+  },
+  "6a849b8df9dccd922e3925f0": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#1e2a4a"
+  },
+  "6a849b8df9dccd922e3925ef": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#262626"
+  },
+  "6a849b8df9dccd922e3925ee": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#24533a"
+  },
+  "6a849b8df9dccd922e3925ed": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#5e1a24"
+  },
+  "6a849b8df9dccd922e3925ec": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#1a1a1a"
+  },
+  "6a849b8df9dccd922e3925eb": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#b5a642:0.34"
+  },
+  "6a849b8df9dccd922e3925ea": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#cfc6b8"
+  },
+  "6a849b8df9dccd922e3925e9": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#6f8fa8"
+  },
+  "6a849b8df9dccd922e3925e8": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#e8e4dc"
+  },
+  "6a849b8df9dccd922e3925e7": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#6b4a33"
+  },
+  "6a849b8df9dccd922e3925e6": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#5b7fa6:0.34"
+  },
+  "6a849b8df9dccd922e3925e5": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#c0c0c0:0.34"
+  },
+  "6a849b8df9dccd922e3925e4": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#b76e79:0.34"
+  },
+  "6a849b8df9dccd922e3925e3": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#b9bbbd:0.34"
+  },
+  "6a849b8df9dccd922e3925e2": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#7e1f25:0.34"
+  },
+  "6a849b8df9dccd922e3925e1": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#1a1a1a:0.34"
+  },
+  "6a849b8df9dccd922e3925e0": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "metal:#3b3e42:0.34"
+  },
+  "6a849b8df9dccd922e3925df": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#a6252b"
+  },
+  "6a849b8df9dccd922e3925de": {
+   "m": "modelos/kaweco_sport.glb",
+   "p": "Kaweco",
+   "t": "#1a1a1a"
+  },
+  "6a848aa2c8f5b250af830e74": {
+   "m": "modelos/laban_mop.glb",
+   "p": "Laban"
+  }
+ }
+}
