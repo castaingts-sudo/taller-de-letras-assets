@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@b739ce67dd631aee16cdfe1d3ca691abe85a7301/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@212259862d81f29db444f882b603261d5ea77942/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -265,7 +265,13 @@
    "x": {
     "cuerpo": "texturas/platinum_izumo/hama_no_matsu.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168e8-cerrada.webp",
+    "renders_tienda/6afbceab9916ea11a21168e8-abierta.webp",
+    "renders_tienda/6afbceab9916ea11a21168e8-capuchon.webp",
+    "renders_tienda/6afbceab9916ea11a21168e8-plumin.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168e7": {
    "m": "modelos/platinum_izumo.glb",
@@ -273,7 +279,13 @@
    "x": {
     "cuerpo": "texturas/platinum_izumo/hama_no_matsu.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168e7-cerrada.webp",
+    "renders_tienda/6afbceab9916ea11a21168e7-abierta.webp",
+    "renders_tienda/6afbceab9916ea11a21168e7-capuchon.webp",
+    "renders_tienda/6afbceab9916ea11a21168e7-plumin.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168e6": {
    "m": "modelos/platinum_plaisir.glb",
@@ -673,7 +685,13 @@
    "m": "modelos/laban_solar.glb",
    "p": "Laban",
    "t": "metal:#b8a888:0.3",
-   "ok": false
+   "r": [
+    "renders_tienda/6a8503653457584184eea972-cerrada.webp",
+    "renders_tienda/6a8503653457584184eea972-abierta.webp",
+    "renders_tienda/6a8503653457584184eea972-capuchon.webp",
+    "renders_tienda/6a8503653457584184eea972-plumin.webp"
+   ],
+   "ok": true
   },
   "6a8503596ed7950736eef452": {
    "m": "modelos/laban_estaciones.glb",
@@ -893,7 +911,7 @@
     "renders_tienda/6a8502714b4dbe54fec5e628-capuchon.webp",
     "renders_tienda/6a8502714b4dbe54fec5e628-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a850267454658486dbd9a33": {
    "m": "modelos/laban_mento.glb",
@@ -1185,19 +1203,37 @@
    "m": "modelos/laban_flora.glb",
    "p": "Laban",
    "t": "metal:#d4a493:0.28",
-   "ok": false
+   "r": [
+    "renders_tienda/6a85012e6e90b7773a8a254e-cerrada.webp",
+    "renders_tienda/6a85012e6e90b7773a8a254e-abierta.webp",
+    "renders_tienda/6a85012e6e90b7773a8a254e-capuchon.webp",
+    "renders_tienda/6a85012e6e90b7773a8a254e-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85011fd0263dc5abc79f89": {
    "m": "modelos/laban_flora.glb",
    "p": "Laban",
    "t": "metal:#4a4e56:0.3",
-   "ok": false
+   "r": [
+    "renders_tienda/6a85011fd0263dc5abc79f89-cerrada.webp",
+    "renders_tienda/6a85011fd0263dc5abc79f89-abierta.webp",
+    "renders_tienda/6a85011fd0263dc5abc79f89-capuchon.webp",
+    "renders_tienda/6a85011fd0263dc5abc79f89-plumin.webp"
+   ],
+   "ok": true
   },
   "6a850110a365c025726fd4ff": {
    "m": "modelos/laban_flora.glb",
    "p": "Laban",
    "t": "metal:#c0c0c0:0.34",
-   "ok": false
+   "r": [
+    "renders_tienda/6a850110a365c025726fd4ff-cerrada.webp",
+    "renders_tienda/6a850110a365c025726fd4ff-abierta.webp",
+    "renders_tienda/6a850110a365c025726fd4ff-capuchon.webp",
+    "renders_tienda/6a850110a365c025726fd4ff-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85010144e876e1a131ffcb": {
    "m": "modelos/laban_estaciones.glb",
@@ -1783,7 +1819,7 @@
     "renders_tienda/6a849b8df9dccd922e3925ff-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925ff-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e3925fd": {
    "m": "modelos/kaweco_dia2.glb",
@@ -2013,7 +2049,7 @@
     "renders_tienda/6a849b8df9dccd922e3925ea-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925ea-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e3925e9": {
    "m": "modelos/kaweco_sport.glb",
@@ -2027,7 +2063,7 @@
     "renders_tienda/6a849b8df9dccd922e3925e9-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925e9-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e3925e8": {
    "m": "modelos/kaweco_sport.glb",
@@ -2041,7 +2077,7 @@
     "renders_tienda/6a849b8df9dccd922e3925e8-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925e8-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e3925e7": {
    "m": "modelos/kaweco_sport.glb",
@@ -2055,7 +2091,7 @@
     "renders_tienda/6a849b8df9dccd922e3925e7-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925e7-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e3925e6": {
    "m": "modelos/kaweco_sport_metal.glb",
@@ -2151,7 +2187,7 @@
     "renders_tienda/6a849b8df9dccd922e3925df-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925df-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e3925de": {
    "m": "modelos/kaweco_sport.glb",
@@ -2163,7 +2199,7 @@
     "renders_tienda/6a849b8df9dccd922e3925de-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925de-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a848aa2c8f5b250af830e7d": {
    "m": "modelos/laban_gloria_roller.glb",
@@ -2425,7 +2461,7 @@
     "renders_tienda/6afbceab9916ea11a21168ff-frente.webp",
     "renders_tienda/6afbceab9916ea11a21168ff-tres_cuartos.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6afbceab9916ea11a21168fe": {
    "m": "modelos/platinum_cartuchos_10.glb",
@@ -2438,7 +2474,7 @@
     "renders_tienda/6afbceab9916ea11a21168fe-frente.webp",
     "renders_tienda/6afbceab9916ea11a21168fe-tres_cuartos.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6afbceab9916ea11a21168fd": {
    "m": "modelos/platinum_cartuchos_10.glb",
@@ -2451,7 +2487,7 @@
     "renders_tienda/6afbceab9916ea11a21168fd-frente.webp",
     "renders_tienda/6afbceab9916ea11a21168fd-tres_cuartos.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6afbceab9916ea11a21168fc": {
    "m": "modelos/platinum_cartuchos_2.glb",
@@ -2464,7 +2500,7 @@
     "renders_tienda/6afbceab9916ea11a21168fc-frente.webp",
     "renders_tienda/6afbceab9916ea11a21168fc-tres_cuartos.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6afbceab9916ea11a21168fb": {
    "m": "modelos/platinum_cartuchos_2.glb",
@@ -2477,7 +2513,7 @@
     "renders_tienda/6afbceab9916ea11a21168fb-frente.webp",
     "renders_tienda/6afbceab9916ea11a21168fb-tres_cuartos.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6afbceab9916ea11a21168fa": {
    "m": "modelos/platinum_cartuchos_2.glb",
@@ -2490,7 +2526,7 @@
     "renders_tienda/6afbceab9916ea11a21168fa-frente.webp",
     "renders_tienda/6afbceab9916ea11a21168fa-tres_cuartos.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6afbceab9916ea11a21168f9": {
    "m": "modelos/platinum_cartuchos_2.glb",
@@ -2503,7 +2539,7 @@
     "renders_tienda/6afbceab9916ea11a21168f9-frente.webp",
     "renders_tienda/6afbceab9916ea11a21168f9-tres_cuartos.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6afbceab9916ea11a21168f8": {
    "m": "modelos/platinum_cartuchos_2.glb",
@@ -2516,7 +2552,7 @@
     "renders_tienda/6afbceab9916ea11a21168f8-frente.webp",
     "renders_tienda/6afbceab9916ea11a21168f8-tres_cuartos.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6afbceab9916ea11a21168f7": {
    "m": "modelos/platinum_cartuchos_2.glb",
@@ -2529,7 +2565,7 @@
     "renders_tienda/6afbceab9916ea11a21168f7-frente.webp",
     "renders_tienda/6afbceab9916ea11a21168f7-tres_cuartos.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6afbceab9916ea11a21168f6": {
    "m": "modelos/platinum_cartuchos_2.glb",
@@ -2542,7 +2578,7 @@
     "renders_tienda/6afbceab9916ea11a21168f6-frente.webp",
     "renders_tienda/6afbceab9916ea11a21168f6-tres_cuartos.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6afbceab9916ea11a21168f5": {
    "m": "modelos/platinum_cartuchos_10.glb",
@@ -2632,6 +2668,10 @@
    "x": {
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_silky_purple_etiqueta.webp"
    },
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168d0-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168d0-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168cf": {
@@ -2641,6 +2681,10 @@
    "x": {
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_cyclamen_pink_etiqueta.webp"
    },
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168cf-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168cf-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168ce": {
@@ -2650,12 +2694,20 @@
    "x": {
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_flame_red_etiqueta.webp"
    },
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168ce-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168ce-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168cd": {
    "m": "modelos/platinum_mixable_60.glb",
    "p": "Objeto",
    "t": "#121212",
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168cd-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168cd-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168cc": {
@@ -2666,7 +2718,11 @@
     "caja": "texturas/objetos/platinum_tinta_classic_60_ml_lavender_black_caja.webp",
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_lavender_black_etiqueta.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168cc-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168cc-tres_cuartos.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168cb": {
    "m": "modelos/platinum_classic_60.glb",
@@ -2676,7 +2732,11 @@
     "caja": "texturas/objetos/platinum_tinta_classic_60_ml_sepia_black_caja.webp",
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_sepia_black_etiqueta.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168cb-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168cb-tres_cuartos.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168ca": {
    "m": "modelos/platinum_classic_60.glb",
@@ -2686,7 +2746,11 @@
     "caja": "texturas/objetos/platinum_tinta_classic_60_ml_khaki_black_caja.webp",
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_khaki_black_etiqueta.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168ca-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168ca-tres_cuartos.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168c9": {
    "m": "modelos/platinum_classic_60.glb",
@@ -2696,7 +2760,11 @@
     "caja": "texturas/objetos/platinum_tinta_classic_60_ml_citrus_black_caja.webp",
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_citrus_black_etiqueta.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168c9-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168c9-tres_cuartos.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168c8": {
    "m": "modelos/platinum_classic_60.glb",
@@ -2706,7 +2774,11 @@
     "caja": "texturas/objetos/platinum_tinta_classic_60_ml_forest_black_caja.webp",
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_forest_black_etiqueta.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168c8-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168c8-tres_cuartos.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168c7": {
    "m": "modelos/platinum_classic_60.glb",
@@ -2716,54 +2788,90 @@
     "caja": "texturas/objetos/platinum_tinta_classic_60_ml_cassis_black_caja.webp",
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_cassis_black_etiqueta.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168c7-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168c7-tres_cuartos.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168c6": {
    "m": "modelos/platinum_classic_60.glb",
    "p": "Objeto",
    "t": "#4a3626",
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168c6-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168c6-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168c5": {
    "m": "modelos/platinum_classic_60.glb",
    "p": "Objeto",
    "t": "#2a55b0",
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168c5-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168c5-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168c4": {
    "m": "modelos/platinum_classic_60.glb",
    "p": "Objeto",
    "t": "#b8324f",
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168c4-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168c4-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168c3": {
    "m": "modelos/platinum_classic_60.glb",
    "p": "Objeto",
    "t": "#0a0a0a",
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168c3-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168c3-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168c2": {
    "m": "modelos/platinum_classic_60.glb",
    "p": "Objeto",
    "t": "#111111",
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168c2-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168c2-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168c1": {
    "m": "modelos/platinum_classic_60.glb",
    "p": "Objeto",
    "t": "#1f2a44",
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168c1-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168c1-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168c0": {
    "m": "modelos/platinum_classic_60.glb",
    "p": "Objeto",
    "t": "#c0282d",
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168c0-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168c0-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168bf": {
    "m": "modelos/platinum_classic_60.glb",
    "p": "Objeto",
    "t": "#1a1a1a",
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168bf-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168bf-tres_cuartos.webp"
+   ],
    "ok": false
   },
   "6afbceab9916ea11a21168be": {
@@ -2787,7 +2895,11 @@
   "6afbceab9916ea11a21168ba": {
    "m": "modelos/platinum_portaplumas.glb",
    "p": "Objeto",
-   "ok": false
+   "r": [
+    "renders_tienda/6afbceab9916ea11a21168ba-frente.webp",
+    "renders_tienda/6afbceab9916ea11a21168ba-tres_cuartos.webp"
+   ],
+   "ok": true
   },
   "6afbceab9916ea11a21168b9": {
    "m": "modelos/convertidor_oro.glb",
