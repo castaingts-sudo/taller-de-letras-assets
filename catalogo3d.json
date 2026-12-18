@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@db33964/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@137e781/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_roller.glb",
@@ -803,9 +803,7 @@
    "t": "metal:#b4b7bb:0.3",
    "r": [
     "renders_tienda/6a849b8df9dccd922e392622-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e392622-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e392622-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e392622-plumin.webp"
+    "renders_tienda/6a849b8df9dccd922e392622-abierta.webp"
    ],
    "ok": false
   },
@@ -823,10 +821,6 @@
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
    "t": "#1a1a1a",
-   "r": [
-    "renders_tienda/6a849b8df9dccd922e39261e-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e39261e-abierta.webp"
-   ],
    "ok": false
   },
   "6a849b8df9dccd922e39261d": {
@@ -895,10 +889,6 @@
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
    "t": "#1a1a1a",
-   "r": [
-    "renders_tienda/6a849b8df9dccd922e392615-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e392615-abierta.webp"
-   ],
    "ok": false
   },
   "6a849b8df9dccd922e392614": {
@@ -929,10 +919,6 @@
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
    "t": "#4e6b58",
-   "r": [
-    "renders_tienda/6a849b8df9dccd922e392609-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e392609-abierta.webp"
-   ],
    "ok": false
   },
   "6a849b8df9dccd922e392608": {
