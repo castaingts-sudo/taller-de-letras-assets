@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e8e4aac/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@213aafc/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_roller.glb",
@@ -875,9 +875,7 @@
    },
    "r": [
     "renders_tienda/6a849b8df9dccd922e392621-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e392621-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e392621-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e392621-plumin.webp"
+    "renders_tienda/6a849b8df9dccd922e392621-abierta.webp"
    ],
    "ok": false
   },
@@ -980,33 +978,27 @@
    "ok": false
   },
   "6a849b8df9dccd922e392609": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_skyline.glb",
    "p": "Kaweco",
-   "t": "#4e6b58",
-   "r": [
-    "renders_tienda/6a849b8df9dccd922e392609-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e392609-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e392609-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e392609-plumin.webp"
-   ],
+   "t": "perla:#3c4733",
    "ok": false
   },
   "6a849b8df9dccd922e392608": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_skyline.glb",
    "p": "Kaweco",
-   "t": "#4e6380",
+   "t": "perla:#24506a",
    "ok": false
   },
   "6a849b8df9dccd922e392607": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_skyline.glb",
    "p": "Kaweco",
-   "t": "#b7d8b0",
+   "t": "perla:#c2c8b6",
    "ok": false
   },
   "6a849b8df9dccd922e392606": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_skyline.glb",
    "p": "Kaweco",
-   "t": "#a9c8e6",
+   "t": "perla:#c3cfd6",
    "ok": false
   },
   "6a849b8df9dccd922e392605": {
@@ -1046,9 +1038,9 @@
    "ok": false
   },
   "6a849b8df9dccd922e3925ff": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_skyline.glb",
    "p": "Kaweco",
-   "t": "#c6dd3a",
+   "t": "frost:#d6ee45",
    "ok": false
   },
   "6a849b8df9dccd922e3925fd": {
@@ -1072,7 +1064,7 @@
   "6a849b8df9dccd922e3925fa": {
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
-   "t": "#6f8a7d",
+   "t": "#3f5c4f",
    "ok": false
   },
   "6a849b8df9dccd922e3925f9": {
@@ -1103,37 +1095,67 @@
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
    "t": "#b5801f",
-   "ok": false
+   "r": [
+    "renders_tienda/6a849b8df9dccd922e3925f4-cerrada.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f4-abierta.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f4-capuchon.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f4-plumin.webp"
+   ],
+   "ok": true
   },
   "6a849b8df9dccd922e3925f3": {
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
-   "t": "#cfa47c",
+   "t": "perla:#b68a5c",
    "ok": false
   },
   "6a849b8df9dccd922e3925f2": {
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
    "t": "#f4f2ee",
-   "ok": false
+   "r": [
+    "renders_tienda/6a849b8df9dccd922e3925f2-cerrada.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f2-abierta.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f2-capuchon.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f2-plumin.webp"
+   ],
+   "ok": true
   },
   "6a849b8df9dccd922e3925f1": {
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
    "t": "#b3192b",
-   "ok": false
+   "r": [
+    "renders_tienda/6a849b8df9dccd922e3925f1-cerrada.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f1-abierta.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f1-capuchon.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f1-plumin.webp"
+   ],
+   "ok": true
   },
   "6a849b8df9dccd922e3925f0": {
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
    "t": "#1e2a4a",
-   "ok": false
+   "r": [
+    "renders_tienda/6a849b8df9dccd922e3925f0-cerrada.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f0-abierta.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f0-capuchon.webp",
+    "renders_tienda/6a849b8df9dccd922e3925f0-plumin.webp"
+   ],
+   "ok": true
   },
   "6a849b8df9dccd922e3925ef": {
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
    "t": "#262626",
-   "ok": false
+   "r": [
+    "renders_tienda/6a849b8df9dccd922e3925ef-cerrada.webp",
+    "renders_tienda/6a849b8df9dccd922e3925ef-abierta.webp",
+    "renders_tienda/6a849b8df9dccd922e3925ef-capuchon.webp",
+    "renders_tienda/6a849b8df9dccd922e3925ef-plumin.webp"
+   ],
+   "ok": true
   },
   "6a849b8df9dccd922e3925ee": {
    "m": "modelos/kaweco_sport.glb",
@@ -1299,6 +1321,12 @@
    "m": "modelos/laban_skeleton.glb",
    "p": "Laban",
    "t": "metal:#7a5fb0:0.34",
+   "r": [
+    "renders_tienda/6a848aa2c8f5b250af830e78-cerrada.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e78-abierta.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e78-capuchon.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e78-plumin.webp"
+   ],
    "ok": false
   },
   "6a848aa2c8f5b250af830e77": {
@@ -1328,6 +1356,12 @@
    "x": {
     "cuerpo": "texturas/laban_abalone/laban_abalone_gunmetal.webp"
    },
+   "r": [
+    "renders_tienda/6a848aa2c8f5b250af830e73-cerrada.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e73-abierta.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e73-capuchon.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e73-plumin.webp"
+   ],
    "ok": false
   },
   "6a848aa2c8f5b250af830e72": {
@@ -1336,6 +1370,12 @@
    "x": {
     "cuerpo": "texturas/laban_abalone/laban_abalone_rodio.webp"
    },
+   "r": [
+    "renders_tienda/6a848aa2c8f5b250af830e72-cerrada.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e72-abierta.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e72-capuchon.webp",
+    "renders_tienda/6a848aa2c8f5b250af830e72-plumin.webp"
+   ],
    "ok": false
   },
   "6afbd1aa9cd5d9708fe46ca6": {
