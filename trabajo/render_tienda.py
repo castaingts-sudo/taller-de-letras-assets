@@ -131,6 +131,46 @@ def con_hijos(o):
 
 pose(False)
 encuadrar()
+if SOLO == 'marca':
+    obj = a[a.index('--objetivo') + 1] if '--objetivo' in a else 'aro'
+    ancho = float(a[a.index('--ancho') + 1]) if '--ancho' in a else 60
+    sc.render.resolution_x = 3000; sc.render.resolution_y = 1000
+    if '--pelicula' in a:   # iridiscencia (nácar)
+        for m in bpy.data.materials:
+            if m.name.startswith('cuerpo') and m.use_nodes and 'Principled BSDF' in m.node_tree.nodes:
+                b = m.node_tree.nodes['Principled BSDF']; b.inputs['Thin Film Thickness'].default_value = float(a[a.index('--pelicula') + 1]); b.inputs['Thin Film IOR'].default_value = 1.6
+    if '--trim' in a:       # color de herrajes
+        th = lin(a[a.index('--trim') + 1])
+        for m in bpy.data.materials:
+            if m.name.startswith('trim') and m.use_nodes and 'Principled BSDF' in m.node_tree.nodes:
+                m.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value = (*th, 1)
+    if obj == 'nib' and cap:
+        cap.hide_render = True
+        for h in cap.children_recursive: h.hide_render = True
+        tgt = con_hijos(objs['nib']) + ([objs['section']] if 'section' in objs else [])
+        lo, hi = bbox(tgt); c = (lo + hi) / 2
+    elif obj == 'tapa' and cap:      # remate del capuchón (moneda Kaweco)
+        vs = [o.matrix_world @ v.co for o in con_hijos(cap) for v in o.data.vertices]
+        lo_n, hi_n = bbox([objs['barrel']]); pn = (lo_n + hi_n) / 2
+        far = max(vs, key=lambda v: (v - pn).length); dirv = (far - pn).normalized(); c = far - dirv * 6
+        TAPA = dirv
+    elif obj == 'aro' and cap:
+        vs = [o.matrix_world @ v.co for o in con_hijos(cap) for v in o.data.vertices]
+        nb = objs.get('nib'); lo_n, hi_n = bbox([nb]); pn = (lo_n + hi_n) / 2
+        near = min(vs, key=lambda v: (v - pn).length); c = near
+    else:
+        lo, hi = bbox(pieces); c = (lo + hi) / 2
+    dist = ancho / 36 * 85
+    cam.location = (c.x + dist * 0.30, c.y - dist * 0.55, c.z + dist * 0.78)
+    if obj == 'tapa' and cap:
+        lado = mathutils.Vector((-TAPA.y, TAPA.x, 0)).normalized()
+        cam.location = c + (TAPA * 0.62 + mathutils.Vector((0, 0, 0.62)) - lado * 0.35).normalized() * dist
+    d = c - cam.location; cam.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
+    cam_d.shift_x = -0.30
+    cam_d.dof.use_dof = True; cam_d.dof.focus_distance = (c - cam.location).length
+    cam_d.dof.aperture_fstop = float(a[a.index('--fstop') + 1]) if '--fstop' in a else 2.8
+    sc.render.filepath = OUTB + '-marca' + EXT; bpy.ops.render.render(write_still=True)
+    print('RENDER_OK', OUTB); raise SystemExit
 if SOLO in (None, 'cerrada'):
     sc.render.filepath = OUTB + '-cerrada' + EXT; bpy.ops.render.render(write_still=True)
 if SOLO in (None, 'capuchon') and cap:
