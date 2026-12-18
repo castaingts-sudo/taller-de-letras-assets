@@ -1,0 +1,141 @@
+"""Render de tienda de una pieza: Blender -b -P render_tienda.py -- <glb> <t|-> <x|-> <salida_base> [--samples N]
+Aplica color y textura como el sitio (t tiñe materiales 'cuerpo*'/'tinta*'; 'metal:#hex:r' pone metalness 1;
+x reemplaza el baseColor de 'cuerpo'). Saca <salida_base>-cerrada.png y -abierta.png (1920x2400, alfa)."""
+import bpy, sys, math, mathutils, os
+a = sys.argv[sys.argv.index('--') + 1:]
+GLB, T, X, OUTB = a[0], a[1], a[2], a[3]
+SAMPLES = int(a[a.index('--samples') + 1]) if '--samples' in a else 160
+SOLO = a[a.index('--solo') + 1] if '--solo' in a else None
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc = bpy.context.scene
+bpy.ops.import_scene.gltf(filepath=GLB)
+objs = {o.name: o for o in bpy.data.objects}
+
+def lin(h):
+    h = h.lstrip('#'); c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    return [x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+
+metal = None; hexc = None
+if T != '-':
+    if T.startswith('metal:'):
+        _, hexc, r = T.split(':'); metal = float(r)
+    else:
+        hexc = T
+for m in bpy.data.materials:
+    if not m.use_nodes: continue
+    nt = m.node_tree; b = nt.nodes.get('Principled BSDF')
+    if not b: continue
+    if m.name.startswith('cuerpo') or m.name.startswith('tinta'):
+        if X != '-' and m.name.startswith('cuerpo'):
+            tx = nt.nodes.new('ShaderNodeTexImage'); tx.image = bpy.data.images.load(X)
+            for l in list(nt.links):
+                if l.to_socket == b.inputs['Base Color']: nt.links.remove(l)
+            nt.links.new(tx.outputs['Color'], b.inputs['Base Color'])
+        elif hexc:
+            col = lin(hexc)
+            src = [l.from_socket for l in nt.links if l.to_socket == b.inputs['Base Color']]
+            if src:
+                mix = nt.nodes.new('ShaderNodeMix'); mix.data_type = 'RGBA'; mix.blend_type = 'MULTIPLY'
+                mix.inputs['Factor'].default_value = 1.0; mix.inputs['B'].default_value = (*col, 1)
+                nt.links.new(src[0], mix.inputs['A']); nt.links.new(mix.outputs['Result'], b.inputs['Base Color'])
+            else:
+                b.inputs['Base Color'].default_value = (*col, 1)
+        if metal is not None:
+            b.inputs['Metallic'].default_value = 1.0; b.inputs['Roughness'].default_value = metal
+            b.inputs['Coat Weight'].default_value = 0.0
+        else:
+            b.inputs['Coat Weight'].default_value = max(b.inputs['Coat Weight'].default_value, 0.6)
+            b.inputs['Coat Roughness'].default_value = 0.04
+            b.inputs['Roughness'].default_value = min(b.inputs['Roughness'].default_value, 0.3)
+
+# raíz: empty que contiene la pluma (glTF Y arriba -> Blender Z; plumín hacia +Z)
+root = bpy.data.objects.new('root', None); sc.collection.objects.link(root)
+tops = [o for o in bpy.data.objects if o.parent is None and o is not root]
+for o in tops: o.parent = root
+pieces = [o for o in bpy.data.objects if o.type == 'MESH']
+def bbox(objs):
+    vs = [o.matrix_world @ mathutils.Vector(c) for o in objs for c in o.bound_box]
+    return (mathutils.Vector([min(v[i] for v in vs) for i in range(3)]), mathutils.Vector([max(v[i] for v in vs) for i in range(3)]))
+
+# piso que recibe sombra
+bpy.ops.mesh.primitive_plane_add(size=2000); floor = bpy.context.object; floor.is_shadow_catcher = True
+w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True
+w.node_tree.nodes['Background'].inputs[0].default_value = (0.8, 0.82, 0.86, 1); w.node_tree.nodes['Background'].inputs[1].default_value = 0.35
+def area(name, loc, e, s, col=(1, 1, 1)):
+    l = bpy.data.lights.new(name, 'AREA'); l.energy = e; l.size = s; l.color = col
+    o = bpy.data.objects.new(name, l); sc.collection.objects.link(o); o.location = loc
+    d = mathutils.Vector((0, 0, 0)) - o.location; o.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
+area('key', (-160, -120, 260), 4.6e5, 220)
+area('fill', (220, -60, 140), 1.6e5, 260, (0.95, 0.97, 1))
+area('rim', (60, 240, 160), 2.4e5, 120)
+area('top', (0, 0, 400), 1.0e5, 400)
+
+cam_d = bpy.data.cameras.new('cam'); cam_d.lens = 85; cam_d.sensor_width = 36
+cam = bpy.data.objects.new('cam', cam_d); sc.collection.objects.link(cam); sc.camera = cam
+sc.render.engine = 'CYCLES'
+prefs = bpy.context.preferences.addons['cycles'].preferences
+prefs.compute_device_type = 'METAL'; prefs.get_devices()
+for dv in prefs.devices: dv.use = (dv.type != 'CPU'); print('DEV', dv.name, dv.type, dv.use)
+sc.cycles.device = 'GPU'; sc.cycles.samples = SAMPLES; sc.cycles.use_denoising = True; sc.cycles.adaptive_threshold = 0.04; sc.render.use_persistent_data = True; sc.cycles.denoising_use_gpu = True
+sc.render.resolution_x = 1920; sc.render.resolution_y = 2400
+sc.render.film_transparent = True
+WEBP = '--webp' in a
+if WEBP:
+    sc.render.image_settings.file_format = 'WEBP'; sc.render.image_settings.color_mode = 'RGBA'; sc.render.image_settings.quality = 90
+else:
+    sc.render.image_settings.file_format = 'PNG'; sc.render.image_settings.color_mode = 'RGBA'
+EXT = '.webp' if WEBP else '.png'
+sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'None'
+
+cap = objs.get('cap')
+PHI = math.radians(52)   # pluma en diagonal: plumín abajo-izquierda
+
+def pose(abierta):
+    # tumbar la pluma: eje +Z (plumín) -> dirección en el piso
+    root.rotation_euler = (0, 0, 0); root.location = (0, 0, 0)
+    if cap:
+        cap.matrix_parent_inverse.identity() if False else None
+    bpy.context.view_layer.update()
+    lo, hi = bbox(pieces)
+    r = (hi.x - lo.x) / 2
+    # rot: primero eje Z a -X (girar -90 sobre Y), luego girar en el piso
+    root.rotation_euler = mathutils.Euler((0, math.radians(-90), 0)).to_matrix().to_4x4().to_euler()
+    root.rotation_euler = (mathutils.Matrix.Rotation(PHI, 4, 'Z') @ mathutils.Matrix.Rotation(math.radians(-90), 4, 'Y') @ mathutils.Matrix.Rotation(math.radians(-90), 4, 'Z')).to_euler()
+    bpy.context.view_layer.update()
+    lo, hi = bbox(pieces)
+    root.location = (-(lo.x + hi.x) / 2, -(lo.y + hi.y) / 2, -lo.z)
+    bpy.context.view_layer.update()
+
+def encuadrar():
+    lo, hi = bbox([p for p in pieces if not p.hide_render])
+    c = (lo + hi) / 2
+    size = max((hi.x - lo.x) / 0.8, (hi.y - lo.y) / 1.0) * 1.32
+    dist = size / 36 * 85 * 1.0
+    cam.location = (c.x, c.y - dist * 0.42, dist * 0.91)
+    d = mathutils.Vector((c.x, c.y, c.z * 0.5)) - cam.location
+    cam.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
+
+pose(False)
+encuadrar()
+if SOLO in (None, 'cerrada'):
+    sc.render.filepath = OUTB + '-cerrada' + EXT; bpy.ops.render.render(write_still=True)
+if SOLO in (None, 'abierta') and cap:
+    # quitar el capuchón y ponerlo al lado, paralelo
+    mw = cap.matrix_world.copy()
+    cap.parent = None; cap.matrix_world = mw
+    ax = (mw.to_3x3() @ mathutils.Vector((0, 1, 0))).normalized()   # eje del capuchón (glTF Y)
+    side = mathutils.Vector((-ax.y, ax.x, 0)).normalized()
+    if side.x - side.y < 0: side = -side
+    lo, hi = bbox(pieces)
+    rr = 0.0
+    caplo, caphi = bbox([cap] + list(cap.children))
+    rp = max(o.dimensions.x for o in pieces if o.name == 'barrel') / 2 if 'barrel' in objs else 7
+    rc = max(cap.dimensions.x, cap.dimensions.z) / 2
+    cap.location = cap.location + ax * 10 + side * (rp + rc + 7)
+    bpy.context.view_layer.update()
+    lo2, hi2 = bbox([cap] + list(cap.children))
+    cap.location.z -= lo2.z
+    bpy.context.view_layer.update()
+    encuadrar()
+    sc.render.filepath = OUTB + '-abierta' + EXT; bpy.ops.render.render(write_still=True)
+print('RENDER_OK', OUTB)

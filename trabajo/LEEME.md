@@ -1,0 +1,17 @@
+# Renders de tienda en paralelo (Studio, M1, M3)
+
+Cada Mac renderiza su lista con el mismo script, encuadre, luz y tamaño que la Studio:
+1920x2400, fondo transparente (alfa), WebP calidad 90, sombra suave de contacto.
+
+```bash
+cd taller-de-letras-assets && git pull
+python3 trabajo/render_lista.py trabajo/m1.txt     # o trabajo/m3.txt
+```
+
+- Requiere Blender 5.x en /Applications (o variable BLENDER=/ruta/al/binario). cwebp es opcional.
+- Salida: `renders_tienda/<penId>-cerrada.webp` y `renders_tienda/<penId>-abierta.webp`.
+- Salta lo que ya existe; se puede cortar y relanzar. Log en `trabajo/log_<lista>.txt`.
+- Al terminar: `git add renders_tienda trabajo/log_*.txt && git commit -m "renders <mac>" && git pull --rebase && git push`.
+- La Studio revisa cada render contra la foto y pone `r` y `ok` en catalogo3d.json. No editen catalogo3d.json.
+
+Scripts: `render_tienda.py` (plumas), `render_objeto.py` (tintas/accesorios), `render_lista.py` (lote).
