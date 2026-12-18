@@ -1,28 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@d581239/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@c23451a/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
-   "m": "modelos/laban_mirage_roller.glb",
+   "m": "modelos/laban_mirage_negra_roller.glb",
    "p": "Laban",
-   "t": "#1c2340",
+   "x": {
+    "cuerpo": "texturas/laban_mirage/laban_midnight_mirage_fountain_pen.webp"
+   },
    "ok": false
   },
   "6afbd1aa9cd5d9708fe46caf": {
    "m": "modelos/laban_mirage_roller.glb",
    "p": "Laban",
-   "t": "#e5d19e",
+   "x": {
+    "cuerpo": "texturas/laban_mirage/laban_blue_mirage_fountain_pen.webp"
+   },
    "ok": false
   },
   "6afbd1aa9cd5d9708fe46cae": {
    "m": "modelos/laban_mirage_roller.glb",
    "p": "Laban",
-   "t": "#e5d2a4",
+   "x": {
+    "cuerpo": "texturas/laban_mirage/laban_desert_mirage_fountain_pen.webp"
+   },
    "ok": false
   },
   "6afbd1aa9cd5d9708fe46cad": {
-   "m": "modelos/laban_mirage.glb",
+   "m": "modelos/laban_mirage_negra.glb",
    "p": "Laban",
-   "t": "#1c2340",
+   "x": {
+    "cuerpo": "texturas/laban_mirage/laban_midnight_mirage_fountain_pen.webp"
+   },
    "ok": false
   },
   "6afbd1aa9cd5d9708fe46cab": {
@@ -64,13 +72,13 @@
   "6afbd1aa9cd5d9708fe46ca8": {
    "m": "modelos/laban_oceana.glb",
    "p": "Laban",
-   "t": "#4f7d93",
+   "t": "metal:#d4a85a:0.22",
    "ok": false
   },
   "6afbd1aa9cd5d9708fe46ca7": {
    "m": "modelos/laban_oceana.glb",
    "p": "Laban",
-   "t": "#4f7d93",
+   "t": "metal:#c8c9cc:0.2",
    "ok": false
   },
   "6afbceab9916ea11a21168f3": {
@@ -86,7 +94,7 @@
    "ok": false
   },
   "6afbceab9916ea11a21168f1": {
-   "m": "modelos/platinum_3776.glb",
+   "m": "modelos/platinum_3776_plata.glb",
    "p": "Platinum",
    "x": {
     "cuerpo": "texturas/platinum_3776/platinum_3776_celluloid_chinkin_b_14k.webp"
@@ -122,71 +130,43 @@
    "ok": false
   },
   "6afbceab9916ea11a21168ec": {
-   "m": "modelos/platinum_3776.glb",
+   "m": "modelos/platinum_3776_rosa.glb",
    "p": "Platinum",
-   "x": {
-    "cuerpo": "texturas/platinum_3776/platinum_3776_century_m_rose_14k.webp"
-   },
+   "t": "cristal:#f4f2f0",
    "ok": false
   },
   "6afbceab9916ea11a21168eb": {
    "m": "modelos/platinum_izumo.glb",
    "p": "Platinum",
-   "t": "#5a2e2a",
-   "r": [
-    "renders_tienda/6afbceab9916ea11a21168eb-cerrada.webp",
-    "renders_tienda/6afbceab9916ea11a21168eb-abierta.webp",
-    "renders_tienda/6afbceab9916ea11a21168eb-capuchon.webp",
-    "renders_tienda/6afbceab9916ea11a21168eb-plumin.webp"
-   ],
+   "x": {
+    "cuerpo": "texturas/platinum_izumo/yakumonuri.webp"
+   },
    "ok": false
   },
   "6afbceab9916ea11a21168ea": {
    "m": "modelos/platinum_izumo.glb",
    "p": "Platinum",
-   "t": "#5a2e2a",
-   "r": [
-    "renders_tienda/6afbceab9916ea11a21168ea-cerrada.webp",
-    "renders_tienda/6afbceab9916ea11a21168ea-abierta.webp",
-    "renders_tienda/6afbceab9916ea11a21168ea-capuchon.webp",
-    "renders_tienda/6afbceab9916ea11a21168ea-plumin.webp"
-   ],
+   "x": {
+    "cuerpo": "texturas/platinum_izumo/yakumonuri.webp"
+   },
    "ok": false
   },
   "6afbceab9916ea11a21168e9": {
    "m": "modelos/platinum_izumo.glb",
    "p": "Platinum",
-   "t": "#3f3532",
-   "r": [
-    "renders_tienda/6afbceab9916ea11a21168e9-cerrada.webp",
-    "renders_tienda/6afbceab9916ea11a21168e9-abierta.webp",
-    "renders_tienda/6afbceab9916ea11a21168e9-capuchon.webp",
-    "renders_tienda/6afbceab9916ea11a21168e9-plumin.webp"
-   ],
+   "t": "#3a1512",
    "ok": false
   },
   "6afbceab9916ea11a21168e8": {
    "m": "modelos/platinum_izumo.glb",
    "p": "Platinum",
    "t": "#1a1a1a",
-   "r": [
-    "renders_tienda/6afbceab9916ea11a21168e8-cerrada.webp",
-    "renders_tienda/6afbceab9916ea11a21168e8-abierta.webp",
-    "renders_tienda/6afbceab9916ea11a21168e8-capuchon.webp",
-    "renders_tienda/6afbceab9916ea11a21168e8-plumin.webp"
-   ],
    "ok": false
   },
   "6afbceab9916ea11a21168e7": {
    "m": "modelos/platinum_izumo.glb",
    "p": "Platinum",
    "t": "#1a1a1a",
-   "r": [
-    "renders_tienda/6afbceab9916ea11a21168e7-cerrada.webp",
-    "renders_tienda/6afbceab9916ea11a21168e7-abierta.webp",
-    "renders_tienda/6afbceab9916ea11a21168e7-capuchon.webp",
-    "renders_tienda/6afbceab9916ea11a21168e7-plumin.webp"
-   ],
    "ok": false
   },
   "6afbceab9916ea11a21168e6": {
@@ -300,13 +280,7 @@
   "6afbceab9916ea11a21168dd": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "metal:#3f9e5a:0.42",
-   "r": [
-    "renders_tienda/6afbceab9916ea11a21168dd-cerrada.webp",
-    "renders_tienda/6afbceab9916ea11a21168dd-abierta.webp",
-    "renders_tienda/6afbceab9916ea11a21168dd-capuchon.webp",
-    "renders_tienda/6afbceab9916ea11a21168dd-plumin.webp"
-   ],
+   "t": "metal:#1f3d2a:0.42",
    "ok": false
   },
   "6afbceab9916ea11a21168dc": {
@@ -524,7 +498,7 @@
   "6a85034d2d25f975bc1f9200": {
    "m": "modelos/laban_skeleton.glb",
    "p": "Laban",
-   "t": "metal:#262d40:0.34",
+   "t": "arcoiris:0.22",
    "ok": false
   },
   "6a850335e4dcccd7a69678d9": {
@@ -661,7 +635,13 @@
    "x": {
     "cuerpo": "texturas/laban_mento/laban_mento_fountain_pen_tiger_twister.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a850267454658486dbd9a33-cerrada.webp",
+    "renders_tienda/6a850267454658486dbd9a33-abierta.webp",
+    "renders_tienda/6a850267454658486dbd9a33-capuchon.webp",
+    "renders_tienda/6a850267454658486dbd9a33-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85025cde789cde94320bd4": {
    "m": "modelos/laban_mento.glb",
@@ -669,7 +649,13 @@
    "x": {
     "cuerpo": "texturas/laban_mento/laban_mento_fountain_pen_tiger_pearl.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a85025cde789cde94320bd4-cerrada.webp",
+    "renders_tienda/6a85025cde789cde94320bd4-abierta.webp",
+    "renders_tienda/6a85025cde789cde94320bd4-capuchon.webp",
+    "renders_tienda/6a85025cde789cde94320bd4-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85025063c3685d8f1a2236": {
    "m": "modelos/laban_mento.glb",
@@ -677,7 +663,13 @@
    "x": {
     "cuerpo": "texturas/laban_mento/laban_mento_terrazzo_pumpkin_fountain_pen.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a85025063c3685d8f1a2236-cerrada.webp",
+    "renders_tienda/6a85025063c3685d8f1a2236-abierta.webp",
+    "renders_tienda/6a85025063c3685d8f1a2236-capuchon.webp",
+    "renders_tienda/6a85025063c3685d8f1a2236-plumin.webp"
+   ],
+   "ok": true
   },
   "6a850246aa6880fec3b41b8b": {
    "m": "modelos/laban_mento.glb",
@@ -685,7 +677,13 @@
    "x": {
     "cuerpo": "texturas/laban_mento/laban_mento_fountain_pen_red_electric.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a850246aa6880fec3b41b8b-cerrada.webp",
+    "renders_tienda/6a850246aa6880fec3b41b8b-abierta.webp",
+    "renders_tienda/6a850246aa6880fec3b41b8b-capuchon.webp",
+    "renders_tienda/6a850246aa6880fec3b41b8b-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85023aab2b15b247525efb": {
    "m": "modelos/laban_mento.glb",
@@ -693,7 +691,13 @@
    "x": {
     "cuerpo": "texturas/laban_mento/laban_mento_fountain_pen_pumpkin_seed.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a85023aab2b15b247525efb-cerrada.webp",
+    "renders_tienda/6a85023aab2b15b247525efb-abierta.webp",
+    "renders_tienda/6a85023aab2b15b247525efb-capuchon.webp",
+    "renders_tienda/6a85023aab2b15b247525efb-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85022ebf6812081fcbd65e": {
    "m": "modelos/laban_mento.glb",
@@ -701,7 +705,13 @@
    "x": {
     "cuerpo": "texturas/laban_mento/laban_mento_fountain_pen_lavender_twister.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a85022ebf6812081fcbd65e-cerrada.webp",
+    "renders_tienda/6a85022ebf6812081fcbd65e-abierta.webp",
+    "renders_tienda/6a85022ebf6812081fcbd65e-capuchon.webp",
+    "renders_tienda/6a85022ebf6812081fcbd65e-plumin.webp"
+   ],
+   "ok": true
   },
   "6a85020e19d6bf38070c22fd": {
    "m": "modelos/laban_mento.glb",
@@ -709,7 +719,13 @@
    "x": {
     "cuerpo": "texturas/laban_mento/laban_mento_fountain_pen_ivory_purple_electric.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a85020e19d6bf38070c22fd-cerrada.webp",
+    "renders_tienda/6a85020e19d6bf38070c22fd-abierta.webp",
+    "renders_tienda/6a85020e19d6bf38070c22fd-capuchon.webp",
+    "renders_tienda/6a85020e19d6bf38070c22fd-plumin.webp"
+   ],
+   "ok": true
   },
   "6a850203631f7113903bda35": {
    "m": "modelos/laban_mento.glb",
@@ -717,7 +733,13 @@
    "x": {
     "cuerpo": "texturas/laban_mento/laban_mento_fountain_pen_ivory_brown_electric.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a850203631f7113903bda35-cerrada.webp",
+    "renders_tienda/6a850203631f7113903bda35-abierta.webp",
+    "renders_tienda/6a850203631f7113903bda35-capuchon.webp",
+    "renders_tienda/6a850203631f7113903bda35-plumin.webp"
+   ],
+   "ok": true
   },
   "6a8501f6fce7b328ecab1e8e": {
    "m": "modelos/laban_mento.glb",
@@ -725,7 +747,13 @@
    "x": {
     "cuerpo": "texturas/laban_mento/laban_mento_fountain_pen_gold_lavender_electric.webp"
    },
-   "ok": false
+   "r": [
+    "renders_tienda/6a8501f6fce7b328ecab1e8e-cerrada.webp",
+    "renders_tienda/6a8501f6fce7b328ecab1e8e-abierta.webp",
+    "renders_tienda/6a8501f6fce7b328ecab1e8e-capuchon.webp",
+    "renders_tienda/6a8501f6fce7b328ecab1e8e-plumin.webp"
+   ],
+   "ok": true
   },
   "6a8501eb384170703b35dd57": {
    "m": "modelos/laban_mento.glb",
@@ -778,13 +806,7 @@
   "6a85018f36e2017d90eae27c": {
    "m": "modelos/laban_gloria.glb",
    "p": "Laban",
-   "t": "#1f3f8f",
-   "r": [
-    "renders_tienda/6a85018f36e2017d90eae27c-cerrada.webp",
-    "renders_tienda/6a85018f36e2017d90eae27c-abierta.webp",
-    "renders_tienda/6a85018f36e2017d90eae27c-capuchon.webp",
-    "renders_tienda/6a85018f36e2017d90eae27c-plumin.webp"
-   ],
+   "t": "#1d3b50",
    "ok": false
   },
   "6a8501807157c1505f7cf7e8": {
@@ -808,15 +830,15 @@
    "ok": false
   },
   "6a8501624b597d03b93da981": {
-   "m": "modelos/laban_galileo.glb",
+   "m": "modelos/laban_galileo_marfil.glb",
    "p": "Laban",
-   "t": "metal:#b76e79:0.34",
+   "t": "metal:#c8907e:0.25",
    "ok": false
   },
   "6a85014c70f122da033354ea": {
    "m": "modelos/laban_galileo.glb",
    "p": "Laban",
-   "t": "metal:#a8a9ad:0.34",
+   "t": "metal:#c8c9cc:0.22",
    "ok": false
   },
   "6a85013d4b6d5d0819203cbb": {
@@ -864,7 +886,9 @@
   "6a8500d9b512b39b4d93738d": {
    "m": "modelos/laban_estaciones.glb",
    "p": "Laban",
-   "t": "#a1835f",
+   "x": {
+    "cuerpo": "texturas/laban_estaciones/laban_damask_fountain_pen.webp"
+   },
    "ok": false
   },
   "6a8500ca5494f59e66086c94": {
@@ -980,7 +1004,7 @@
   "6a84fffa50e12c8cde61b866": {
    "m": "modelos/laban_antique.glb",
    "p": "Laban",
-   "t": "metal:#b76e79:0.34",
+   "t": "metal:#9a7462:0.42",
    "r": [
     "renders_tienda/6a84fffa50e12c8cde61b866-cerrada.webp",
     "renders_tienda/6a84fffa50e12c8cde61b866-abierta.webp",
@@ -992,7 +1016,7 @@
   "6a84ffeebaffe9310021de6a": {
    "m": "modelos/laban_antique.glb",
    "p": "Laban",
-   "t": "metal:#4a4d52:0.34",
+   "t": "metal:#55565a:0.4",
    "r": [
     "renders_tienda/6a84ffeebaffe9310021de6a-cerrada.webp",
     "renders_tienda/6a84ffeebaffe9310021de6a-abierta.webp",
@@ -1004,7 +1028,7 @@
   "6a84ffe11321f8bb39751d1d": {
    "m": "modelos/laban_antique.glb",
    "p": "Laban",
-   "t": "metal:#c9a646:0.34",
+   "t": "metal:#8e7a4e:0.42",
    "r": [
     "renders_tienda/6a84ffe11321f8bb39751d1d-cerrada.webp",
     "renders_tienda/6a84ffe11321f8bb39751d1d-abierta.webp",
@@ -1060,13 +1084,13 @@
   "6a849b8df9dccd922e39261d": {
    "m": "modelos/kaweco_special.glb",
    "p": "Kaweco",
-   "t": "metal:#b5a642:0.34",
+   "t": "metal:#b09060:0.35",
    "ok": false
   },
   "6a849b8df9dccd922e39261c": {
    "m": "modelos/kaweco_special.glb",
    "p": "Kaweco",
-   "t": "metal:#1a1a1a:0.34",
+   "t": "metal:#1c1c1e:0.55",
    "ok": false
   },
   "6a849b8df9dccd922e39261a": {
@@ -1108,26 +1132,26 @@
   "6a849b8df9dccd922e392617": {
    "m": "modelos/kaweco_sport_skyline.glb",
    "p": "Kaweco",
-   "t": "#4a4c50",
+   "t": "#26282b",
    "r": [
     "renders_tienda/6a849b8df9dccd922e392617-cerrada.webp",
     "renders_tienda/6a849b8df9dccd922e392617-abierta.webp",
     "renders_tienda/6a849b8df9dccd922e392617-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e392617-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e392616": {
    "m": "modelos/kaweco_sport_skyline.glb",
    "p": "Kaweco",
-   "t": "#c8642e",
+   "t": "#8a3a22",
    "r": [
     "renders_tienda/6a849b8df9dccd922e392616-cerrada.webp",
     "renders_tienda/6a849b8df9dccd922e392616-abierta.webp",
     "renders_tienda/6a849b8df9dccd922e392616-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e392616-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e392615": {
    "m": "modelos/kaweco_sport_skyline.glb",
@@ -1192,19 +1216,19 @@
   "6a849b8df9dccd922e392607": {
    "m": "modelos/kaweco_sport_skyline.glb",
    "p": "Kaweco",
-   "t": "perla:#c2c8b6",
+   "t": "perla:#c9d3c4",
    "r": [
     "renders_tienda/6a849b8df9dccd922e392607-cerrada.webp",
     "renders_tienda/6a849b8df9dccd922e392607-abierta.webp",
     "renders_tienda/6a849b8df9dccd922e392607-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e392607-plumin.webp"
    ],
-   "ok": true
+   "ok": false
   },
   "6a849b8df9dccd922e392606": {
    "m": "modelos/kaweco_sport_skyline.glb",
    "p": "Kaweco",
-   "t": "perla:#c3cfd6",
+   "t": "perla:#a9c4dc",
    "r": [
     "renders_tienda/6a849b8df9dccd922e392606-cerrada.webp",
     "renders_tienda/6a849b8df9dccd922e392606-abierta.webp",
@@ -1240,37 +1264,19 @@
   "6a849b8df9dccd922e392603": {
    "m": "modelos/kaweco_liliput.glb",
    "p": "Kaweco",
-   "t": "metal:#3b4fa0:0.34",
-   "r": [
-    "renders_tienda/6a849b8df9dccd922e392603-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e392603-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e392603-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e392603-plumin.webp"
-   ],
+   "t": "arcoiris:0.22",
    "ok": false
   },
   "6a849b8df9dccd922e392602": {
    "m": "modelos/kaweco_liliput.glb",
    "p": "Kaweco",
-   "t": "metal:#b87333:0.34",
-   "r": [
-    "renders_tienda/6a849b8df9dccd922e392602-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e392602-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e392602-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e392602-plumin.webp"
-   ],
+   "t": "metal:#b87860:0.3",
    "ok": false
   },
   "6a849b8df9dccd922e392601": {
    "m": "modelos/kaweco_liliput.glb",
    "p": "Kaweco",
-   "t": "metal:#b5a642:0.34",
-   "r": [
-    "renders_tienda/6a849b8df9dccd922e392601-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e392601-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e392601-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e392601-plumin.webp"
-   ],
+   "t": "metal:#a8875a:0.32",
    "ok": false
   },
   "6a849b8df9dccd922e392600": {
@@ -1312,7 +1318,7 @@
   "6a849b8df9dccd922e3925fb": {
    "m": "modelos/kaweco_special.glb",
    "p": "Kaweco",
-   "t": "metal:#6e1a1f:0.34",
+   "t": "metal:#6e1a1f:0.4",
    "ok": false
   },
   "6a849b8df9dccd922e3925fa": {
@@ -1340,39 +1346,27 @@
    "ok": true
   },
   "6a849b8df9dccd922e3925f7": {
-   "m": "modelos/kaweco_sport_metal.glb",
+   "m": "modelos/kaweco_liliput.glb",
    "p": "Kaweco",
-   "t": "metal:#1c5a86:0.3",
-   "r": [
-    "renders_tienda/6a849b8df9dccd922e3925f7-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f7-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f7-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f7-plumin.webp"
-   ],
+   "t": "arcoiris:0.2",
    "ok": false
   },
   "6a849b8df9dccd922e3925f6": {
    "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
-   "t": "metal:#5e7d55:0.34",
+   "t": "metal:#8fae8a:0.34",
    "r": [
     "renders_tienda/6a849b8df9dccd922e3925f6-cerrada.webp",
     "renders_tienda/6a849b8df9dccd922e3925f6-abierta.webp",
     "renders_tienda/6a849b8df9dccd922e3925f6-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925f6-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e3925f5": {
-   "m": "modelos/kaweco_sport_metal.glb",
+   "m": "modelos/kaweco_liliput.glb",
    "p": "Kaweco",
    "t": "metal:#0a87a3:0.34",
-   "r": [
-    "renders_tienda/6a849b8df9dccd922e3925f5-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f5-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f5-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f5-plumin.webp"
-   ],
    "ok": false
   },
   "6a849b8df9dccd922e3925f4": {
@@ -1462,14 +1456,14 @@
   "6a849b8df9dccd922e3925ed": {
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
-   "t": "#5e1a24",
+   "t": "#4a1a1c",
    "r": [
     "renders_tienda/6a849b8df9dccd922e3925ed-cerrada.webp",
     "renders_tienda/6a849b8df9dccd922e3925ed-abierta.webp",
     "renders_tienda/6a849b8df9dccd922e3925ed-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925ed-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e3925ec": {
    "m": "modelos/kaweco_sport.glb",
@@ -1486,14 +1480,14 @@
   "6a849b8df9dccd922e3925eb": {
    "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
-   "t": "metal:#b5a642:0.34",
+   "t": "metal:#a8875a:0.32",
    "r": [
     "renders_tienda/6a849b8df9dccd922e3925eb-cerrada.webp",
     "renders_tienda/6a849b8df9dccd922e3925eb-abierta.webp",
     "renders_tienda/6a849b8df9dccd922e3925eb-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925eb-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e3925ea": {
    "m": "modelos/kaweco_sport.glb",
@@ -1578,14 +1572,14 @@
   "6a849b8df9dccd922e3925e4": {
    "m": "modelos/kaweco_sport_metal.glb",
    "p": "Kaweco",
-   "t": "metal:#b76e79:0.34",
+   "t": "metal:#a8705a:0.34",
    "r": [
     "renders_tienda/6a849b8df9dccd922e3925e4-cerrada.webp",
     "renders_tienda/6a849b8df9dccd922e3925e4-abierta.webp",
     "renders_tienda/6a849b8df9dccd922e3925e4-capuchon.webp",
     "renders_tienda/6a849b8df9dccd922e3925e4-plumin.webp"
    ],
-   "ok": false
+   "ok": true
   },
   "6a849b8df9dccd922e3925e3": {
    "m": "modelos/kaweco_sport_metal.glb",
@@ -1682,7 +1676,7 @@
   "6a848aa2c8f5b250af830e7b": {
    "m": "modelos/laban_skeleton.glb",
    "p": "Laban",
-   "t": "metal:#4a4d52:0.34",
+   "t": "metal:#6b6e72:0.3",
    "r": [
     "renders_tienda/6a848aa2c8f5b250af830e7b-cerrada.webp",
     "renders_tienda/6a848aa2c8f5b250af830e7b-abierta.webp",
@@ -1694,7 +1688,7 @@
   "6a848aa2c8f5b250af830e7a": {
    "m": "modelos/laban_skeleton.glb",
    "p": "Laban",
-   "t": "metal:#b76e79:0.34",
+   "t": "metal:#c99a86:0.25",
    "r": [
     "renders_tienda/6a848aa2c8f5b250af830e7a-cerrada.webp",
     "renders_tienda/6a848aa2c8f5b250af830e7a-abierta.webp",
@@ -1706,7 +1700,7 @@
   "6a848aa2c8f5b250af830e79": {
    "m": "modelos/laban_skeleton.glb",
    "p": "Laban",
-   "t": "metal:#c0c0c0:0.34",
+   "t": "metal:#c8c9cc:0.2",
    "r": [
     "renders_tienda/6a848aa2c8f5b250af830e79-cerrada.webp",
     "renders_tienda/6a848aa2c8f5b250af830e79-abierta.webp",
@@ -1718,7 +1712,7 @@
   "6a848aa2c8f5b250af830e78": {
    "m": "modelos/laban_skeleton.glb",
    "p": "Laban",
-   "t": "metal:#7a5fb0:0.34",
+   "t": "arcoiris:0.22",
    "r": [
     "renders_tienda/6a848aa2c8f5b250af830e78-cerrada.webp",
     "renders_tienda/6a848aa2c8f5b250af830e78-abierta.webp",
@@ -1730,29 +1724,13 @@
   "6a848aa2c8f5b250af830e77": {
    "m": "modelos/laban_formosa_roller.glb",
    "p": "Laban",
-   "x": {
-    "cuerpo": "texturas/laban_formosa_roller/laban_formosa_rollerball.webp"
-   },
-   "r": [
-    "renders_tienda/6a848aa2c8f5b250af830e77-cerrada.webp",
-    "renders_tienda/6a848aa2c8f5b250af830e77-abierta.webp",
-    "renders_tienda/6a848aa2c8f5b250af830e77-capuchon.webp",
-    "renders_tienda/6a848aa2c8f5b250af830e77-plumin.webp"
-   ],
+   "t": "metal:#c8c9cc:0.18",
    "ok": false
   },
   "6a848aa2c8f5b250af830e76": {
    "m": "modelos/laban_formosa.glb",
    "p": "Laban",
-   "x": {
-    "cuerpo": "texturas/laban_formosa/laban_formosa_fountain_pen.webp"
-   },
-   "r": [
-    "renders_tienda/6a848aa2c8f5b250af830e76-cerrada.webp",
-    "renders_tienda/6a848aa2c8f5b250af830e76-abierta.webp",
-    "renders_tienda/6a848aa2c8f5b250af830e76-capuchon.webp",
-    "renders_tienda/6a848aa2c8f5b250af830e76-plumin.webp"
-   ],
+   "t": "metal:#c8c9cc:0.18",
    "ok": false
   },
   "6a848aa2c8f5b250af830e74": {
