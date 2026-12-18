@@ -40,6 +40,10 @@ for m in bpy.data.materials:
                 nt.links.new(src[0], mix.inputs['A']); nt.links.new(mix.outputs['Result'], b.inputs['Base Color'])
             else:
                 b.inputs['Base Color'].default_value = (*col, 1)
+        if metal is None and m.name.startswith('cuerpo') and b.inputs['Metallic'].default_value < 0.5:
+            # resina: menos velo especular para que el dibujo se lea como en la foto
+            b.inputs['Coat Weight'].default_value = min(b.inputs['Coat Weight'].default_value, 0.45)
+            b.inputs['Specular IOR Level'].default_value = 0.3
         if metal is not None:
             b.inputs['Metallic'].default_value = 1.0; b.inputs['Roughness'].default_value = metal
             b.inputs['Coat Weight'].default_value = 0.0
@@ -60,15 +64,15 @@ def bbox(objs):
 # piso que recibe sombra
 bpy.ops.mesh.primitive_plane_add(size=2000); floor = bpy.context.object; floor.is_shadow_catcher = True
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True
-w.node_tree.nodes['Background'].inputs[0].default_value = (0.8, 0.82, 0.86, 1); w.node_tree.nodes['Background'].inputs[1].default_value = 0.35
+w.node_tree.nodes['Background'].inputs[0].default_value = (0.8, 0.82, 0.86, 1); w.node_tree.nodes['Background'].inputs[1].default_value = 0.12
 def area(name, loc, e, s, col=(1, 1, 1)):
     l = bpy.data.lights.new(name, 'AREA'); l.energy = e; l.size = s; l.color = col
     o = bpy.data.objects.new(name, l); sc.collection.objects.link(o); o.location = loc
     d = mathutils.Vector((0, 0, 0)) - o.location; o.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
-area('key', (-160, -120, 260), 4.6e5, 220)
+area('key', (-160, -120, 260), 5.2e5, 140)
 area('fill', (220, -60, 140), 1.6e5, 260, (0.95, 0.97, 1))
 area('rim', (60, 240, 160), 2.4e5, 120)
-area('top', (0, 0, 400), 1.0e5, 400)
+area('top', (0, 0, 400), 0.25e5, 400)
 
 cam_d = bpy.data.cameras.new('cam'); cam_d.lens = 85; cam_d.sensor_width = 36
 cam = bpy.data.objects.new('cam', cam_d); sc.collection.objects.link(cam); sc.camera = cam
