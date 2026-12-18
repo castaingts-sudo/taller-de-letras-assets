@@ -1,0 +1,666 @@
+{
+ "nota": "Medidas en mm por familia de modelo 3D: cerrada, abierta (sin capuchón), posteada, diámetros. \"fuente\" dice de dónde sale cada dato; \"ajustado a foto\" o \"medido sobre foto\" = estimación. piezas = ids de Pen que usan esa familia.",
+ "familias": {
+  "kaweco_sport": {
+   "medidas": {
+    "cerrada": 105.0,
+    "abierta": 98.0,
+    "posteada": 130.0,
+    "cuerpo_diam": 12.4,
+    "capuchon_entre_caras": 13.6,
+    "fuente": "Kaweco / Walmart (AL Sport 107/100/128, Ø13.7) / Yoseka (Steel Sport 103/132)"
+   },
+   "piezas": [
+    "6a849b8df9dccd922e392621",
+    "6a849b8df9dccd922e39261e",
+    "6a849b8df9dccd922e39261a",
+    "6a849b8df9dccd922e392619",
+    "6a849b8df9dccd922e392618",
+    "6a849b8df9dccd922e392617",
+    "6a849b8df9dccd922e392616",
+    "6a849b8df9dccd922e392615",
+    "6a849b8df9dccd922e392609",
+    "6a849b8df9dccd922e392608",
+    "6a849b8df9dccd922e392607",
+    "6a849b8df9dccd922e392606",
+    "6a849b8df9dccd922e3925ff",
+    "6a849b8df9dccd922e3925fa",
+    "6a849b8df9dccd922e3925f4",
+    "6a849b8df9dccd922e3925f3",
+    "6a849b8df9dccd922e3925f2",
+    "6a849b8df9dccd922e3925f1",
+    "6a849b8df9dccd922e3925f0",
+    "6a849b8df9dccd922e3925ef",
+    "6a849b8df9dccd922e3925ee",
+    "6a849b8df9dccd922e3925ed",
+    "6a849b8df9dccd922e3925ec",
+    "6a849b8df9dccd922e3925ea",
+    "6a849b8df9dccd922e3925e9",
+    "6a849b8df9dccd922e3925e8",
+    "6a849b8df9dccd922e3925e7",
+    "6a849b8df9dccd922e3925df",
+    "6a849b8df9dccd922e3925de"
+   ]
+  },
+  "platinum_plaisir": {
+   "medidas": {
+    "cerrada": 142.9,
+    "abierta": 120.9,
+    "posteada": 152.4,
+    "cuerpo_diam": 12.2,
+    "capuchon_diam": 13.6,
+    "grip_diam": 9.8,
+    "fuente": "PenChalet / Endless Pens / Goulet"
+   },
+   "piezas": [
+    "6afbceab9916ea11a21168e6",
+    "6afbceab9916ea11a21168e5",
+    "6afbceab9916ea11a21168e4",
+    "6afbceab9916ea11a21168e3",
+    "6afbceab9916ea11a21168e2",
+    "6afbceab9916ea11a21168e1",
+    "6afbceab9916ea11a21168e0",
+    "6afbceab9916ea11a21168df",
+    "6afbceab9916ea11a21168de",
+    "6afbceab9916ea11a21168dd",
+    "6afbceab9916ea11a21168dc",
+    "6afbceab9916ea11a21168db",
+    "6afbceab9916ea11a21168da",
+    "6afbceab9916ea11a21168d9",
+    "6afbceab9916ea11a21168d8",
+    "6afbceab9916ea11a21168d7"
+   ]
+  },
+  "laban_mento": {
+   "medidas": {
+    "cerrada": 149.7,
+    "abierta": 133.0,
+    "posteada": 169.0,
+    "cuerpo_diam_max": 15.8,
+    "cuerpo_diam_min": 10.6,
+    "seccion_diam": "11.2–13.6",
+    "fuente": "SBRE Brown (Mento Celebration) / Goldspot / Pen Heaven"
+   },
+   "piezas": [
+    "6a8502714b4dbe54fec5e628",
+    "6a850267454658486dbd9a33",
+    "6a85025cde789cde94320bd4",
+    "6a85025063c3685d8f1a2236",
+    "6a850246aa6880fec3b41b8b",
+    "6a85023aab2b15b247525efb",
+    "6a85022ebf6812081fcbd65e",
+    "6a85020e19d6bf38070c22fd",
+    "6a850203631f7113903bda35",
+    "6a8501f6fce7b328ecab1e8e",
+    "6a8501eb384170703b35dd57",
+    "6a8501e0b5b1cc9369f5f537",
+    "6a8501d3a4e3d5a7df3b9ae5",
+    "6a8501c8811de9a05e5d5a43"
+   ]
+  },
+  "laban_rosa": {
+   "medidas": {
+    "cerrada": 143.0,
+    "abierta": 124.0,
+    "posteada": 158.0,
+    "cuerpo_diam": 13.8,
+    "capuchon_diam": 14.6,
+    "grip_diam": 11.0,
+    "fuente": "PenChalet/Endless (143, Ø12.4) ajustado a foto: puro grueso, remates planos dorados, aro ancho greca"
+   },
+   "piezas": [
+    "6a85031a770a35ef88ccc054",
+    "6a85030ddd1204cc8f5802ad",
+    "6a85030069664760a100965c",
+    "6a8502f15abbbc4493c228f0",
+    "6a8502e003f9760caf3878ac",
+    "6a8502d42ca27507611cb495",
+    "6a8502c343764e564bc76861",
+    "6a8502b50453309893ff4656"
+   ]
+  },
+  "laban_antique_ii": {
+   "medidas": {
+    "cerrada": 138.0,
+    "abierta": 121.0,
+    "posteada": 152.0,
+    "cuerpo_diam": 11.4,
+    "capuchon_diam": 13.0,
+    "grip_diam": 8.8,
+    "fuente": "Endless/Yoseka (138, Ø10.8) ajustado a foto: recta, capuchón más ancho, remates planos"
+   },
+   "piezas": [
+    "6a85029a144331f436f3787f",
+    "6a85005f9c90918bb9b4ee15",
+    "6a85004f1f181ac8aea6f375",
+    "6a85003f407bfa1be23b2dac",
+    "6a8500223f7c1c487e266cdb",
+    "6a850016c1af20d6450489ba",
+    "6a85000805934c1d6b76ef4d",
+    "6a84feeb730f9f31c4c14a77"
+   ]
+  },
+  "kaweco_liliput": {
+   "medidas": {
+    "cerrada": 97.0,
+    "abierta": 87.0,
+    "posteada": 126.0,
+    "cuerpo_diam": 9.3,
+    "capuchon_diam": 9.4,
+    "grip_diam": 8.0,
+    "fuente": "Kaweco (9.7/8.7/12.5–12.6 cm) / Walmart / Endless Pens"
+   },
+   "piezas": [
+    "6a849b8df9dccd922e392605",
+    "6a849b8df9dccd922e392604",
+    "6a849b8df9dccd922e392603",
+    "6a849b8df9dccd922e392602",
+    "6a849b8df9dccd922e392601",
+    "6a849b8df9dccd922e392600"
+   ]
+  },
+  "kaweco_perkeo": {
+   "medidas": {
+    "cerrada": 135.0,
+    "abierta": 124.0,
+    "posteada": 158.0,
+    "cuerpo_diam": 12.4,
+    "capuchon_diam": 13.8,
+    "grip_diam": 9.8,
+    "fuente": "Kaweco / Goulet (138.6 cerrada, 158.1 posteada) / Heide"
+   },
+   "piezas": [
+    "6a849b8df9dccd922e392614",
+    "6a849b8df9dccd922e39260d"
+   ]
+  },
+  "kaweco_special": {
+   "medidas": {
+    "cerrada": 141.0,
+    "abierta": 127.0,
+    "posteada": 168.0,
+    "cuerpo_diam": 10.4,
+    "capuchon_diam": 11.0,
+    "grip_diam": 8.6,
+    "fuente": "Cult Pens (AL Special 141.2, Ø10.4) / Yoseka (Brass 14.1 / 16.8 cm)"
+   },
+   "piezas": [
+    "6a849b8df9dccd922e39261d",
+    "6a849b8df9dccd922e39261c",
+    "6a849b8df9dccd922e3925fb"
+   ]
+  },
+  "kaweco_dia2": {
+   "medidas": {
+    "cerrada": 133.0,
+    "abierta": 125.0,
+    "posteada": 159.0,
+    "cuerpo_diam": 12.5,
+    "capuchon_diam": 13.4,
+    "grip_diam": 9.6,
+    "fuente": "PenChalet (132.1 / 125 / 161.9) / Archer (133 / 125 / 159, Ø12.5)"
+   },
+   "piezas": [
+    "6a849b8df9dccd922e3925fd",
+    "6a849b8df9dccd922e3925fc"
+   ]
+  },
+  "kaweco_original": {
+   "medidas": {
+    "cerrada": 127.0,
+    "abierta": 117.0,
+    "posteada": 160.0,
+    "cuerpo_diam": 11.4,
+    "capuchon_diam": 12.4,
+    "grip_diam": 9.4,
+    "fuente": "Kaweco Original 250 (127 cerrada / 169 posteada, Walmart); abierta y Ø medidos sobre foto"
+   },
+   "piezas": [
+    "6a849b8df9dccd922e39260b",
+    "6a849b8df9dccd922e39260a"
+   ]
+  },
+  "laban_canyon": {
+   "medidas": {
+    "cerrada": 138.0,
+    "abierta": 125.0,
+    "posteada": 158.0,
+    "cuerpo_diam": 13.6,
+    "capuchon_diam": 14.4,
+    "grip_diam": 10.6,
+    "fuente": "Endless Pens (138 / 125, Ø12.7) ajustado a foto: remates planos con disco dorado"
+   },
+   "piezas": [
+    "6a8500ca5494f59e66086c94",
+    "6a8500bf74db798123981510",
+    "6a8500b4e0318a79135cf65e",
+    "6a8500a820a160140367a2e4",
+    "6a85009da9d03d2625e63714"
+   ]
+  },
+  "laban_taroko": {
+   "medidas": {
+    "cerrada": 145.0,
+    "abierta": 128.0,
+    "posteada": 160.0,
+    "cuerpo_diam": 14.2,
+    "capuchon_diam": 15.2,
+    "grip_diam": 10.8,
+    "fuente": "Pen Heaven (145/160, Ø13.1) + Laban Lake Reflection: puro grueso, extremos redondeados, clip lágrima, aro ancho"
+   },
+   "piezas": [
+    "6a8503c39a2a2f3d65ab99d8",
+    "6a8503b9ae04ef63db79f31b",
+    "6a8503a751ec8612cbff6a4e",
+    "6a85039d6504591bd9b45243",
+    "6a85038d527feeb7843ad597",
+    "6afbd1aa9cd5d9708fe46cac"
+   ]
+  },
+  "laban_gloria": {
+   "medidas": {
+    "cerrada": 134.0,
+    "abierta": 121.0,
+    "posteada": 152.0,
+    "cuerpo_diam": 12.6,
+    "capuchon_diam": 13.4,
+    "grip_diam": 10.0,
+    "fuente": "PenChalet (134 cerrada); abierta, posteada y Ø medidos sobre foto"
+   },
+   "piezas": [
+    "6a85018f36e2017d90eae27c",
+    "6a8501807157c1505f7cf7e8"
+   ]
+  },
+  "laban_antique": {
+   "medidas": {
+    "cerrada": 137.0,
+    "abierta": 122.0,
+    "posteada": 150.0,
+    "cuerpo_diam": 11.0,
+    "capuchon_diam": 11.8,
+    "grip_diam": 9.4,
+    "fuente": "estimado sobre foto (familia Antique II: 138 / 120 / 152)"
+   },
+   "piezas": [
+    "6a84fffa50e12c8cde61b866",
+    "6a84ffeebaffe9310021de6a",
+    "6a84ffe11321f8bb39751d1d"
+   ]
+  },
+  "laban_flora": {
+   "medidas": {
+    "cerrada": 141.0,
+    "abierta": 125.0,
+    "posteada": 158.0,
+    "cuerpo_diam": 14.0,
+    "capuchon_diam": 14.8,
+    "grip_diam": 10.4,
+    "fuente": "foto: cuerpo metálico grabado en escamas, grueso, remates domo"
+   },
+   "piezas": [
+    "6a85012e6e90b7773a8a254e",
+    "6a85011fd0263dc5abc79f89",
+    "6a850110a365c025726fd4ff"
+   ]
+  },
+  "laban_galileo": {
+   "medidas": {
+    "cerrada": 142.0,
+    "abierta": 127.0,
+    "posteada": 160.0,
+    "cuerpo_diam": 14.0,
+    "capuchon_diam": 14.8,
+    "grip_diam": 10.6,
+    "fuente": "foto: cuerpo de filigrana metálica sobre resina, grueso, remates planos"
+   },
+   "piezas": [
+    "6a8501624b597d03b93da981",
+    "6a85014c70f122da033354ea"
+   ]
+  },
+  "laban_skeleton": {
+   "medidas": {
+    "cerrada": 140.0,
+    "abierta": 126.0,
+    "posteada": 158.0,
+    "cuerpo_diam": 13.0,
+    "capuchon_diam": 13.8,
+    "grip_diam": 10.0,
+    "fuente": "estimado sobre foto"
+   },
+   "piezas": [
+    "6a850376972350c59be55770",
+    "6a85034d2d25f975bc1f9200",
+    "6a848aa2c8f5b250af830e7b",
+    "6a848aa2c8f5b250af830e7a",
+    "6a848aa2c8f5b250af830e79",
+    "6a848aa2c8f5b250af830e78"
+   ]
+  },
+  "laban_abalone": {
+   "medidas": {
+    "cerrada": 140.0,
+    "abierta": 125.0,
+    "posteada": 157.0,
+    "cuerpo_diam": 13.0,
+    "capuchon_diam": 13.8,
+    "grip_diam": 10.0,
+    "fuente": "estimado sobre foto"
+   },
+   "piezas": [
+    "6a848aa2c8f5b250af830e73",
+    "6a848aa2c8f5b250af830e72"
+   ]
+  },
+  "laban_oceana": {
+   "medidas": {
+    "cerrada": 140.0,
+    "abierta": 125.0,
+    "posteada": 157.0,
+    "cuerpo_diam": 13.6,
+    "capuchon_diam": 14.4,
+    "grip_diam": 10.4,
+    "fuente": "estimado sobre foto"
+   },
+   "piezas": [
+    "6afbd1aa9cd5d9708fe46ca8",
+    "6afbd1aa9cd5d9708fe46ca7"
+   ]
+  },
+  "laban_mirage": {
+   "medidas": {
+    "cerrada": 145.0,
+    "abierta": 130.0,
+    "posteada": 162.0,
+    "cuerpo_diam": 13.4,
+    "capuchon_diam": 14.2,
+    "grip_diam": 10.4,
+    "fuente": "estimado sobre foto"
+   },
+   "piezas": [
+    "6afbd1aa9cd5d9708fe46cad",
+    "6ac1c1112c68e2d4209da2a2",
+    "6a8500e805934c1d6b7700c6",
+    "6a85006f87a2e52193df6268"
+   ]
+  },
+  "laban_formosa": {
+   "medidas": {
+    "cerrada": 140.0,
+    "abierta": 125.0,
+    "posteada": 157.0,
+    "cuerpo_diam": 13.0,
+    "capuchon_diam": 13.8,
+    "grip_diam": 10.0,
+    "fuente": "estimado sobre foto"
+   },
+   "piezas": [
+    "6a848aa2c8f5b250af830e76"
+   ]
+  },
+  "platinum_3776": {
+   "medidas": {
+    "cerrada": 139.5,
+    "abierta": 122.0,
+    "posteada": 157.0,
+    "cuerpo_diam": 13.9,
+    "capuchon_diam": 15.5,
+    "grip_diam": 10.4,
+    "fuente": "Platinum #3776 Century: 139.5 cerrada, Ø15.5 capuchón (ficha Platinum); abierta y posteada medidas sobre foto"
+   },
+   "piezas": [
+    "6afbceab9916ea11a21168f1",
+    "6afbceab9916ea11a21168f0",
+    "6afbceab9916ea11a21168ef",
+    "6afbceab9916ea11a21168ee",
+    "6afbceab9916ea11a21168ed",
+    "6afbceab9916ea11a21168ec"
+   ]
+  },
+  "platinum_3776_travia": {
+   "medidas": {
+    "cerrada": 139.5,
+    "abierta": 122.0,
+    "posteada": 157.0,
+    "cuerpo_diam": 13.9,
+    "capuchon_diam": 15.5,
+    "grip_diam": 10.4,
+    "fuente": "Platinum #3776 Century (139.5 cerrada, Ø15.5); Travia: puntas planas como la #3776 de 1978"
+   },
+   "piezas": [
+    "6afbceab9916ea11a21168d6"
+   ]
+  },
+  "platinum_izumo": {
+   "medidas": {
+    "cerrada": 145.0,
+    "abierta": 127.0,
+    "posteada": 165.0,
+    "cuerpo_diam": 15.2,
+    "capuchon_diam": 16.4,
+    "grip_diam": 11.4,
+    "fuente": "estimado sobre foto (Izumo grande, mayor que #3776)"
+   },
+   "piezas": [
+    "6afbceab9916ea11a21168eb",
+    "6afbceab9916ea11a21168ea",
+    "6afbceab9916ea11a21168e9",
+    "6afbceab9916ea11a21168e8",
+    "6afbceab9916ea11a21168e7",
+    "6a85019e85782572224bc984",
+    "6a848aa2c8f5b250af830e7c"
+   ]
+  },
+  "platinum_biso": {
+   "medidas": {
+    "cerrada": 140.0,
+    "abierta": 124.0,
+    "posteada": 156.0,
+    "cuerpo_diam": 13.0,
+    "capuchon_diam": 13.8,
+    "grip_diam": 10.2,
+    "fuente": "estimado sobre foto"
+   },
+   "piezas": [
+    "6afbceab9916ea11a21168f3",
+    "6afbceab9916ea11a21168f2"
+   ]
+  },
+  "pelikan_toledo": {
+   "medidas": {
+    "cerrada": 133.0,
+    "abierta": 123.0,
+    "posteada": 152.0,
+    "cuerpo_diam": 11.8,
+    "capuchon_diam": 12.6,
+    "grip_diam": 9.6,
+    "fuente": "Pelikan Toledo M700: ~133 cerrada (estimado), Ø11.8"
+   },
+   "piezas": [
+    "6ac0595a9b00a05607510afc",
+    "6abe7215232d60c4dab074ed"
+   ]
+  },
+  "visconti_maze": {
+   "medidas": {
+    "cerrada": 146.0,
+    "abierta": 131.0,
+    "posteada": 165.0,
+    "cuerpo_diam": 15.6,
+    "capuchon_diam": 16.6,
+    "grip_diam": 11.6,
+    "fuente": "estimado sobre foto"
+   },
+   "piezas": [
+    "6a9b43f57b6bebb22e2117d8"
+   ]
+  },
+  "laban_estaciones": {
+   "medidas": {
+    "cerrada": 142.0,
+    "abierta": 124.0,
+    "posteada": 158.0,
+    "cuerpo_diam": 13.6,
+    "capuchon_diam": 14.4,
+    "grip_diam": 10.4,
+    "fuente": "estimado sobre foto (Sun, Snow, Ocean, Lagoon, Damask, Wisteria: capuchón marfil, cuerpo de color)"
+   },
+   "piezas": [
+    "6a8503d082af1f31354385cb",
+    "6a850383c81e846e91471af5",
+    "6a8503596ed7950736eef452",
+    "6a85032636e2017d90eae961",
+    "6a85027f0fb50edb98400c4f",
+    "6a8501adffefa79c329e3c71",
+    "6a85016f9723f207b0e40de3",
+    "6a85013d4b6d5d0819203cbb",
+    "6a85010144e876e1a131ffcb",
+    "6a8500d9b512b39b4d93738d"
+   ]
+  },
+  "laban_cambridge": {
+   "medidas": {
+    "cerrada": 142.0,
+    "abierta": 124.0,
+    "posteada": 158.0,
+    "cuerpo_diam": 13.6,
+    "capuchon_diam": 14.4,
+    "grip_diam": 10.4,
+    "fuente": "estimado sobre foto (capuchón negro, cuerpo marfil)"
+   },
+   "piezas": [
+    "6a85008a6368b06576a70244"
+   ]
+  },
+  "laban_solar": {
+   "medidas": {
+    "cerrada": 140.0,
+    "abierta": 125.0,
+    "posteada": 157.0,
+    "cuerpo_diam": 13.0,
+    "capuchon_diam": 13.8,
+    "grip_diam": 10.0,
+    "fuente": "estimado sobre foto"
+   },
+   "piezas": [
+    "6a8503653457584184eea972"
+   ]
+  },
+  "laban_pocket": {
+   "medidas": {
+    "cerrada": 108.0,
+    "abierta": 96.0,
+    "posteada": 138.0,
+    "cuerpo_diam": 13.4,
+    "capuchon_diam": 14.2,
+    "grip_diam": 10.2,
+    "fuente": "estimado sobre foto (pluma de bolsillo, capuchón de rosca, se postea)"
+   },
+   "piezas": [
+    "6a850335e4dcccd7a69678d9",
+    "6a8502a8df5adfa042c699d1",
+    "6a85007e8f8ed5b54dbe4d6d"
+   ]
+  },
+  "platinum_escritorio": {
+   "medidas": {
+    "cerrada": 185.0,
+    "abierta": 172.0,
+    "posteada": 190.0,
+    "cuerpo_diam": 9.6,
+    "capuchon_diam": 10.6,
+    "grip_diam": 8.6,
+    "fuente": "estimado sobre foto (pluma de escritorio Platinum: cola larga afilada, capuchón corto)"
+   },
+   "piezas": [
+    "6afbceab9916ea11a21168bc",
+    "6afbceab9916ea11a21168bb"
+   ]
+  },
+  "laban_mirage_roller": {
+   "medidas": {
+    "cerrada": 145.0,
+    "abierta": 130.0,
+    "posteada": 162.0,
+    "cuerpo_diam": 13.4,
+    "capuchon_diam": 14.2,
+    "grip_diam": 10.4,
+    "fuente": "estimado sobre foto"
+   },
+   "piezas": [
+    "6afbd1aa9cd5d9708fe46cb0",
+    "6afbd1aa9cd5d9708fe46caf",
+    "6afbd1aa9cd5d9708fe46cae"
+   ]
+  },
+  "laban_formosa_roller": {
+   "medidas": {
+    "cerrada": 140.0,
+    "abierta": 125.0,
+    "posteada": 157.0,
+    "cuerpo_diam": 13.0,
+    "capuchon_diam": 13.8,
+    "grip_diam": 10.0,
+    "fuente": "estimado sobre foto"
+   },
+   "piezas": [
+    "6a848aa2c8f5b250af830e77"
+   ]
+  },
+  "laban_gloria_roller": {
+   "medidas": {
+    "cerrada": 134.0,
+    "abierta": 121.0,
+    "posteada": 152.0,
+    "cuerpo_diam": 12.6,
+    "capuchon_diam": 13.4,
+    "grip_diam": 10.0,
+    "fuente": "PenChalet (134 cerrada); abierta, posteada y Ø medidos sobre foto"
+   },
+   "piezas": [
+    "6afbd1aa9cd5d9708fe46cab",
+    "6afbd1aa9cd5d9708fe46caa",
+    "6afbd1aa9cd5d9708fe46ca9",
+    "6a848aa2c8f5b250af830e7d"
+   ]
+  },
+  "kaweco_sport_metal": {
+   "medidas": {
+    "cerrada": 105.0,
+    "abierta": 98.0,
+    "posteada": 130.0,
+    "cuerpo_diam": 12.4,
+    "capuchon_entre_caras": 13.6,
+    "fuente": "Kaweco / Walmart (AL Sport 107/100/128, Ø13.7) / Yoseka (Steel Sport 103/132)"
+   },
+   "piezas": [
+    "6a849b8df9dccd922e392622",
+    "6a849b8df9dccd922e3925f9",
+    "6a849b8df9dccd922e3925f7",
+    "6a849b8df9dccd922e3925f6",
+    "6a849b8df9dccd922e3925f5",
+    "6a849b8df9dccd922e3925eb",
+    "6a849b8df9dccd922e3925e6",
+    "6a849b8df9dccd922e3925e5",
+    "6a849b8df9dccd922e3925e4",
+    "6a849b8df9dccd922e3925e3",
+    "6a849b8df9dccd922e3925e2",
+    "6a849b8df9dccd922e3925e1",
+    "6a849b8df9dccd922e3925e0"
+   ]
+  },
+  "pelikan_souveran": {
+   "medidas": {
+    "cerrada": 142.0,
+    "abierta": 125.0,
+    "posteada": 168.0,
+    "cuerpo_diam": 13.0,
+    "capuchon_diam": 14.6,
+    "grip_diam": 10.6,
+    "fuente": "Pelikan Souverän M800 (142 / 168, Ø13): solo para la imagen de Marcas"
+   },
+   "piezas": []
+  }
+ }
+}
