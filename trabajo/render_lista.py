@@ -12,7 +12,8 @@ CONV = ("import bpy,sys; a=sys.argv[sys.argv.index('--')+1:]; im=bpy.data.images
         "s.file_format='WEBP'; s.color_mode='RGBA'; s.quality=90; im.save_render(a[1], scene=bpy.context.scene)")
 cat = json.load(open(f'{R}/catalogo3d.json'))['piezas']
 ids = [l.split()[0] for l in open(lista) if l.strip() and not l.startswith('#')]
-os.makedirs(f'{R}/renders_tienda', exist_ok=True)
+SAL = 'renders_estudio' if os.environ.get('TDL_ESTUDIO') == '1' else 'renders_tienda'
+os.makedirs(f'{R}/{SAL}', exist_ok=True)
 log = open(f'{R}/trabajo/log_{os.path.basename(lista)[:-4]}.txt', 'a')
 tmp = tempfile.mkdtemp()
 for pid in ids:
@@ -36,7 +37,7 @@ for pid in ids:
     for k in nombres:
         png = f'{base}-{k}.png'
         if os.path.exists(png):
-            dst = f'{R}/renders_tienda/{pid}-{k}.webp'
+            dst = f'{R}/{SAL}/{pid}-{k}.webp'
             if CWEBP: subprocess.run([CWEBP, '-quiet', '-q', '90', '-alpha_q', '100', png, '-o', dst])
             else: subprocess.run([B, '-b', '--factory-startup', '--python-expr', CONV, '--', png, dst], capture_output=True)
         else: ok = False

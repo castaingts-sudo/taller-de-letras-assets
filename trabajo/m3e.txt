@@ -1,0 +1,17 @@
+# Luz de estudio (TDL_ESTUDIO=1): Platinum Plaisir
+6afbceab9916ea11a21168e6  # Platinum Plaisir Negro Mate M
+6afbceab9916ea11a21168e5  # Platinum Plaisir Frosty Azul M
+6afbceab9916ea11a21168e4  # Platinum Plaisir Frosty Azul F
+6afbceab9916ea11a21168e3  # Platinum Plaisir Ice Blanco M
+6afbceab9916ea11a21168e2  # Platinum Plaisir Ice Blanco F
+6afbceab9916ea11a21168e1  # Platinum Plaisir Roja M
+6afbceab9916ea11a21168e0  # Platinum Plaisir Roja F
+6afbceab9916ea11a21168df  # Platinum Plaisir Azul M
+6afbceab9916ea11a21168de  # Platinum Plaisir Azul F
+6afbceab9916ea11a21168dd  # Platinum Plaisir Verde F
+6afbceab9916ea11a21168dc  # Platinum Plaisir Violeta F
+6afbceab9916ea11a21168db  # Platinum Plaisir Nova Naranja M
+6afbceab9916ea11a21168da  # Platinum Plaisir Nova Naranja F
+6afbceab9916ea11a21168d9  # Platinum Plaisir Rosa F
+6afbceab9916ea11a21168d8  # Platinum Plaisir Negro M
+6afbceab9916ea11a21168d7  # Platinum Plaisir Negro F
