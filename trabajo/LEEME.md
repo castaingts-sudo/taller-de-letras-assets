@@ -9,9 +9,12 @@ python3 trabajo/render_lista.py trabajo/m1.txt     # o trabajo/m3.txt
 ```
 
 - Requiere Blender 5.x en /Applications (o variable BLENDER=/ruta/al/binario). cwebp es opcional.
-- Salida: `renders_tienda/<penId>-cerrada.webp` y `renders_tienda/<penId>-abierta.webp`.
+- Salida por pluma (4 vistas): `renders_tienda/<penId>-cerrada.webp`, `-capuchon.webp` (detalle de capuchón y clip), `-abierta.webp` y `-plumin.webp` (detalle del plumín).
 - Salta lo que ya existe; se puede cortar y relanzar. Log en `trabajo/log_<lista>.txt`.
 - Al terminar: `git add renders_tienda trabajo/log_*.txt && git commit -m "renders <mac>" && git pull --rebase && git push`.
 - La Studio revisa cada render contra la foto y pone `r` y `ok` en catalogo3d.json. No editen catalogo3d.json.
 
 Scripts: `render_tienda.py` (plumas), `render_objeto.py` (tintas/accesorios), `render_lista.py` (lote).
+
+## Nota 18-dic
+La M1 no arrancó: la Studio toma sus 21 piezas (m1.txt). Si la M3 ya empezó con la versión de 2 vistas, haga git pull y relance: completará capuchon y plumin.

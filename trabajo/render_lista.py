@@ -19,7 +19,7 @@ for pid in ids:
     e = cat.get(pid)
     if not e: print('NO_EN_CATALOGO', pid, file=log, flush=True); continue
     obj = e['p'] == 'Objeto'
-    nombres = ('frente', 'tres_cuartos') if obj else ('cerrada', 'abierta')
+    nombres = ('frente', 'tres_cuartos') if obj else ('cerrada', 'capuchon', 'abierta', 'plumin')
     if all(os.path.exists(f'{R}/renders_tienda/{pid}-{k}.webp') for k in nombres): continue
     t0 = time.time(); glb = f'{R}/{e["m"]}'; base = f'{tmp}/{pid}'
     if obj:

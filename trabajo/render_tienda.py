@@ -115,11 +115,29 @@ def encuadrar():
     d = mathutils.Vector((c.x, c.y, c.z * 0.5)) - cam.location
     cam.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
 
+def macro(objs_obj, ancho, centro=None):
+    # acercamiento: centro en el objeto, encuadre de 'ancho' mm, cámara baja y de lado
+    lo, hi = bbox(objs_obj); c = centro if centro is not None else (lo + hi) / 2
+    dist = ancho / 36 * 85
+    cam.location = (c.x + dist * 0.30, c.y - dist * 0.62, c.z + dist * 0.72)
+    d = c - cam.location; cam.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
+
+def con_hijos(o):
+    return [o] + [h for h in o.children_recursive if h.type == 'MESH']
+
 pose(False)
 encuadrar()
 if SOLO in (None, 'cerrada'):
     sc.render.filepath = OUTB + '-cerrada' + EXT; bpy.ops.render.render(write_still=True)
-if SOLO in (None, 'abierta') and cap:
+if SOLO in (None, 'capuchon') and cap:
+    # punta del capuchón (lado contrario al plumín) con clip/aro
+    vs = [o.matrix_world @ v.co for o in con_hijos(cap) for v in o.data.vertices]
+    nb = objs.get('nib'); lo_n, hi_n = bbox([nb]) if nb else bbox(pieces); pn = (lo_n + hi_n) / 2
+    far = max(vs, key=lambda v: (v - pn).length); dirv = (far - pn).normalized()
+    macro(con_hijos(cap), 60, far - dirv * 22)
+    sc.render.filepath = OUTB + '-capuchon' + EXT; bpy.ops.render.render(write_still=True)
+    encuadrar()
+if SOLO in (None, 'abierta', 'plumin') and cap:
     # quitar el capuchón y ponerlo al lado, paralelo
     mw = cap.matrix_world.copy()
     cap.parent = None; cap.matrix_world = mw
@@ -137,5 +155,12 @@ if SOLO in (None, 'abierta') and cap:
     cap.location.z -= lo2.z
     bpy.context.view_layer.update()
     encuadrar()
-    sc.render.filepath = OUTB + '-abierta' + EXT; bpy.ops.render.render(write_still=True)
+    if SOLO in (None, 'abierta'):
+        sc.render.filepath = OUTB + '-abierta' + EXT; bpy.ops.render.render(write_still=True)
+    nib = objs.get('nib')
+    if nib and SOLO in (None, 'plumin'):
+        cap.hide_render = True
+        for h in cap.children_recursive: h.hide_render = True
+        macro(con_hijos(nib) + ([objs['section']] if 'section' in objs else []), 48)
+        sc.render.filepath = OUTB + '-plumin' + EXT; bpy.ops.render.render(write_still=True)
 print('RENDER_OK', OUTB)
