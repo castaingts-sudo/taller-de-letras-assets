@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@2b3fe090841da5e90c36e69984006f034fe3a4c7/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@344e811e68b34163a6c27d6a85bcaad5438af428/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -1814,10 +1814,10 @@
    "p": "Kaweco",
    "t": "frost:#d6ee45",
    "r": [
-    "renders_tienda/6a849b8df9dccd922e3925ff-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e3925ff-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e3925ff-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e3925ff-plumin.webp"
+    "renders_web/6a849b8df9dccd922e3925ff-cerrada.webp",
+    "renders_web/6a849b8df9dccd922e3925ff-abierta.webp",
+    "renders_web/6a849b8df9dccd922e3925ff-capuchon.webp",
+    "renders_web/6a849b8df9dccd922e3925ff-plumin.webp"
    ],
    "ok": true
   },
@@ -1874,10 +1874,10 @@
    "p": "Kaweco",
    "t": "metal:#8a2233:0.34",
    "r": [
-    "renders_tienda/6a849b8df9dccd922e3925f9-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f9-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f9-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f9-plumin.webp"
+    "renders_web/6a849b8df9dccd922e3925f9-cerrada.webp",
+    "renders_web/6a849b8df9dccd922e3925f9-abierta.webp",
+    "renders_web/6a849b8df9dccd922e3925f9-capuchon.webp",
+    "renders_web/6a849b8df9dccd922e3925f9-plumin.webp"
    ],
    "ok": true
   },
@@ -1934,10 +1934,10 @@
    "p": "Kaweco",
    "t": "perla:#b68a5c",
    "r": [
-    "renders_tienda/6a849b8df9dccd922e3925f3-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f3-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f3-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e3925f3-plumin.webp"
+    "renders_web/6a849b8df9dccd922e3925f3-cerrada.webp",
+    "renders_web/6a849b8df9dccd922e3925f3-abierta.webp",
+    "renders_web/6a849b8df9dccd922e3925f3-capuchon.webp",
+    "renders_web/6a849b8df9dccd922e3925f3-plumin.webp"
    ],
    "ok": true
   },
@@ -2146,10 +2146,10 @@
    "p": "Kaweco",
    "t": "metal:#7e1f25:0.34",
    "r": [
-    "renders_tienda/6a849b8df9dccd922e3925e2-cerrada.webp",
-    "renders_tienda/6a849b8df9dccd922e3925e2-abierta.webp",
-    "renders_tienda/6a849b8df9dccd922e3925e2-capuchon.webp",
-    "renders_tienda/6a849b8df9dccd922e3925e2-plumin.webp"
+    "renders_web/6a849b8df9dccd922e3925e2-cerrada.webp",
+    "renders_web/6a849b8df9dccd922e3925e2-abierta.webp",
+    "renders_web/6a849b8df9dccd922e3925e2-capuchon.webp",
+    "renders_web/6a849b8df9dccd922e3925e2-plumin.webp"
    ],
    "ok": true
   },
