@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@3acf1818e00ab4f3fac264ca802eade895a8795b/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@169c99133f792e94a11824145b67c1fd37aab196/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -1595,7 +1595,7 @@
   "6a84ffe11321f8bb39751d1d": {
    "m": "modelos/laban_antique.glb",
    "p": "Laban",
-   "t": "metal:#6a5634:0.55",
+   "t": "metal:#7a5636:0.55",
    "r": [
     "renders_web/6a84ffe11321f8bb39751d1d-cerrada.webp",
     "renders_web/6a84ffe11321f8bb39751d1d-abierta.webp",
