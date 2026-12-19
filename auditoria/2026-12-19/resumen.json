@@ -325,14 +325,18 @@
   "problemas": [
    "falta perilla negra e impresión Laban"
   ],
-  "visor_v3": "glb v3 de pie, con émbolo y perilla visibles"
+  "visor_v3": "glb v3 de pie, con émbolo y perilla visibles",
+  "arreglo_19dic": "tubo ahumado, boquilla negra y perilla negra",
+  "nota_despues": 4
  },
  "6a8493b8c262e87979b1ca2a": {
   "nota": 3,
   "problemas": [
    "falta perilla plateada moleteada"
   ],
-  "visor_v3": "glb v3 de pie, con émbolo y perilla visibles"
+  "visor_v3": "glb v3 de pie, con émbolo y perilla visibles",
+  "arreglo_19dic": "tubo ahumado, boquilla negra",
+  "nota_despues": 3
  },
  "6a8493b8c262e87979b1ca28": {
   "nota": 3,
