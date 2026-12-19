@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@19a8457f4fa76228b49b63001fb1a759572e28cb/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@415484e42d9ea31b6376737f4e9db58db98f681b/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -2985,7 +2985,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168b9": {
-   "m": "modelos/convertidor_oro.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168b9.glb",
    "p": "Objeto",
    "r": [
     "renders_tienda/6afbceab9916ea11a21168b9-frente.webp",
@@ -2994,7 +2994,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168b8": {
-   "m": "modelos/convertidor_plata.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168b8.glb",
    "p": "Objeto",
    "r": [
     "renders_tienda/6afbceab9916ea11a21168b8-frente.webp",
@@ -3003,7 +3003,7 @@
    "ok": true
   },
   "6a8493b8c262e87979b1ca2c": {
-   "m": "modelos/laban_tintero_cristal.glb",
+   "m": "modelos/objetos_v3/6a8493b8c262e87979b1ca2c.glb",
    "p": "Objeto",
    "r": [
     "renders_tienda/6a8493b8c262e87979b1ca2c-frente.webp",
@@ -3012,7 +3012,7 @@
    "ok": true
   },
   "6a8493b8c262e87979b1ca2b": {
-   "m": "modelos/convertidor_deluxe.glb",
+   "m": "modelos/objetos_v3/6a8493b8c262e87979b1ca2b.glb",
    "p": "Objeto",
    "r": [
     "renders_tienda/6a8493b8c262e87979b1ca2b-frente.webp",
@@ -3021,7 +3021,7 @@
    "ok": true
   },
   "6a8493b8c262e87979b1ca2a": {
-   "m": "modelos/convertidor_estandar.glb",
+   "m": "modelos/objetos_v3/6a8493b8c262e87979b1ca2a.glb",
    "p": "Objeto",
    "r": [
     "renders_tienda/6a8493b8c262e87979b1ca2a-frente.webp",
