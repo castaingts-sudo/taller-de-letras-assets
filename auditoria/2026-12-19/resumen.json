@@ -89,8 +89,8 @@
   "problemas": [
    "sin patrón guilloché"
   ],
-  "arreglo_19dic": "negro más profundo; falta el relieve guilloché (modelo nuevo)",
-  "nota_despues": 3
+  "arreglo_19dic": "negro mate con relieve guilloché de ondas (normal map en kaweco_sport_guilloche.glb)",
+  "nota_despues": 4
  },
  "6a849b8df9dccd922e3925ee": {
   "nota": 4,
@@ -337,8 +337,8 @@
    "falta perilla plateada moleteada"
   ],
   "visor_v3": "glb v3 de pie, con émbolo y perilla visibles",
-  "arreglo_19dic": "tubo ahumado, boquilla negra",
-  "nota_despues": 3
+  "arreglo_19dic": "tubo ahumado con «Laban» impreso, boquilla negra, perilla moleteada gris oscuro",
+  "nota_despues": 4
  },
  "6a8493b8c262e87979b1ca28": {
   "nota": 3,
@@ -517,7 +517,9 @@
   "nota": 3,
   "problemas": [
    "color de la variante Silver"
-  ]
+  ],
+  "arreglo_19dic": "celosía de escamas oro rosa sobre fondo gris (laban_flora_rosa.glb)",
+  "nota_despues": 4
  },
  "6a85013d4b6d5d0819203cbb": {
   "nota": 4,
