@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@5fe551aac096b889a4b931de8ab00a128e3a4a0a/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@3acf1818e00ab4f3fac264ca802eade895a8795b/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -1569,7 +1569,7 @@
   "6a84fffa50e12c8cde61b866": {
    "m": "modelos/laban_antique.glb",
    "p": "Laban",
-   "t": "metal:#9a7462:0.42",
+   "t": "metal:#6c4c3c:0.55",
    "r": [
     "renders_web/6a84fffa50e12c8cde61b866-cerrada.webp",
     "renders_web/6a84fffa50e12c8cde61b866-abierta.webp",
@@ -1595,7 +1595,7 @@
   "6a84ffe11321f8bb39751d1d": {
    "m": "modelos/laban_antique.glb",
    "p": "Laban",
-   "t": "metal:#9a7048:0.42",
+   "t": "metal:#6a5634:0.55",
    "r": [
     "renders_web/6a84ffe11321f8bb39751d1d-cerrada.webp",
     "renders_web/6a84ffe11321f8bb39751d1d-abierta.webp",
@@ -2135,7 +2135,7 @@
   "6a849b8df9dccd922e3925ef": {
    "m": "modelos/kaweco_sport.glb",
    "p": "Kaweco",
-   "t": "#262626",
+   "t": "#0d0d0d",
    "r": [
     "renders_web/6a849b8df9dccd922e3925ef-cerrada.webp",
     "renders_web/6a849b8df9dccd922e3925ef-abierta.webp",
