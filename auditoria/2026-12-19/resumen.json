@@ -338,7 +338,8 @@
   ],
   "visor_v3": "glb v3 de pie, con émbolo y perilla visibles",
   "arreglo_19dic": "tubo ahumado con «Laban» impreso, boquilla negra, perilla moleteada gris oscuro",
-  "nota_despues": 4
+  "nota_despues": 4,
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6a8493b8c262e87979b1ca28": {
   "nota": 3,
@@ -1055,55 +1056,67 @@
  },
  "6afbceab9916ea11a21168fd": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168f6": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168ff": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168fa": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168f4": {
   "nota": 4,
   "problemas": [
    "sin foto de referencia"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168fb": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168fc": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168f5": {
   "nota": 4,
   "problemas": [
    "sin foto de referencia"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168f8": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168fe": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168f7": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168f9": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168b9": {
   "nota": 4,
@@ -1147,13 +1160,15 @@
   "nota": 4,
   "problemas": [
    "sin foto de referencia"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168be": {
   "nota": 4,
   "problemas": [
    "sin foto de referencia"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168d5": {
   "nota": 4,
@@ -1295,7 +1310,8 @@
    "tinta y vidrio claros; real tinta casi negra"
   ],
   "arreglo_19dic": "tinta casi negra como la real",
-  "nota_despues": 4
+  "nota_despues": 4,
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168c9": {
   "nota": 3,
@@ -1303,7 +1319,8 @@
    "tinta y vidrio claros; real tinta casi negra"
   ],
   "arreglo_19dic": "tinta casi negra como la real",
-  "nota_despues": 4
+  "nota_despues": 4,
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168c8": {
   "nota": 3,
@@ -1311,7 +1328,8 @@
    "tinta clara; real casi negra"
   ],
   "arreglo_19dic": "tinta casi negra como la real",
-  "nota_despues": 4
+  "nota_despues": 4,
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168ca": {
   "nota": 3,
@@ -1319,7 +1337,8 @@
    "tinta clara; real casi negra"
   ],
   "arreglo_19dic": "tinta casi negra como la real",
-  "nota_despues": 4
+  "nota_despues": 4,
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168cc": {
   "nota": 3,
@@ -1327,7 +1346,8 @@
    "tinta clara; real casi negra"
   ],
   "arreglo_19dic": "tinta casi negra como la real",
-  "nota_despues": 4
+  "nota_despues": 4,
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168cb": {
   "nota": 3,
@@ -1335,71 +1355,83 @@
    "tinta clara; real casi negra"
   ],
   "arreglo_19dic": "tinta casi negra como la real",
-  "nota_despues": 4
+  "nota_despues": 4,
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168d3": {
   "nota": 4,
   "problemas": [
    "tinta algo clara"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168d2": {
   "nota": 4,
   "problemas": [
    "tinta algo clara"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168cf": {
   "nota": 4,
   "problemas": [
    "tinta algo clara"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168d4": {
   "nota": 4,
   "problemas": [
    "tinta algo clara"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168ce": {
   "nota": 4,
   "problemas": [
    "tinta algo clara"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168d1": {
   "nota": 4,
   "problemas": [
    "tinta algo clara"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168d0": {
   "nota": 4,
-  "problemas": []
+  "problemas": [],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168cd": {
   "nota": 4,
   "problemas": [
    "sin foto de referencia"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168c5": {
   "nota": 4,
   "problemas": [
    "sin foto de referencia"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168c6": {
   "nota": 4,
   "problemas": [
    "sin foto de referencia"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6afbceab9916ea11a21168c4": {
   "nota": 4,
   "problemas": [
    "sin foto de referencia"
-  ]
+  ],
+  "logo_real_19dic": "etiqueta/caja con el logotipo oficial (de /logos del sitio)"
  },
  "6a9b43f57b6bebb22e2117d8": {
   "nota": 3,
