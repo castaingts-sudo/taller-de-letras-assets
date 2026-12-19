@@ -3,14 +3,18 @@
   "nota": 3,
   "problemas": [
    "falta grip de carbono"
-  ]
+  ],
+  "arreglo_19dic": "tapa de aluminio negro mate, grip de carbono más oscuro",
+  "nota_despues": 4
  },
  "6a849b8df9dccd922e3925df": {
   "nota": 3,
   "problemas": [
    "falta grip de carbono",
    "no usa modelo AC"
-  ]
+  ],
+  "arreglo_19dic": "modelo AC: tapa de aluminio roja, grip de carbono",
+  "nota_despues": 4
  },
  "6a849b8df9dccd922e3925e0": {
   "nota": 4,
@@ -114,7 +118,9 @@
   "nota": 3,
   "problemas": [
    "plano; real perlado translúcido"
-  ]
+  ],
+  "arreglo_19dic": "resina translúcida color chabacano",
+  "nota_despues": 4
  },
  "6a849b8df9dccd922e3925f4": {
   "nota": 4,
@@ -137,7 +143,9 @@
   "nota": 3,
   "problemas": [
    "falta violeta iridiscente"
-  ]
+  ],
+  "arreglo_19dic": "metal tornasol azul-violeta (iridiscencia)",
+  "nota_despues": 4
  },
  "6a849b8df9dccd922e3925f9": {
   "nota": 4,
@@ -167,7 +175,9 @@
   "nota": 3,
   "problemas": [
    "no translúcido"
-  ]
+  ],
+  "arreglo_19dic": "resina translúcida amarillo verdoso",
+  "nota_despues": 4
  },
  "6a849b8df9dccd922e392600": {
   "nota": 4,
@@ -185,7 +195,9 @@
   "nota": 3,
   "problemas": [
    "falta pátina flameada"
-  ]
+  ],
+  "arreglo_19dic": "metal azul oscuro con tornasol",
+  "nota_despues": 4
  },
  "6a849b8df9dccd922e392604": {
   "nota": 3,
@@ -391,13 +403,17 @@
   "nota": 3,
   "problemas": [
    "adornos dorados; real bronce"
-  ]
+  ],
+  "arreglo_19dic": "adornos de bronce",
+  "nota_despues": 4
  },
  "6a85004f1f181ac8aea6f375": {
   "nota": 3,
   "problemas": [
    "tono blanco/adornos no coinciden"
-  ]
+  ],
+  "arreglo_19dic": "adornos de bronce, cuerpo blanco perlado",
+  "nota_despues": 4
  },
  "6a85005f9c90918bb9b4ee15": {
   "nota": 4,
@@ -450,7 +466,7 @@
   "problemas": [
    "capuchón blanco y cuerpo rojo; real cuerpo morado/verde jaspeado con capuchón crema"
   ],
-  "arreglo_19dic": "tono del veteado cambiado al de la foto (conserva el dibujo)",
+  "arreglo_19dic": "se queda el render de la tanda 1 (la foto es burdeos)",
   "nota_despues": 4
  },
  "6a8500e805934c1d6b7700c6": {
