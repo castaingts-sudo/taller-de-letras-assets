@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@6cf15998f564aa11cb9cdf406024a16bc8c6a279/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@6fe22a28eb2bce2ad7b63ca6bd5d03741076c755/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -90,7 +90,7 @@
   "6afbd1aa9cd5d9708fe46ca9": {
    "m": "modelos/laban_gloria_roller.glb",
    "p": "Laban",
-   "t": "#132650",
+   "t": "#1d4f73",
    "r": [
     "renders_web/6afbd1aa9cd5d9708fe46ca9-cerrada.webp",
     "renders_web/6afbd1aa9cd5d9708fe46ca9-abierta.webp",
@@ -2538,7 +2538,7 @@
    "ok": true
   },
   "6afbd1aa9cd5d9708fe46ca6": {
-   "m": "modelos/laban_greek_50.glb",
+   "m": "modelos/objetos_v3/6afbd1aa9cd5d9708fe46ca6.glb",
    "p": "Objeto",
    "t": "#8a8a8a",
    "x": {
@@ -2552,7 +2552,7 @@
    "ok": true
   },
   "6afbd1aa9cd5d9708fe46ca5": {
-   "m": "modelos/laban_greek_50.glb",
+   "m": "modelos/objetos_v3/6afbd1aa9cd5d9708fe46ca5.glb",
    "p": "Objeto",
    "t": "#7a3e9d",
    "x": {
@@ -2566,7 +2566,7 @@
    "ok": true
   },
   "6afbd1aa9cd5d9708fe46ca4": {
-   "m": "modelos/laban_greek_50.glb",
+   "m": "modelos/objetos_v3/6afbd1aa9cd5d9708fe46ca4.glb",
    "p": "Objeto",
    "t": "#5fb3e3",
    "x": {
@@ -2580,7 +2580,7 @@
    "ok": true
   },
   "6afbd1aa9cd5d9708fe46ca3": {
-   "m": "modelos/laban_greek_50.glb",
+   "m": "modelos/objetos_v3/6afbd1aa9cd5d9708fe46ca3.glb",
    "p": "Objeto",
    "t": "#c0282d",
    "x": {
@@ -2594,7 +2594,7 @@
    "ok": true
   },
   "6afbd1aa9cd5d9708fe46ca2": {
-   "m": "modelos/laban_greek_50.glb",
+   "m": "modelos/objetos_v3/6afbd1aa9cd5d9708fe46ca2.glb",
    "p": "Objeto",
    "t": "#1f2a5c",
    "x": {
@@ -2608,7 +2608,7 @@
    "ok": true
   },
   "6afbd1aa9cd5d9708fe46ca1": {
-   "m": "modelos/laban_greek_50.glb",
+   "m": "modelos/objetos_v3/6afbd1aa9cd5d9708fe46ca1.glb",
    "p": "Objeto",
    "t": "#3f9e5a",
    "x": {
@@ -2622,7 +2622,7 @@
    "ok": true
   },
   "6afbd1aa9cd5d9708fe46ca0": {
-   "m": "modelos/laban_greek_50.glb",
+   "m": "modelos/objetos_v3/6afbd1aa9cd5d9708fe46ca0.glb",
    "p": "Objeto",
    "t": "#f07a26",
    "x": {
@@ -2636,7 +2636,7 @@
    "ok": true
   },
   "6afbd1aa9cd5d9708fe46c9f": {
-   "m": "modelos/laban_greek_50.glb",
+   "m": "modelos/objetos_v3/6afbd1aa9cd5d9708fe46c9f.glb",
    "p": "Objeto",
    "t": "#e06a9a",
    "x": {
@@ -2650,7 +2650,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168ff": {
-   "m": "modelos/platinum_cartuchos_10.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168ff.glb",
    "p": "Objeto",
    "t": "#1f2a44",
    "x": {
@@ -2663,7 +2663,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168fe": {
-   "m": "modelos/platinum_cartuchos_10.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168fe.glb",
    "p": "Objeto",
    "t": "#c0282d",
    "x": {
@@ -2676,7 +2676,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168fd": {
-   "m": "modelos/platinum_cartuchos_10.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168fd.glb",
    "p": "Objeto",
    "t": "#1a1a1a",
    "x": {
@@ -2689,7 +2689,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168fc": {
-   "m": "modelos/platinum_cartuchos_2.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168fc.glb",
    "p": "Objeto",
    "t": "#5fb3e3",
    "x": {
@@ -2702,7 +2702,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168fb": {
-   "m": "modelos/platinum_cartuchos_2.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168fb.glb",
    "p": "Objeto",
    "t": "#3f8f4a",
    "x": {
@@ -2715,7 +2715,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168fa": {
-   "m": "modelos/platinum_cartuchos_2.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168fa.glb",
    "p": "Objeto",
    "t": "#1f2a44",
    "x": {
@@ -2728,7 +2728,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168f9": {
-   "m": "modelos/platinum_cartuchos_2.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168f9.glb",
    "p": "Objeto",
    "t": "#7a3e9d",
    "x": {
@@ -2741,7 +2741,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168f8": {
-   "m": "modelos/platinum_cartuchos_2.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168f8.glb",
    "p": "Objeto",
    "t": "#e06a9a",
    "x": {
@@ -2754,7 +2754,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168f7": {
-   "m": "modelos/platinum_cartuchos_2.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168f7.glb",
    "p": "Objeto",
    "t": "#c0282d",
    "x": {
@@ -2767,7 +2767,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168f6": {
-   "m": "modelos/platinum_cartuchos_2.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168f6.glb",
    "p": "Objeto",
    "t": "#1a1a1a",
    "x": {
@@ -2780,7 +2780,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168f5": {
-   "m": "modelos/platinum_cartuchos_10.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168f5.glb",
    "p": "Objeto",
    "t": "#2a55b0",
    "x": {
@@ -2793,7 +2793,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168f4": {
-   "m": "modelos/platinum_cartuchos_10.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168f4.glb",
    "p": "Objeto",
    "t": "#111111",
    "x": {
@@ -2806,7 +2806,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168d5": {
-   "m": "modelos/platinum_kit_mezclar.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168d5.glb",
    "p": "Objeto",
    "x": {
     "caja": "texturas/objetos/ref_kit_mezclar_caja.webp"
@@ -2818,7 +2818,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168d4": {
-   "m": "modelos/platinum_mixable_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168d4.glb",
    "p": "Objeto",
    "t": "#4d351e",
    "x": {
@@ -2831,7 +2831,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168d3": {
-   "m": "modelos/platinum_mixable_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168d3.glb",
    "p": "Objeto",
    "t": "#297790",
    "x": {
@@ -2844,7 +2844,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168d2": {
-   "m": "modelos/platinum_mixable_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168d2.glb",
    "p": "Objeto",
    "t": "#214f83",
    "x": {
@@ -2857,7 +2857,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168d1": {
-   "m": "modelos/platinum_mixable_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168d1.glb",
    "p": "Objeto",
    "t": "#387129",
    "x": {
@@ -2870,7 +2870,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168d0": {
-   "m": "modelos/platinum_mixable_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168d0.glb",
    "p": "Objeto",
    "t": "#572c71",
    "x": {
@@ -2883,7 +2883,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168cf": {
-   "m": "modelos/platinum_mixable_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168cf.glb",
    "p": "Objeto",
    "t": "#9a315b",
    "x": {
@@ -2896,7 +2896,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168ce": {
-   "m": "modelos/platinum_mixable_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168ce.glb",
    "p": "Objeto",
    "t": "#95251f",
    "x": {
@@ -2909,7 +2909,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168cd": {
-   "m": "modelos/platinum_mixable_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168cd.glb",
    "p": "Objeto",
    "t": "#1e1e1e",
    "x": {
@@ -2922,7 +2922,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168cc": {
-   "m": "modelos/platinum_classic_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168cc.glb",
    "p": "Objeto",
    "t": "#3d3550",
    "x": {
@@ -2936,7 +2936,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168cb": {
-   "m": "modelos/platinum_classic_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168cb.glb",
    "p": "Objeto",
    "t": "#4a3626",
    "x": {
@@ -2950,7 +2950,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168ca": {
-   "m": "modelos/platinum_classic_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168ca.glb",
    "p": "Objeto",
    "t": "#4b4636",
    "x": {
@@ -2964,7 +2964,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168c9": {
-   "m": "modelos/platinum_classic_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168c9.glb",
    "p": "Objeto",
    "t": "#4a4526",
    "x": {
@@ -2978,7 +2978,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168c8": {
-   "m": "modelos/platinum_classic_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168c8.glb",
    "p": "Objeto",
    "t": "#24352a",
    "x": {
@@ -2992,7 +2992,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168c7": {
-   "m": "modelos/platinum_classic_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168c7.glb",
    "p": "Objeto",
    "t": "#3b1f2b",
    "x": {
@@ -3006,7 +3006,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168c6": {
-   "m": "modelos/platinum_classic_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168c6.glb",
    "p": "Objeto",
    "t": "#4a3626",
    "x": {
@@ -3020,7 +3020,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168c5": {
-   "m": "modelos/platinum_classic_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168c5.glb",
    "p": "Objeto",
    "t": "#2a55b0",
    "x": {
@@ -3034,7 +3034,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168c4": {
-   "m": "modelos/platinum_classic_60.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168c4.glb",
    "p": "Objeto",
    "t": "#b8324f",
    "x": {
@@ -3048,7 +3048,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168c3": {
-   "m": "modelos/platinum_classic_60_solo.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168c3.glb",
    "p": "Objeto",
    "t": "#0a0a0a",
    "x": {
@@ -3061,7 +3061,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168c2": {
-   "m": "modelos/platinum_classic_60_solo.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168c2.glb",
    "p": "Objeto",
    "t": "#111111",
    "x": {
@@ -3074,7 +3074,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168c1": {
-   "m": "modelos/platinum_classic_60_solo.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168c1.glb",
    "p": "Objeto",
    "t": "#1f2a44",
    "x": {
@@ -3087,7 +3087,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168c0": {
-   "m": "modelos/platinum_classic_60_solo.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168c0.glb",
    "p": "Objeto",
    "t": "#c0282d",
    "x": {
@@ -3100,7 +3100,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168bf": {
-   "m": "modelos/platinum_classic_60_solo.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168bf.glb",
    "p": "Objeto",
    "t": "#1a1a1a",
    "x": {
@@ -3113,7 +3113,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168be": {
-   "m": "modelos/platinum_kit_limpieza.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168be.glb",
    "p": "Objeto",
    "x": {
     "caja": "texturas/objetos/ref_kit_limpieza_caja.webp"
@@ -3125,7 +3125,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168bd": {
-   "m": "modelos/platinum_kit_limpieza.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168bd.glb",
    "p": "Objeto",
    "x": {
     "caja": "texturas/objetos/ref_kit_limpieza_caja.webp"
@@ -3137,7 +3137,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168ba": {
-   "m": "modelos/platinum_portaplumas.glb",
+   "m": "modelos/objetos_v3/6afbceab9916ea11a21168ba.glb",
    "p": "Objeto",
    "r": [
     "renders_tienda/6afbceab9916ea11a21168ba-frente.webp",
@@ -3191,7 +3191,7 @@
    "ok": true
   },
   "6a8493b8c262e87979b1ca29": {
-   "m": "modelos/laban_greek_50_vacio.glb",
+   "m": "modelos/objetos_v3/6a8493b8c262e87979b1ca29.glb",
    "p": "Objeto",
    "t": "#3a1030",
    "r": [
@@ -3201,7 +3201,7 @@
    "ok": true
   },
   "6a8493b8c262e87979b1ca28": {
-   "m": "modelos/laban_greek_50_solo.glb",
+   "m": "modelos/objetos_v3/6a8493b8c262e87979b1ca28.glb",
    "p": "Objeto",
    "t": "#1d3a70",
    "x": {
