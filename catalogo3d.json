@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@b07de9899d30e3d262e5ee1ac812640ec07379b8/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@b07fca74c7fa04d4cf0baa535f9f4cb7f0deb515/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -64,7 +64,7 @@
   "6afbd1aa9cd5d9708fe46cab": {
    "m": "modelos/laban_gloria_roller.glb",
    "p": "Laban",
-   "t": "#9a4750",
+   "t": "#5a1622",
    "r": [
     "renders_web/6afbd1aa9cd5d9708fe46cab-cerrada.webp",
     "renders_web/6afbd1aa9cd5d9708fe46cab-abierta.webp",
@@ -77,7 +77,7 @@
   "6afbd1aa9cd5d9708fe46caa": {
    "m": "modelos/laban_gloria_roller.glb",
    "p": "Laban",
-   "t": "#9d464b",
+   "t": "#5a1622",
    "r": [
     "renders_web/6afbd1aa9cd5d9708fe46caa-cerrada.webp",
     "renders_web/6afbd1aa9cd5d9708fe46caa-abierta.webp",
@@ -90,7 +90,7 @@
   "6afbd1aa9cd5d9708fe46ca9": {
    "m": "modelos/laban_gloria_roller.glb",
    "p": "Laban",
-   "t": "#146693",
+   "t": "#132650",
    "r": [
     "renders_web/6afbd1aa9cd5d9708fe46ca9-cerrada.webp",
     "renders_web/6afbd1aa9cd5d9708fe46ca9-abierta.webp",
@@ -142,7 +142,7 @@
   "6afbceab9916ea11a21168f2": {
    "m": "modelos/platinum_biso.glb",
    "p": "Platinum",
-   "t": "metal:#9a2226:0.42",
+   "t": "metal:#6a2420:0.62",
    "r": [
     "renders_web/6afbceab9916ea11a21168f2-cerrada.webp",
     "renders_web/6afbceab9916ea11a21168f2-abierta.webp",
@@ -401,7 +401,7 @@
   "6afbceab9916ea11a21168df": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "metal:#2a55b0:0.42",
+   "t": "metal:#14234a:0.5",
    "r": [
     "renders_web/6afbceab9916ea11a21168df-cerrada.webp",
     "renders_web/6afbceab9916ea11a21168df-abierta.webp",
@@ -414,7 +414,7 @@
   "6afbceab9916ea11a21168de": {
    "m": "modelos/platinum_plaisir.glb",
    "p": "Platinum",
-   "t": "metal:#2a55b0:0.42",
+   "t": "metal:#14234a:0.5",
    "r": [
     "renders_web/6afbceab9916ea11a21168de-cerrada.webp",
     "renders_web/6afbceab9916ea11a21168de-abierta.webp",
@@ -518,7 +518,7 @@
   "6afbceab9916ea11a21168d6": {
    "m": "modelos/platinum_3776_travia.glb",
    "p": "Platinum",
-   "t": "#141414",
+   "t": "#3a3b3e",
    "r": [
     "renders_web/6afbceab9916ea11a21168d6-cerrada.webp",
     "renders_web/6afbceab9916ea11a21168d6-abierta.webp",
@@ -735,7 +735,7 @@
   "6a8503653457584184eea972": {
    "m": "modelos/laban_solar.glb",
    "p": "Laban",
-   "t": "metal:#b8a888:0.3",
+   "t": "metal:#9a8e78:0.5",
    "r": [
     "renders_web/6a8503653457584184eea972-cerrada.webp",
     "renders_web/6a8503653457584184eea972-abierta.webp",
@@ -940,7 +940,7 @@
   "6a85029a144331f436f3787f": {
    "m": "modelos/laban_antique_ii.glb",
    "p": "Laban",
-   "t": "#c9a646",
+   "t": "#2a2521",
    "r": [
     "renders_web/6a85029a144331f436f3787f-cerrada.webp",
     "renders_web/6a85029a144331f436f3787f-abierta.webp",
@@ -1208,7 +1208,7 @@
   "6a85018f36e2017d90eae27c": {
    "m": "modelos/laban_gloria.glb",
    "p": "Laban",
-   "t": "#1d3b50",
+   "t": "#14284e",
    "r": [
     "renders_web/6a85018f36e2017d90eae27c-cerrada.webp",
     "renders_web/6a85018f36e2017d90eae27c-abierta.webp",
@@ -1221,7 +1221,7 @@
   "6a8501807157c1505f7cf7e8": {
    "m": "modelos/laban_gloria.glb",
    "p": "Laban",
-   "t": "#9b1b30",
+   "t": "#5c1424",
    "r": [
     "renders_web/6a8501807157c1505f7cf7e8-cerrada.webp",
     "renders_web/6a8501807157c1505f7cf7e8-abierta.webp",
@@ -1262,7 +1262,7 @@
   "6a85014c70f122da033354ea": {
    "m": "modelos/laban_galileo.glb",
    "p": "Laban",
-   "t": "metal:#c8c9cc:0.22",
+   "t": "metal:#5e4636:0.35",
    "r": [
     "renders_web/6a85014c70f122da033354ea-cerrada.webp",
     "renders_web/6a85014c70f122da033354ea-abierta.webp",
@@ -1728,7 +1728,7 @@
   "6a849b8df9dccd922e392617": {
    "m": "modelos/kaweco_sport_skyline.glb",
    "p": "Kaweco",
-   "t": "#26282b",
+   "t": "#4a4d52",
    "r": [
     "renders_web/6a849b8df9dccd922e392617-cerrada.webp",
     "renders_web/6a849b8df9dccd922e392617-abierta.webp",
@@ -1871,7 +1871,7 @@
   "6a849b8df9dccd922e392605": {
    "m": "modelos/kaweco_liliput.glb",
    "p": "Kaweco",
-   "t": "metal:#a9acb0:0.34",
+   "t": "metal:#7c7f84:0.45",
    "r": [
     "renders_web/6a849b8df9dccd922e392605-cerrada.webp",
     "renders_web/6a849b8df9dccd922e392605-abierta.webp",
@@ -1884,7 +1884,7 @@
   "6a849b8df9dccd922e392604": {
    "m": "modelos/kaweco_liliput.glb",
    "p": "Kaweco",
-   "t": "metal:#c0c0c0:0.34",
+   "t": "metal:#9a9ca0:0.45",
    "r": [
     "renders_web/6a849b8df9dccd922e392604-cerrada.webp",
     "renders_web/6a849b8df9dccd922e392604-abierta.webp",
@@ -2001,7 +2001,7 @@
   "6a849b8df9dccd922e3925fb": {
    "m": "modelos/kaweco_special.glb",
    "p": "Kaweco",
-   "t": "metal:#6e1a1f:0.4",
+   "t": "metal:#4e1519:0.45",
    "r": [
     "renders_web/6a849b8df9dccd922e3925fb-cerrada.webp",
     "renders_web/6a849b8df9dccd922e3925fb-abierta.webp",
@@ -2385,7 +2385,7 @@
   "6a848aa2c8f5b250af830e7d": {
    "m": "modelos/laban_gloria_roller.glb",
    "p": "Laban",
-   "t": "#254855",
+   "t": "#132650",
    "r": [
     "renders_web/6a848aa2c8f5b250af830e7d-cerrada.webp",
     "renders_web/6a848aa2c8f5b250af830e7d-abierta.webp",
