@@ -792,13 +792,17 @@
   "nota": 3,
   "problemas": [
    "capuchón negro; real jaula metálica plateada"
-  ]
+  ],
+  "arreglo_19dic": "capuchón con jaula sobre abulón (antes metal liso)",
+  "nota_despues": 4
  },
  "6afbd1aa9cd5d9708fe46ca8": {
   "nota": 3,
   "problemas": [
    "jaula dorada incompleta en capuchón"
-  ]
+  ],
+  "arreglo_19dic": "capuchón con jaula sobre abulón (antes metal liso)",
+  "nota_despues": 4
  },
  "6a8502b50453309893ff4656": {
   "nota": 2,
@@ -1390,6 +1394,8 @@
   "nota": 3,
   "problemas": [
    "opaco naranja; real demostrador transparente con laberinto mecánico"
-  ]
+  ],
+  "arreglo_19dic": "demostrador: acrílico transparente con el laberinto dentro",
+  "nota_despues": 4
  }
 }
