@@ -301,25 +301,34 @@
  "6afbceab9916ea11a21168b9": {
   "tipo": "convertidor",
   "metal": "oro",
-  "el": 8
+  "el": 4,
+  "incl": 38,
+  "frac": 0.85
  },
  "6afbceab9916ea11a21168b8": {
   "tipo": "convertidor",
   "metal": "plata",
-  "el": 8
+  "el": 4,
+  "incl": 38,
+  "frac": 0.85
  },
  "6a8493b8c262e87979b1ca2c": {
   "tipo": "tintero",
-  "el": 16
+  "el": 16,
+  "ink": "#4a90d8"
  },
  "6a8493b8c262e87979b1ca2b": {
   "tipo": "convertidor_laban",
   "deluxe": true,
-  "el": 8
+  "el": 4,
+  "incl": 38,
+  "frac": 0.85
  },
  "6a8493b8c262e87979b1ca2a": {
   "tipo": "convertidor_laban",
   "deluxe": false,
-  "el": 8
+  "el": 4,
+  "incl": 38,
+  "frac": 0.85
  }
 }

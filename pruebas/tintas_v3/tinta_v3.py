@@ -298,7 +298,10 @@ def convertidor_laban_pieza():
 def tintero_pieza():
     ext = [(0, 29.2, 29.2, 9), (0.6, 30.6, 30.6, 9), (1.8, 31, 31, 9), (50.2, 31, 31, 9), (51.4, 30.2, 30.2, 9), (52, 28, 28, 9), (52, 15.6, 15.6, 2)]
     inn = [(52, 15.4, 15.4, 2), (12, 15.4, 15.4, 2), (10.6, 14.0, 14.0, 2), (10.4, 0.5, 0.5, 2)]
-    solido_perfil('frasco', ext + inn, m_vidrio(), seg=256)
+    vt = m_vidrio(); vt.node_tree.nodes['Principled BSDF'].inputs['IOR'].default_value = float(os.environ.get('TDL_IOR_T', '1.33'))
+    solido_perfil('frasco', ext + inn, vt, seg=256)
+    tc_ = SP.get('ink', '#4a90d8')
+    lathe2('tinta', [(10.7, 0), (10.7, 13.9), (12.0, 15.28), (30.0, 15.28), (30.4, 14.0), (30.5, 0)], m_tinta(tc_, dens_de(tc_) * 4), seg=128)
     P = PLATA()
     lathe2('cuello', [(51.5, 15.6), (51.5, 19.5), (55.5, 19.5), (56, 18.8), (56, 15.6)], P, seg=128)
     lathe2('tapa', [(56, 0), (56, 18.5), (57.5, 18.8), (60, 17.5), (63, 14.0), (65.5, 9.5), (66.5, 8.6), (67, 7.2),
@@ -306,6 +309,11 @@ def tintero_pieza():
     lathe2('aro_tapa', [(70.2, 0), (70.2, 7.35), (71.4, 7.35), (71.4, 0)], NEGRO(), seg=96)
 {'frasco60': frasco60_pieza, 'greek': greek_pieza, 'cart10': cart10_pieza, 'blister': blister_pieza, 'caja_sola': caja_sola_pieza,
  'portaplumas': portaplumas_pieza, 'convertidor': convertidor_pieza, 'convertidor_laban': convertidor_laban_pieza, 'tintero': tintero_pieza}.get(TIPO, lambda: None)()
+if SP.get('incl'):
+    _o = [o for o in sc.objects if o.type == 'MESH' and o.parent is None]
+    _g = grupo(_o, (0, 0, 0)); _g.rotation_euler = (0, math.radians(SP['incl']), 0)
+    bpy.context.view_layer.update()
+    _z = min((o.matrix_world @ Vector(c)).z for o in sc.objects if o.type == 'MESH' for c in o.bound_box); _g.location.z -= _z
 if TIPO == 'kit_mezclar':
     PIEZA = 'kit_mezclar'
 if TIPO == 'kit_mezclar':
@@ -384,6 +392,9 @@ pr = bpy.context.preferences.addons['cycles'].preferences; pr.compute_device_typ
 for dv in pr.devices: dv.use = (dv.type != 'CPU')
 sc.cycles.device = 'GPU'; sc.cycles.samples = SAMPLES; sc.cycles.use_denoising = True; sc.cycles.adaptive_threshold = 0.01
 sc.cycles.max_bounces = 24; sc.cycles.transmission_bounces = 20; sc.cycles.volume_bounces = 4; sc.cycles.glossy_bounces = 8
+if TIPO == 'tintero':   # el cristal grueso refleja el piso en sombra: que vea el estudio claro en su lugar
+    piso.visible_glossy = False; piso.visible_transmission = False
+    rr.elements[0].color = (0.2, 0.2, 0.23, 1); e2.color = (0.3, 0.3, 0.33, 1)
 sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False; sc.cycles.blur_glossy = 0.6
 sc.render.resolution_x = 1920; sc.render.resolution_y = 2400; sc.render.film_transparent = True
 sc.render.film_transparent = True; sc.cycles.film_transparent_glass = True
@@ -396,7 +407,7 @@ if '--solo-escena' in a:
     bpy.ops.wm.save_as_mainfile(filepath=OUTB + '.blend'); sys.exit(0)
 for nombre, az in (('frente', 0.0), ('tres_cuartos', math.radians(30))):
     el = math.radians(EL)
-    size = max(E.z / 0.70, max(E.x, E.y) * 1.05 / (0.84 * 0.8))
+    FR = SP.get('frac', 0.70); size = max(E.z / FR, max(E.x, E.y) * 1.05 / (0.84 * 0.8) * (0.70 / FR))
     dist = size / 2 / math.tan(math.atan(18 / 85))
     tgt = Vector((C.x, C.y, C.z))
     cam.location = tgt + Vector((dist * math.cos(el) * math.sin(az), -dist * math.cos(el) * math.cos(az), dist * math.sin(el)))
