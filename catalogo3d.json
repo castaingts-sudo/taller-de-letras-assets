@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@169c99133f792e94a11824145b67c1fd37aab196/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@edde442e0eb8821fab0c7ff60e1d0dbc3bc3aa09/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -1287,9 +1287,8 @@
    "ok": true
   },
   "6a85012e6e90b7773a8a254e": {
-   "m": "modelos/laban_flora.glb",
+   "m": "modelos/laban_flora_rosa.glb",
    "p": "Laban",
-   "t": "metal:#d4a493:0.28",
    "r": [
     "renders_web/6a85012e6e90b7773a8a254e-cerrada.webp",
     "renders_web/6a85012e6e90b7773a8a254e-abierta.webp",
@@ -2133,7 +2132,7 @@
    "ok": true
   },
   "6a849b8df9dccd922e3925ef": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_sport_guilloche.glb",
    "p": "Kaweco",
    "t": "#0d0d0d",
    "r": [
