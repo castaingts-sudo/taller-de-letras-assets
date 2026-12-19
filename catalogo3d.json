@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@82369f12d2fab39ea09cf67805c174ea16a4a157/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f03f26c15bf43e812b660c34ef172b902e968a30/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -1821,6 +1821,18 @@
    ],
    "ok": true
   },
+  "6a849b8df9dccd922e3925fe": {
+   "m": "modelos/kaweco_eyedropper.glb",
+   "p": "Kaweco",
+   "t": "#161514",
+   "r": [
+    "renders_web/6a849b8df9dccd922e3925fe-cerrada.webp",
+    "renders_web/6a849b8df9dccd922e3925fe-abierta.webp",
+    "renders_web/6a849b8df9dccd922e3925fe-capuchon.webp",
+    "renders_web/6a849b8df9dccd922e3925fe-plumin.webp"
+   ],
+   "ok": true
+  },
   "6a849b8df9dccd922e3925fd": {
    "m": "modelos/kaweco_dia2.glb",
    "p": "Kaweco",
@@ -2296,6 +2308,17 @@
     "renders_web/6a848aa2c8f5b250af830e76-abierta.webp",
     "renders_web/6a848aa2c8f5b250af830e76-capuchon.webp",
     "renders_web/6a848aa2c8f5b250af830e76-plumin.webp"
+   ],
+   "ok": true
+  },
+  "6a848aa2c8f5b250af830e75": {
+   "m": "modelos/laban_mop_roller.glb",
+   "p": "Laban",
+   "r": [
+    "renders_web/6a848aa2c8f5b250af830e75-cerrada.webp",
+    "renders_web/6a848aa2c8f5b250af830e75-abierta.webp",
+    "renders_web/6a848aa2c8f5b250af830e75-capuchon.webp",
+    "renders_web/6a848aa2c8f5b250af830e75-plumin.webp"
    ],
    "ok": true
   },
@@ -3011,6 +3034,24 @@
    "r": [
     "renders_web/6a8493b8c262e87979b1ca28-frente.webp",
     "renders_web/6a8493b8c262e87979b1ca28-tres_cuartos.webp"
+   ],
+   "ok": true
+  },
+  "6a849b8df9dccd922e39261f": {
+   "m": "modelos/kaweco_set_caligrafia.glb",
+   "p": "Objeto",
+   "r": [
+    "renders_web/6a849b8df9dccd922e39261f-frente.webp",
+    "renders_web/6a849b8df9dccd922e39261f-tres_cuartos.webp"
+   ],
+   "ok": true
+  },
+  "6a849b8df9dccd922e392620": {
+   "m": "modelos/kaweco_set_caligrafia_s.glb",
+   "p": "Objeto",
+   "r": [
+    "renders_web/6a849b8df9dccd922e392620-frente.webp",
+    "renders_web/6a849b8df9dccd922e392620-tres_cuartos.webp"
    ],
    "ok": true
   },
