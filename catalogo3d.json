@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@1f24adbfc97a0803a83abbca86cb17ee059a6312/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@ce52e698ab641c2e206d7f5367958fabc841fa2f/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -198,9 +198,8 @@
    "ok": true
   },
   "6afbceab9916ea11a21168ee": {
-   "m": "modelos/platinum_3776.glb",
+   "m": "modelos/platinum_3776_zogan_ginkgo.glb",
    "p": "Platinum",
-   "t": "#141414",
    "r": [
     "renders_web/6afbceab9916ea11a21168ee-cerrada.webp",
     "renders_web/6afbceab9916ea11a21168ee-abierta.webp",
@@ -211,9 +210,8 @@
    "ok": true
   },
   "6afbceab9916ea11a21168ed": {
-   "m": "modelos/platinum_3776.glb",
+   "m": "modelos/platinum_3776_zogan_sakura.glb",
    "p": "Platinum",
-   "t": "#141414",
    "r": [
     "renders_web/6afbceab9916ea11a21168ed-cerrada.webp",
     "renders_web/6afbceab9916ea11a21168ed-abierta.webp",
@@ -763,9 +761,8 @@
    "ok": true
   },
   "6a85034d2d25f975bc1f9200": {
-   "m": "modelos/laban_skeleton.glb",
+   "m": "modelos/laban_skeleton_arcoiris.glb",
    "p": "Laban",
-   "t": "arcoiris:0.22",
    "r": [
     "renders_web/6a85034d2d25f975bc1f9200-cerrada.webp",
     "renders_web/6a85034d2d25f975bc1f9200-abierta.webp",
@@ -2374,9 +2371,8 @@
    "ok": true
   },
   "6a849b8df9dccd922e3925de": {
-   "m": "modelos/kaweco_sport.glb",
+   "m": "modelos/kaweco_ac_sport.glb",
    "p": "Kaweco",
-   "t": "#1a1a1a",
    "r": [
     "renders_web/6a849b8df9dccd922e3925de-cerrada.webp",
     "renders_web/6a849b8df9dccd922e3925de-abierta.webp",
@@ -2415,9 +2411,8 @@
    "ok": true
   },
   "6a848aa2c8f5b250af830e7b": {
-   "m": "modelos/laban_skeleton.glb",
+   "m": "modelos/laban_skeleton_gunmetal.glb",
    "p": "Laban",
-   "t": "metal:#6b6e72:0.3",
    "r": [
     "renders_web/6a848aa2c8f5b250af830e7b-cerrada.webp",
     "renders_web/6a848aa2c8f5b250af830e7b-abierta.webp",
@@ -2428,9 +2423,8 @@
    "ok": true
   },
   "6a848aa2c8f5b250af830e7a": {
-   "m": "modelos/laban_skeleton.glb",
+   "m": "modelos/laban_skeleton_rosa.glb",
    "p": "Laban",
-   "t": "metal:#c99a86:0.25",
    "r": [
     "renders_web/6a848aa2c8f5b250af830e7a-cerrada.webp",
     "renders_web/6a848aa2c8f5b250af830e7a-abierta.webp",
@@ -2441,9 +2435,8 @@
    "ok": true
   },
   "6a848aa2c8f5b250af830e79": {
-   "m": "modelos/laban_skeleton.glb",
+   "m": "modelos/laban_skeleton_plata.glb",
    "p": "Laban",
-   "t": "metal:#c8c9cc:0.2",
    "r": [
     "renders_web/6a848aa2c8f5b250af830e79-cerrada.webp",
     "renders_web/6a848aa2c8f5b250af830e79-abierta.webp",
@@ -2454,9 +2447,8 @@
    "ok": true
   },
   "6a848aa2c8f5b250af830e78": {
-   "m": "modelos/laban_skeleton.glb",
+   "m": "modelos/laban_skeleton_arcoiris.glb",
    "p": "Laban",
-   "t": "arcoiris:0.22",
    "r": [
     "renders_web/6a848aa2c8f5b250af830e78-cerrada.webp",
     "renders_web/6a848aa2c8f5b250af830e78-abierta.webp",
