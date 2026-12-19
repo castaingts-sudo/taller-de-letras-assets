@@ -1,0 +1,325 @@
+{
+ "6afbd1aa9cd5d9708fe46ca6": {
+  "tipo": "greek",
+  "ink": "#6e7078",
+  "label": "greek_grey",
+  "caja": "caja_greek_grey"
+ },
+ "6afbd1aa9cd5d9708fe46ca5": {
+  "tipo": "greek",
+  "ink": "#6a1f78",
+  "label": "greek_purple",
+  "caja": "caja_greek_purple"
+ },
+ "6afbd1aa9cd5d9708fe46ca4": {
+  "tipo": "greek",
+  "ink": "#2f9fe0",
+  "label": "greek_sky_blue",
+  "caja": "caja_greek_sky_blue"
+ },
+ "6afbd1aa9cd5d9708fe46ca3": {
+  "tipo": "greek",
+  "ink": "#c8202c",
+  "label": "greek_red",
+  "caja": "caja_greek_red"
+ },
+ "6afbd1aa9cd5d9708fe46ca2": {
+  "tipo": "greek",
+  "ink": "#1f2f8a",
+  "label": "greek_navy_blue",
+  "caja": "caja_greek_navy_blue"
+ },
+ "6afbd1aa9cd5d9708fe46ca1": {
+  "tipo": "greek",
+  "ink": "#14a090",
+  "label": "greek_green",
+  "caja": "caja_greek_green"
+ },
+ "6afbd1aa9cd5d9708fe46ca0": {
+  "tipo": "greek",
+  "ink": "#f0761a",
+  "label": "greek_orange",
+  "caja": "caja_greek_orange"
+ },
+ "6afbd1aa9cd5d9708fe46c9f": {
+  "tipo": "greek",
+  "ink": "#e8608e",
+  "label": "greek_pink",
+  "caja": "caja_greek_pink"
+ },
+ "6a8493b8c262e87979b1ca28": {
+  "tipo": "greek",
+  "ink": "#1f2f8a",
+  "label": "greek_navy_blue"
+ },
+ "6a8493b8c262e87979b1ca29": {
+  "tipo": "greek",
+  "ink": "#6a1840"
+ },
+ "6afbceab9916ea11a21168ff": {
+  "tipo": "cart10",
+  "ink": "#1e2d6c",
+  "caja": "cart10_blue_black"
+ },
+ "6afbceab9916ea11a21168fe": {
+  "tipo": "cart10",
+  "ink": "#c8242a",
+  "caja": "cart10_red"
+ },
+ "6afbceab9916ea11a21168fd": {
+  "tipo": "cart10",
+  "ink": "#141415",
+  "caja": "cart10_black"
+ },
+ "6afbceab9916ea11a21168f5": {
+  "tipo": "cart10",
+  "ink": "#2050c0",
+  "caja": "cart10_pigment_blue"
+ },
+ "6afbceab9916ea11a21168f4": {
+  "tipo": "cart10",
+  "ink": "#0e0e0f",
+  "caja": "cart10_carbon_black"
+ },
+ "6afbceab9916ea11a21168fc": {
+  "tipo": "blister",
+  "ink": "#2f9fe0",
+  "caja": "blister_light_blue",
+  "el": 6
+ },
+ "6afbceab9916ea11a21168fb": {
+  "tipo": "blister",
+  "ink": "#2f9a48",
+  "caja": "blister_green",
+  "el": 6
+ },
+ "6afbceab9916ea11a21168fa": {
+  "tipo": "blister",
+  "ink": "#1e2d6c",
+  "caja": "blister_blue_black",
+  "el": 6
+ },
+ "6afbceab9916ea11a21168f9": {
+  "tipo": "blister",
+  "ink": "#7c3fb0",
+  "caja": "blister_violet",
+  "el": 6
+ },
+ "6afbceab9916ea11a21168f8": {
+  "tipo": "blister",
+  "ink": "#e0408a",
+  "caja": "blister_pink",
+  "el": 6
+ },
+ "6afbceab9916ea11a21168f7": {
+  "tipo": "blister",
+  "ink": "#c8242a",
+  "caja": "blister_red",
+  "el": 6
+ },
+ "6afbceab9916ea11a21168f6": {
+  "tipo": "blister",
+  "ink": "#141415",
+  "caja": "blister_black",
+  "el": 6
+ },
+ "6afbceab9916ea11a21168d5": {
+  "tipo": "kit_mezclar",
+  "el": 24
+ },
+ "6afbceab9916ea11a21168d4": {
+  "tipo": "frasco60",
+  "ink": "#8a5a2b",
+  "label": "mixable"
+ },
+ "6afbceab9916ea11a21168d3": {
+  "tipo": "frasco60",
+  "ink": "#1fb5d6",
+  "label": "mixable"
+ },
+ "6afbceab9916ea11a21168d2": {
+  "tipo": "frasco60",
+  "ink": "#2a62b8",
+  "label": "mixable"
+ },
+ "6afbceab9916ea11a21168d1": {
+  "tipo": "frasco60",
+  "ink": "#3f9a3a",
+  "label": "mixable"
+ },
+ "6afbceab9916ea11a21168d0": {
+  "tipo": "frasco60",
+  "ink": "#7c3fa3",
+  "label": "mixable"
+ },
+ "6afbceab9916ea11a21168cf": {
+  "tipo": "frasco60",
+  "ink": "#d0367a",
+  "label": "mixable"
+ },
+ "6afbceab9916ea11a21168ce": {
+  "tipo": "frasco60",
+  "ink": "#d22a24",
+  "label": "mixable"
+ },
+ "6afbceab9916ea11a21168cd": {
+  "tipo": "frasco60",
+  "ink": "#2a2a2c",
+  "label": "mixable"
+ },
+ "6afbceab9916ea11a21168cc": {
+  "tipo": "frasco60",
+  "ink": "#5a4a8a",
+  "label": "classic_lavender",
+  "lab": [
+   34,
+   21.2,
+   23.5
+  ],
+  "caja": "caja_classic_lavender"
+ },
+ "6afbceab9916ea11a21168cb": {
+  "tipo": "frasco60",
+  "ink": "#6b4a2e",
+  "label": "classic_sepia",
+  "lab": [
+   34,
+   21.2,
+   23.5
+  ],
+  "caja": "caja_classic_sepia"
+ },
+ "6afbceab9916ea11a21168ca": {
+  "tipo": "frasco60",
+  "ink": "#6b6440",
+  "label": "classic_khaki",
+  "lab": [
+   34,
+   21.2,
+   23.5
+  ],
+  "caja": "caja_classic_khaki"
+ },
+ "6afbceab9916ea11a21168c9": {
+  "tipo": "frasco60",
+  "ink": "#8a8a2a",
+  "label": "classic_citrus",
+  "lab": [
+   34,
+   21.2,
+   23.5
+  ],
+  "caja": "caja_classic_citrus"
+ },
+ "6afbceab9916ea11a21168c8": {
+  "tipo": "frasco60",
+  "ink": "#2f5a3a",
+  "label": "classic_forest",
+  "lab": [
+   34,
+   21.2,
+   23.5
+  ],
+  "caja": "caja_classic_forest"
+ },
+ "6afbceab9916ea11a21168c7": {
+  "tipo": "frasco60",
+  "ink": "#8a2346",
+  "label": "classic_cassis",
+  "lab": [
+   34,
+   21.2,
+   23.5
+  ],
+  "caja": "caja_classic_cassis"
+ },
+ "6afbceab9916ea11a21168c6": {
+  "tipo": "frasco60",
+  "ink": "#6b4026",
+  "label": "pigment_sepia",
+  "caja": "caja_pigment_sepia"
+ },
+ "6afbceab9916ea11a21168c5": {
+  "tipo": "frasco60",
+  "ink": "#2050c0",
+  "label": "pigment_blue",
+  "caja": "caja_pigment_blue"
+ },
+ "6afbceab9916ea11a21168c4": {
+  "tipo": "frasco60",
+  "ink": "#d0304f",
+  "label": "pigment_rose",
+  "caja": "caja_pigment_rose"
+ },
+ "6afbceab9916ea11a21168c3": {
+  "tipo": "frasco60",
+  "ink": "#0b0b0c",
+  "label": "choukuro"
+ },
+ "6afbceab9916ea11a21168c2": {
+  "tipo": "frasco60",
+  "ink": "#0e0e0f",
+  "label": "carbon"
+ },
+ "6afbceab9916ea11a21168c1": {
+  "tipo": "frasco60",
+  "ink": "#1e2d6c",
+  "label": "tinta_blueblack"
+ },
+ "6afbceab9916ea11a21168c0": {
+  "tipo": "frasco60",
+  "ink": "#c8242a",
+  "label": "tinta_red"
+ },
+ "6afbceab9916ea11a21168bf": {
+  "tipo": "frasco60",
+  "ink": "#151516",
+  "label": "tinta_black"
+ },
+ "6afbceab9916ea11a21168be": {
+  "tipo": "caja_sola",
+  "caja": "kit_limpieza_eu",
+  "dims": [
+   86,
+   30,
+   58
+  ]
+ },
+ "6afbceab9916ea11a21168bd": {
+  "tipo": "caja_sola",
+  "caja": "kit_limpieza",
+  "dims": [
+   86,
+   30,
+   58
+  ]
+ },
+ "6afbceab9916ea11a21168ba": {
+  "tipo": "portaplumas",
+  "el": 18
+ },
+ "6afbceab9916ea11a21168b9": {
+  "tipo": "convertidor",
+  "metal": "oro",
+  "el": 8
+ },
+ "6afbceab9916ea11a21168b8": {
+  "tipo": "convertidor",
+  "metal": "plata",
+  "el": 8
+ },
+ "6a8493b8c262e87979b1ca2c": {
+  "tipo": "tintero",
+  "el": 16
+ },
+ "6a8493b8c262e87979b1ca2b": {
+  "tipo": "convertidor_laban",
+  "deluxe": true,
+  "el": 8
+ },
+ "6a8493b8c262e87979b1ca2a": {
+  "tipo": "convertidor_laban",
+  "deluxe": false,
+  "el": 8
+ }
+}
