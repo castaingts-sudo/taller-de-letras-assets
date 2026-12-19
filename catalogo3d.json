@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@344e811e68b34163a6c27d6a85bcaad5438af428/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@82369f12d2fab39ea09cf67805c174ea16a4a157/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -2347,8 +2347,8 @@
     "etiqueta": "texturas/objetos/laban_greek_mythology_ink_50_ml_grey_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca6-frente.webp",
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca6-tres_cuartos.webp"
+    "renders_web/6afbd1aa9cd5d9708fe46ca6-frente.webp",
+    "renders_web/6afbd1aa9cd5d9708fe46ca6-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2361,8 +2361,8 @@
     "etiqueta": "texturas/objetos/laban_greek_mythology_ink_50_ml_purple_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca5-frente.webp",
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca5-tres_cuartos.webp"
+    "renders_web/6afbd1aa9cd5d9708fe46ca5-frente.webp",
+    "renders_web/6afbd1aa9cd5d9708fe46ca5-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2375,8 +2375,8 @@
     "etiqueta": "texturas/objetos/laban_greek_mythology_ink_50_ml_sky_blue_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca4-frente.webp",
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca4-tres_cuartos.webp"
+    "renders_web/6afbd1aa9cd5d9708fe46ca4-frente.webp",
+    "renders_web/6afbd1aa9cd5d9708fe46ca4-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2389,8 +2389,8 @@
     "etiqueta": "texturas/objetos/laban_greek_mythology_ink_50_ml_red_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca3-frente.webp",
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca3-tres_cuartos.webp"
+    "renders_web/6afbd1aa9cd5d9708fe46ca3-frente.webp",
+    "renders_web/6afbd1aa9cd5d9708fe46ca3-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2403,8 +2403,8 @@
     "etiqueta": "texturas/objetos/laban_greek_mythology_ink_50_ml_navy_blue_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca2-frente.webp",
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca2-tres_cuartos.webp"
+    "renders_web/6afbd1aa9cd5d9708fe46ca2-frente.webp",
+    "renders_web/6afbd1aa9cd5d9708fe46ca2-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2417,8 +2417,8 @@
     "etiqueta": "texturas/objetos/laban_greek_mythology_ink_50_ml_green_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca1-frente.webp",
-    "renders_tienda/6afbd1aa9cd5d9708fe46ca1-tres_cuartos.webp"
+    "renders_web/6afbd1aa9cd5d9708fe46ca1-frente.webp",
+    "renders_web/6afbd1aa9cd5d9708fe46ca1-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2445,8 +2445,8 @@
     "etiqueta": "texturas/objetos/laban_greek_mythology_ink_50_ml_pink_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbd1aa9cd5d9708fe46c9f-frente.webp",
-    "renders_tienda/6afbd1aa9cd5d9708fe46c9f-tres_cuartos.webp"
+    "renders_web/6afbd1aa9cd5d9708fe46c9f-frente.webp",
+    "renders_web/6afbd1aa9cd5d9708fe46c9f-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2458,8 +2458,8 @@
     "caja": "texturas/objetos/platinum_cartuchos_blue_black_10_pzs_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168ff-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168ff-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168ff-frente.webp",
+    "renders_web/6afbceab9916ea11a21168ff-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2471,8 +2471,8 @@
     "caja": "texturas/objetos/platinum_cartuchos_red_10_pzs_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168fe-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168fe-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168fe-frente.webp",
+    "renders_web/6afbceab9916ea11a21168fe-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2484,8 +2484,8 @@
     "caja": "texturas/objetos/platinum_cartuchos_black_10_pzs_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168fd-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168fd-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168fd-frente.webp",
+    "renders_web/6afbceab9916ea11a21168fd-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2497,8 +2497,8 @@
     "caja": "texturas/objetos/platinum_cartuchos_light_blue_2_pzs_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168fc-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168fc-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168fc-frente.webp",
+    "renders_web/6afbceab9916ea11a21168fc-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2510,8 +2510,8 @@
     "caja": "texturas/objetos/platinum_cartuchos_green_2_pzs_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168fb-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168fb-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168fb-frente.webp",
+    "renders_web/6afbceab9916ea11a21168fb-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2523,8 +2523,8 @@
     "caja": "texturas/objetos/platinum_cartuchos_blue_black_2_pzs_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168fa-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168fa-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168fa-frente.webp",
+    "renders_web/6afbceab9916ea11a21168fa-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2536,8 +2536,8 @@
     "caja": "texturas/objetos/platinum_cartuchos_violet_2_pzs_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168f9-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168f9-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168f9-frente.webp",
+    "renders_web/6afbceab9916ea11a21168f9-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2549,8 +2549,8 @@
     "caja": "texturas/objetos/platinum_cartuchos_pink_2_pzs_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168f8-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168f8-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168f8-frente.webp",
+    "renders_web/6afbceab9916ea11a21168f8-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2562,8 +2562,8 @@
     "caja": "texturas/objetos/platinum_cartuchos_red_2_pzs_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168f7-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168f7-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168f7-frente.webp",
+    "renders_web/6afbceab9916ea11a21168f7-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2575,8 +2575,8 @@
     "caja": "texturas/objetos/platinum_cartuchos_black_2_pzs_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168f6-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168f6-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168f6-frente.webp",
+    "renders_web/6afbceab9916ea11a21168f6-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2588,8 +2588,8 @@
     "caja": "texturas/objetos/ref_cart_pigment_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168f5-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168f5-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168f5-frente.webp",
+    "renders_web/6afbceab9916ea11a21168f5-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2601,8 +2601,8 @@
     "caja": "texturas/objetos/ref_cart_carbon_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168f4-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168f4-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168f4-frente.webp",
+    "renders_web/6afbceab9916ea11a21168f4-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2613,8 +2613,8 @@
     "caja": "texturas/objetos/ref_kit_mezclar_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168d5-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168d5-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168d5-frente.webp",
+    "renders_web/6afbceab9916ea11a21168d5-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2626,8 +2626,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_earth_brown_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168d4-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168d4-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168d4-frente.webp",
+    "renders_web/6afbceab9916ea11a21168d4-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2639,8 +2639,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_aqua_blue_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168d3-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168d3-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168d3-frente.webp",
+    "renders_web/6afbceab9916ea11a21168d3-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2652,8 +2652,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_aurora_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168d2-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168d2-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168d2-frente.webp",
+    "renders_web/6afbceab9916ea11a21168d2-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2665,8 +2665,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_leaf_green_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168d1-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168d1-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168d1-frente.webp",
+    "renders_web/6afbceab9916ea11a21168d1-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2678,8 +2678,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_silky_purple_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168d0-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168d0-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168d0-frente.webp",
+    "renders_web/6afbceab9916ea11a21168d0-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2691,8 +2691,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_cyclamen_pink_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168cf-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168cf-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168cf-frente.webp",
+    "renders_web/6afbceab9916ea11a21168cf-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2704,8 +2704,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_flame_red_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168ce-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168ce-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168ce-frente.webp",
+    "renders_web/6afbceab9916ea11a21168ce-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2717,8 +2717,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_mixable_60_ml_earth_brown_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168cd-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168cd-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168cd-frente.webp",
+    "renders_web/6afbceab9916ea11a21168cd-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2731,8 +2731,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_lavender_black_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168cc-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168cc-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168cc-frente.webp",
+    "renders_web/6afbceab9916ea11a21168cc-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2745,8 +2745,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_sepia_black_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168cb-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168cb-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168cb-frente.webp",
+    "renders_web/6afbceab9916ea11a21168cb-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2759,8 +2759,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_khaki_black_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168ca-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168ca-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168ca-frente.webp",
+    "renders_web/6afbceab9916ea11a21168ca-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2773,8 +2773,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_citrus_black_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168c9-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168c9-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168c9-frente.webp",
+    "renders_web/6afbceab9916ea11a21168c9-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2787,8 +2787,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_forest_black_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168c8-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168c8-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168c8-frente.webp",
+    "renders_web/6afbceab9916ea11a21168c8-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2801,8 +2801,8 @@
     "etiqueta": "texturas/objetos/platinum_tinta_classic_60_ml_cassis_black_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168c7-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168c7-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168c7-frente.webp",
+    "renders_web/6afbceab9916ea11a21168c7-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2815,8 +2815,8 @@
     "etiqueta": "texturas/objetos/ref_pigment_sepia_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168c6-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168c6-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168c6-frente.webp",
+    "renders_web/6afbceab9916ea11a21168c6-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2829,8 +2829,8 @@
     "etiqueta": "texturas/objetos/ref_pigment_blue_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168c5-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168c5-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168c5-frente.webp",
+    "renders_web/6afbceab9916ea11a21168c5-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2856,8 +2856,8 @@
     "etiqueta": "texturas/objetos/ref_choukuro_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168c3-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168c3-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168c3-frente.webp",
+    "renders_web/6afbceab9916ea11a21168c3-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2869,8 +2869,8 @@
     "etiqueta": "texturas/objetos/ref_carbon_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168c2-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168c2-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168c2-frente.webp",
+    "renders_web/6afbceab9916ea11a21168c2-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2882,8 +2882,8 @@
     "etiqueta": "texturas/objetos/ref_tinta_blueblack_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168c1-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168c1-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168c1-frente.webp",
+    "renders_web/6afbceab9916ea11a21168c1-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2895,8 +2895,8 @@
     "etiqueta": "texturas/objetos/ref_tinta_red_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168c0-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168c0-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168c0-frente.webp",
+    "renders_web/6afbceab9916ea11a21168c0-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2908,8 +2908,8 @@
     "etiqueta": "texturas/objetos/ref_tinta_black_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168bf-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168bf-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168bf-frente.webp",
+    "renders_web/6afbceab9916ea11a21168bf-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2920,8 +2920,8 @@
     "caja": "texturas/objetos/ref_kit_limpieza_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168be-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168be-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168be-frente.webp",
+    "renders_web/6afbceab9916ea11a21168be-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2932,8 +2932,8 @@
     "caja": "texturas/objetos/ref_kit_limpieza_caja.webp"
    },
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168bd-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168bd-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168bd-frente.webp",
+    "renders_web/6afbceab9916ea11a21168bd-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2941,8 +2941,8 @@
    "m": "modelos/platinum_portaplumas.glb",
    "p": "Objeto",
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168ba-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168ba-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168ba-frente.webp",
+    "renders_web/6afbceab9916ea11a21168ba-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2950,8 +2950,8 @@
    "m": "modelos/convertidor_oro.glb",
    "p": "Objeto",
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168b9-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168b9-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168b9-frente.webp",
+    "renders_web/6afbceab9916ea11a21168b9-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2959,8 +2959,8 @@
    "m": "modelos/convertidor_plata.glb",
    "p": "Objeto",
    "r": [
-    "renders_tienda/6afbceab9916ea11a21168b8-frente.webp",
-    "renders_tienda/6afbceab9916ea11a21168b8-tres_cuartos.webp"
+    "renders_web/6afbceab9916ea11a21168b8-frente.webp",
+    "renders_web/6afbceab9916ea11a21168b8-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2977,8 +2977,8 @@
    "m": "modelos/convertidor_deluxe.glb",
    "p": "Objeto",
    "r": [
-    "renders_tienda/6a8493b8c262e87979b1ca2b-frente.webp",
-    "renders_tienda/6a8493b8c262e87979b1ca2b-tres_cuartos.webp"
+    "renders_web/6a8493b8c262e87979b1ca2b-frente.webp",
+    "renders_web/6a8493b8c262e87979b1ca2b-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2986,8 +2986,8 @@
    "m": "modelos/convertidor_estandar.glb",
    "p": "Objeto",
    "r": [
-    "renders_tienda/6a8493b8c262e87979b1ca2a-frente.webp",
-    "renders_tienda/6a8493b8c262e87979b1ca2a-tres_cuartos.webp"
+    "renders_web/6a8493b8c262e87979b1ca2a-frente.webp",
+    "renders_web/6a8493b8c262e87979b1ca2a-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -2996,8 +2996,8 @@
    "p": "Objeto",
    "t": "#3a1030",
    "r": [
-    "renders_tienda/6a8493b8c262e87979b1ca29-frente.webp",
-    "renders_tienda/6a8493b8c262e87979b1ca29-tres_cuartos.webp"
+    "renders_web/6a8493b8c262e87979b1ca29-frente.webp",
+    "renders_web/6a8493b8c262e87979b1ca29-tres_cuartos.webp"
    ],
    "ok": true
   },
@@ -3009,8 +3009,8 @@
     "etiqueta": "texturas/objetos/greek_mythology_fountain_pen_ink_etiqueta.webp"
    },
    "r": [
-    "renders_tienda/6a8493b8c262e87979b1ca28-frente.webp",
-    "renders_tienda/6a8493b8c262e87979b1ca28-tres_cuartos.webp"
+    "renders_web/6a8493b8c262e87979b1ca28-frente.webp",
+    "renders_web/6a8493b8c262e87979b1ca28-tres_cuartos.webp"
    ],
    "ok": true
   },
