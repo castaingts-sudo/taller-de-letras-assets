@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@38ca48db4631746018a8b36641e96bb0962e75df/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@19a8457f4fa76228b49b63001fb1a759572e28cb/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -599,10 +599,10 @@
    "ok": true
   },
   "6a9b43f57b6bebb22e2117d8": {
-   "m": "modelos/visconti_maze.glb",
+   "m": "modelos/visconti_maze_demo.glb",
    "p": "Visconti",
    "x": {
-    "cuerpo": "texturas/visconti_maze/maze.webp"
+    "laberinto": "texturas/visconti_maze/maze.webp"
    },
    "r": [
     "renders_web/6a9b43f57b6bebb22e2117d8-cerrada.webp",
