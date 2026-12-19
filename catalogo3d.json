@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@88b3fb9c2da1be727bf06663ccaab3d207b281c0/",
+ "cdn": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@38ca48db4631746018a8b36641e96bb0962e75df/",
  "piezas": {
   "6afbd1aa9cd5d9708fe46cb0": {
    "m": "modelos/laban_mirage_negra_roller.glb",
@@ -528,7 +528,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168bc": {
-   "m": "modelos/platinum_escritorio.glb",
+   "m": "modelos/platinum_escritorio_grueso.glb",
    "p": "Platinum",
    "t": "#121212",
    "r": [
@@ -541,7 +541,7 @@
    "ok": true
   },
   "6afbceab9916ea11a21168bb": {
-   "m": "modelos/platinum_escritorio.glb",
+   "m": "modelos/platinum_escritorio_grueso.glb",
    "p": "Platinum",
    "t": "#121212",
    "r": [
@@ -1777,7 +1777,7 @@
    "ok": true
   },
   "6a849b8df9dccd922e39260d": {
-   "m": "modelos/kaweco_perkeo.glb",
+   "m": "modelos/kaweco_perkeo_grueso.glb",
    "p": "Kaweco",
    "t": "#1a1a1a",
    "r": [
