@@ -1,0 +1,3110 @@
+{
+ "coleccion": {
+  "url": "https://tallerdeletras.com.mx/coleccion",
+  "imgs": [
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6a848aa2c8f5b250af830e74-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6a848aa2c8f5b250af830e74-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Laban MOP Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6a848aa2c8f5b250af830e74-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6a848aa2c8f5b250af830e74-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168e7-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168e7-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Platinum Izumo Kaga Makie Hama No Matsu B 18k de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168e7-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168e7-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a85019e85782572224bc984-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a85019e85782572224bc984-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Laban Golden Age Urushi Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a85019e85782572224bc984-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a85019e85782572224bc984-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_web/6a848aa2c8f5b250af830e7b-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_web/6a848aa2c8f5b250af830e7b-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Laban Skeleton Gunmetal de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_web/6a848aa2c8f5b250af830e7b-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_web/6a848aa2c8f5b250af830e7b-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a850110a365c025726fd4ff-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a850110a365c025726fd4ff-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Flora Fountain Pen Silver de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a850110a365c025726fd4ff-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a850110a365c025726fd4ff-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a85014c70f122da033354ea-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a85014c70f122da033354ea-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Galileo Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a85014c70f122da033354ea-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a85014c70f122da033354ea-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a848aa2c8f5b250af830e76-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a848aa2c8f5b250af830e76-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Formosa Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a848aa2c8f5b250af830e76-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a848aa2c8f5b250af830e76-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a848aa2c8f5b250af830e73-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a848aa2c8f5b250af830e73-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Abalone Gunmetal de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a848aa2c8f5b250af830e73-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a848aa2c8f5b250af830e73-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a8501807157c1505f7cf7e8-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a8501807157c1505f7cf7e8-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Gloria Ruby Red Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a8501807157c1505f7cf7e8-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a8501807157c1505f7cf7e8-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Taroko Fountain Pen Emerald Green de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8502b50453309893ff4656-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8502b50453309893ff4656-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Rosa Fountain Pen Blue Marble de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8502b50453309893ff4656-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8502b50453309893ff4656-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban BLUE MIRAGE FOUNTAIN PEN de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a84feeb730f9f31c4c14a77-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Antique'II Fountain Pen Black de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a84feeb730f9f31c4c14a77-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a84ffeebaffe9310021de6a-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Antique Fountain Pen-Silver de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a84ffeebaffe9310021de6a-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6a85016f9723f207b0e40de3-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Ginkgo Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6a85016f9723f207b0e40de3-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8500d9b512b39b4d93738d-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban DAMASK FOUNTAIN PEN de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8500d9b512b39b4d93738d-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Wisteria Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6a850383c81e846e91471af5-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Sun Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6a850383c81e846e91471af5-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85032636e2017d90eae961-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Sakura Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85032636e2017d90eae961-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85027f0fb50edb98400c4f-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Ocean Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85027f0fb50edb98400c4f-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8501adffefa79c329e3c71-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Lagoon Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8501adffefa79c329e3c71-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85013d4b6d5d0819203cbb-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Forest Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85013d4b6d5d0819203cbb-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85010144e876e1a131ffcb-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Flame Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85010144e876e1a131ffcb-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85008a6368b06576a70244-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Cambridge Fountain Pen-BKI de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85008a6368b06576a70244-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   }
+  ],
+  "canvas": [
+   {
+    "w": 1550,
+    "h": 1000,
+    "vis": 1550
+   },
+   {
+    "w": 300,
+    "h": 150,
+    "vis": 1550
+   }
+  ],
+  "con": [],
+  "red": [],
+  "texto": "INICIO\nCOLECCIÓN\nMARCAS\nNOSOTROS\nTaller de Letras\nHABLA CON UN ESPECIALISTA\nES/EN\n\nCOLECCIÓN COMPLETA\n\nInstrumentos de escritura de autor\n\nPlumas fuente, tintas y accesorios de las casas que representamos en México. Cada pieza se puede probar con tinta en nuestros talleres.\n\nTodas238\nKaweco60\nLaban103\nPelikan2\nPlatinum72\nVisconti1\n\n101 MODELOS\n\nORDENAR\nDestacadas\nPrecio: menor a mayor\nPrecio: mayor a menor\nNombre\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nMadreperla\nCARGA\nCartucho o convertidor\n\nLABAN\n\nMOP\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nEbonita con laca urushi aplicada a mano\nPLUMÍN\nOro 18k · Ancho (B) · tamaño grande\n\nPLATINUM\n\nIzumo Kaga Makie Hama No Matsu\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nLaca urushi en capas con hoja de oro\nPLUMÍN\nOro 18k, punta de iridio\n\nLABAN\n\nGolden Age Urushi\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nGun metal\n\nCUERPO\nLatón calado sobre acrílico transparente\nPLUMÍN\nAcero inoxidable, punta de iridio, fabricación alemana\n\nLABAN\n\nSkeleton\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nPlata\n\nCUERPO\nResina con estructura metálica calada\nCARGA\nCartucho o convertidor\n\nLABAN\n\nFlora\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nOriginal\n\nCUERPO\nResina con estructura metálica calada\nCARGA\nCartucho o convertidor\n\nLABAN\n\nGalileo\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nResina con estructura metálica calada\nCARGA\nCartucho o convertidor\n\nLABAN\n\nFormosa\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nGun metal\n\nCUERPO\nAbulón natural\nCARGA\n"
+ },
+ "col_laban": {
+  "url": "https://tallerdeletras.com.mx/coleccion?marca=laban",
+  "imgs": [
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6a848aa2c8f5b250af830e74-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6a848aa2c8f5b250af830e74-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Laban MOP Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6a848aa2c8f5b250af830e74-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6a848aa2c8f5b250af830e74-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a85019e85782572224bc984-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a85019e85782572224bc984-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Laban Golden Age Urushi Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a85019e85782572224bc984-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a85019e85782572224bc984-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_web/6a848aa2c8f5b250af830e7b-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_web/6a848aa2c8f5b250af830e7b-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Laban Skeleton Gunmetal de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_web/6a848aa2c8f5b250af830e7b-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_web/6a848aa2c8f5b250af830e7b-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a850110a365c025726fd4ff-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a850110a365c025726fd4ff-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Laban Flora Fountain Pen Silver de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a850110a365c025726fd4ff-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a850110a365c025726fd4ff-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a85014c70f122da033354ea-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a85014c70f122da033354ea-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Galileo Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a85014c70f122da033354ea-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a85014c70f122da033354ea-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a848aa2c8f5b250af830e76-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a848aa2c8f5b250af830e76-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Formosa Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a848aa2c8f5b250af830e76-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a848aa2c8f5b250af830e76-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a848aa2c8f5b250af830e73-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a848aa2c8f5b250af830e73-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Abalone Gunmetal de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a848aa2c8f5b250af830e73-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@f3ff21d5c893e1e12e3e80bd62d240d64fbca709/renders_web/6a848aa2c8f5b250af830e73-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a8501807157c1505f7cf7e8-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a8501807157c1505f7cf7e8-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Gloria Ruby Red Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a8501807157c1505f7cf7e8-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a8501807157c1505f7cf7e8-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Taroko Fountain Pen Emerald Green de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8502b50453309893ff4656-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8502b50453309893ff4656-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Rosa Fountain Pen Blue Marble de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8502b50453309893ff4656-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8502b50453309893ff4656-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban BLUE MIRAGE FOUNTAIN PEN de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a84feeb730f9f31c4c14a77-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a84feeb730f9f31c4c14a77-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Antique'II Fountain Pen Black de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a84feeb730f9f31c4c14a77-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a84feeb730f9f31c4c14a77-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a84ffeebaffe9310021de6a-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Antique Fountain Pen-Silver de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a84ffeebaffe9310021de6a-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6a85016f9723f207b0e40de3-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Ginkgo Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6a85016f9723f207b0e40de3-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8500d9b512b39b4d93738d-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban DAMASK FOUNTAIN PEN de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8500d9b512b39b4d93738d-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Wisteria Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6a850383c81e846e91471af5-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Sun Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6a850383c81e846e91471af5-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85032636e2017d90eae961-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Sakura Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85032636e2017d90eae961-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85027f0fb50edb98400c4f-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Ocean Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85027f0fb50edb98400c4f-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8501adffefa79c329e3c71-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Lagoon Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a8501adffefa79c329e3c71-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85013d4b6d5d0819203cbb-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Forest Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85013d4b6d5d0819203cbb-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85010144e876e1a131ffcb-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Flame Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a85010144e876e1a131ffcb-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85008a6368b06576a70244-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Cambridge Fountain Pen-BKI de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85008a6368b06576a70244-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6afbd1aa9cd5d9708fe46ca8-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Oceana Gold Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6afbd1aa9cd5d9708fe46ca8-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   }
+  ],
+  "canvas": [
+   {
+    "w": 1550,
+    "h": 1000,
+    "vis": 1550
+   },
+   {
+    "w": 300,
+    "h": 150,
+    "vis": 1550
+   }
+  ],
+  "con": [],
+  "red": [],
+  "texto": "INICIO\nCOLECCIÓN\nMARCAS\nNOSOTROS\nTaller de Letras\nHABLA CON UN ESPECIALISTA\nES/EN\n\nCOLECCIÓN COMPLETA\n\nInstrumentos de escritura de autor\n\nPlumas fuente, tintas y accesorios de las casas que representamos en México. Cada pieza se puede probar con tinta en nuestros talleres.\n\nTodas238\nKaweco60\nLaban103\nPelikan2\nPlatinum72\nVisconti1\n\n45 MODELOS\n\nORDENAR\nDestacadas\nPrecio: menor a mayor\nPrecio: mayor a menor\nNombre\nMODELOS\n40\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nMadreperla\nCARGA\nCartucho o convertidor\n\nLABAN\n\nMOP\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nLaca urushi en capas con hoja de oro\nPLUMÍN\nOro 18k, punta de iridio\n\nLABAN\n\nGolden Age Urushi\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nGun metal\n\nCUERPO\nLatón calado sobre acrílico transparente\nPLUMÍN\nAcero inoxidable, punta de iridio, fabricación alemana\n\nLABAN\n\nSkeleton\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nPlata\n\nCUERPO\nResina con estructura metálica calada\nCARGA\nCartucho o convertidor\n\nLABAN\n\nFlora\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nOriginal\n\nCUERPO\nResina con estructura metálica calada\nCARGA\nCartucho o convertidor\n\nLABAN\n\nGalileo\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nResina con estructura metálica calada\nCARGA\nCartucho o convertidor\n\nLABAN\n\nFormosa\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nGun metal\n\nCUERPO\nAbulón natural\nCARGA\nCartucho o convertidor\n\nLABAN\n\nAbalone\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nRuby Red\n\nCUERPO\nLatón sólido con recubrimiento de color\nPLUMÍN\nAcero inoxidable bi"
+ },
+ "col_kaweco": {
+  "url": "https://tallerdeletras.com.mx/coleccion?marca=kaweco",
+  "imgs": [
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6a849b8df9dccd922e3925fe-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6a849b8df9dccd922e3925fe-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Kaweco EYEDROPPER Fountain Pen Ebonit de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6a849b8df9dccd922e3925fe-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6a849b8df9dccd922e3925fe-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392621-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392621-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Kaweco SPORT Fountain Pen Ebonit de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392621-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392621-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_web/6a849b8df9dccd922e392600-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_web/6a849b8df9dccd922e392600-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Kaweco LILIPUT Fountain Pen Black de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_web/6a849b8df9dccd922e392600-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_web/6a849b8df9dccd922e392600-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a849b8df9dccd922e3925f7-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a849b8df9dccd922e3925f7-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Kaweco COLLECTION Fountain Pen Liliput Kolibri de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a849b8df9dccd922e3925f7-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a849b8df9dccd922e3925f7-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925fc-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925fc-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco DIA2 Fountain Pen Chrome de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925fc-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925fc-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e39260a-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e39260a-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco ORIGINAL Fountain Pen Black 060 de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e39260a-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e39260a-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e3925de-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e3925de-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco AC SPORT Fountain Pen Black de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e3925de-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e3925de-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a849b8df9dccd922e3925e7-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a849b8df9dccd922e3925e7-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco ART SPORT Fountain Pen Hickory Brown de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a849b8df9dccd922e3925e7-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a849b8df9dccd922e3925e7-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392622-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392622-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco STEEL Sport Fountain Pen de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392622-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392622-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_web/6a849b8df9dccd922e39261c-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_web/6a849b8df9dccd922e39261c-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco SPECIAL Fountain Pen Black de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_web/6a849b8df9dccd922e39261c-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_web/6a849b8df9dccd922e39261c-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925eb-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925eb-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco BRASS SPORT Fountain Pen de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925eb-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925eb-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925e0-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925e0-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco AL SPORT Fountain Pen Anthracite de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925e0-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925e0-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925f9-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco COLLECTION Fountain Pen Ruby de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925f9-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_web/6a849b8df9dccd922e3925fb-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco COLLECTION Fountain Pen Special Red de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_web/6a849b8df9dccd922e3925fb-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925f5-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco COLLECTION Fountain Pen Liliput Blue de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925f5-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a849b8df9dccd922e3925f6-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco COLLECTION Fountain Pen Liliput Green de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6a849b8df9dccd922e3925f6-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925ec-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco CLASSIC Sport Fountain Pen Black de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925ec-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925fa-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco COLLECTION Fountain Pen de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925fa-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a849b8df9dccd922e3925f3-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco COLLECTION Fountain Pen Apricot Pearl de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a849b8df9dccd922e3925f3-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925f4-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco COLLECTION Fountain Pen Honey de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925f4-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392606-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco LUNAR SPORT Fountain Pen Light Blue de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392606-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e392615-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco SKYLINE SPORT Fountain Pen Black de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e392615-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a849b8df9dccd922e39261e-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco CALLIGRAPHY SPORT Fountain Pen Black de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a849b8df9dccd922e39261e-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e39260d-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco PERKEO Fountain Pen All Black de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e39260d-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   }
+  ],
+  "canvas": [
+   {
+    "w": 1550,
+    "h": 1000,
+    "vis": 1550
+   },
+   {
+    "w": 300,
+    "h": 150,
+    "vis": 1550
+   }
+  ],
+  "con": [],
+  "red": [],
+  "texto": "INICIO\nCOLECCIÓN\nMARCAS\nNOSOTROS\nTaller de Letras\nHABLA CON UN ESPECIALISTA\nES/EN\n\nCOLECCIÓN COMPLETA\n\nInstrumentos de escritura de autor\n\nPlumas fuente, tintas y accesorios de las casas que representamos en México. Cada pieza se puede probar con tinta en nuestros talleres.\n\nTodas238\nKaweco60\nLaban103\nPelikan2\nPlatinum72\nVisconti1\n\n27 MODELOS\n\nORDENAR\nDestacadas\nPrecio: menor a mayor\nPrecio: mayor a menor\nNombre\nMODELOS\n18\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nKAWECO\n\nEyedropper Ebonit\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nLARGO\n10.5 cm\n\nKAWECO\n\nSport Ebonit\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nNegro\n\nLARGO\n9.7 cm\n\nKAWECO\n\nLiliput\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nLARGO\n10.5 cm\n\nKAWECO\n\nCollection Liliput Kolibri\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCromo\n\nLARGO\n13.3 cm\n\nKAWECO\n\nDIA2\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nBlack 060\n\nLARGO\n12.7 cm\n\nKAWECO\n\nOriginal\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nNegro\n\nLARGO\n10.5 cm\n\nKAWECO\n\nAC Sport\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nHickory Brown\n\nLARGO\n10.5 cm\n\nKAWECO\n\nArt Sport\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nLARGO\n10.5 cm\n\nKAWECO\n\nSteel Sport\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nNegro\n\nLARGO\n14.1 cm\n\nKAWECO\n\nSpecial\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nLARGO\n10.5 cm\n\nKAWECO\n\nBrass Sport\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nAnthracite\n\nLARGO\n10.5 cm\n\nKAWECO\n\nAL Sport\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nLARGO\n10.5 cm\n\nKAWECO\n\nCollection Ruby\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nLARGO\n14.1 cm\n\nKAWECO\n\nCollection Special Red\n\nAGOTADA\n\nVER PIEZA\n\nPLUMA FUENT"
+ },
+ "col_platinum": {
+  "url": "https://tallerdeletras.com.mx/coleccion?marca=platinum",
+  "imgs": [
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168e7-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168e7-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Platinum Izumo Kaga Makie Hama No Matsu B 18k de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168e7-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168e7-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6afbceab9916ea11a21168ea-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6afbceab9916ea11a21168ea-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Platinum Izumo Yakumonuri B Togi Yakumo 18k de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6afbceab9916ea11a21168ea-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6afbceab9916ea11a21168ea-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6afbceab9916ea11a21168f1-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6afbceab9916ea11a21168f1-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Platinum #3776 Celluloid Chinkin B 14k de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6afbceab9916ea11a21168f1-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6afbceab9916ea11a21168f1-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6afbceab9916ea11a21168e9-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6afbceab9916ea11a21168e9-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": "Platinum Izumo Tamenuri M Akatame 18k de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6afbceab9916ea11a21168e9-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6afbceab9916ea11a21168e9-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 327,
+    "ch": 409,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6afbceab9916ea11a21168d6-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6afbceab9916ea11a21168d6-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum #3776 Century Travia M 14k de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6afbceab9916ea11a21168d6-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6afbceab9916ea11a21168d6-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@7cdb184bd5bb12d175de3a7e23dda3e31a45e9e4/renders_web/6afbceab9916ea11a21168f0-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@7cdb184bd5bb12d175de3a7e23dda3e31a45e9e4/renders_web/6afbceab9916ea11a21168f0-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum #3776 Celluloid M Calico 14k de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@7cdb184bd5bb12d175de3a7e23dda3e31a45e9e4/renders_web/6afbceab9916ea11a21168f0-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@7cdb184bd5bb12d175de3a7e23dda3e31a45e9e4/renders_web/6afbceab9916ea11a21168f0-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6afbceab9916ea11a21168ee-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6afbceab9916ea11a21168ee-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum #3776 Pure Gold Zogan M Ginkgo 14k de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6afbceab9916ea11a21168ee-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6afbceab9916ea11a21168ee-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6afbceab9916ea11a21168ec-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6afbceab9916ea11a21168ec-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum #3776 Century M Rose 14k de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6afbceab9916ea11a21168ec-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6afbceab9916ea11a21168ec-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168f2-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168f2-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Biso Flame Red M de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168f2-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168f2-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6afbceab9916ea11a21168de-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6afbceab9916ea11a21168de-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Plaisir Azul F de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6afbceab9916ea11a21168de-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6afbceab9916ea11a21168de-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_tienda/6afbceab9916ea11a21168c3-frente.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_tienda/6afbceab9916ea11a21168c3-frente.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Tinta Chou Kuro 60 ml Chou Kuro Black de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_tienda/6afbceab9916ea11a21168c3-tres_cuartos.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_tienda/6afbceab9916ea11a21168c3-tres_cuartos.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_tienda/6afbceab9916ea11a21168c2-frente.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_tienda/6afbceab9916ea11a21168c2-frente.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Tinta Carbon 60 ml Carbon Black de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_tienda/6afbceab9916ea11a21168c2-tres_cuartos.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_tienda/6afbceab9916ea11a21168c2-tres_cuartos.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@7cdb184bd5bb12d175de3a7e23dda3e31a45e9e4/renders_tienda/6afbceab9916ea11a21168c5-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Tinta Pigment 60 ml Blue de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@7cdb184bd5bb12d175de3a7e23dda3e31a45e9e4/renders_tienda/6afbceab9916ea11a21168c5-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_tienda/6afbceab9916ea11a21168bf-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Tinta 60 ml Black de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_tienda/6afbceab9916ea11a21168bf-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_tienda/6afbceab9916ea11a21168d3-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Tinta Mixable 60 ml Aqua Blue de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_tienda/6afbceab9916ea11a21168d3-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_tienda/6afbceab9916ea11a21168bd-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Kit de limpieza de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_tienda/6afbceab9916ea11a21168bd-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_tienda/6afbceab9916ea11a21168be-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Kit de limpieza (plumas europeas) de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_tienda/6afbceab9916ea11a21168be-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_tienda/6afbceab9916ea11a21168f5-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Cartuchos Pigment Blue (10 pzs) de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_tienda/6afbceab9916ea11a21168f5-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_tienda/6afbceab9916ea11a21168b9-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Convertidor Dorado de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_tienda/6afbceab9916ea11a21168b9-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_tienda/6afbceab9916ea11a21168f4-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Cartuchos Carbon Black (4 pzs) de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_tienda/6afbceab9916ea11a21168f4-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_tienda/6afbceab9916ea11a21168f6-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Cartuchos Black (2 pzs) de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_tienda/6afbceab9916ea11a21168f6-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_tienda/6afbceab9916ea11a21168c7-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Tinta Classic 60 ml Cassis Black de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@e43094e72acd13355766c96b13b9dbf1ec144f3f/renders_tienda/6afbceab9916ea11a21168c7-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_tienda/6afbceab9916ea11a21168d5-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Kit para mezclar tintas de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_tienda/6afbceab9916ea11a21168d5-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_tienda/6afbceab9916ea11a21168ba-frente.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Portaplumas de escritorio de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@be61329ada4f846b41e0cd1d4652f49cae91c939/renders_tienda/6afbceab9916ea11a21168ba-tres_cuartos.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   }
+  ],
+  "canvas": [
+   {
+    "w": 1550,
+    "h": 1000,
+    "vis": 1550
+   },
+   {
+    "w": 300,
+    "h": 150,
+    "vis": 1550
+   }
+  ],
+  "con": [],
+  "red": [],
+  "texto": "INICIO\nCOLECCIÓN\nMARCAS\nNOSOTROS\nTaller de Letras\nHABLA CON UN ESPECIALISTA\nES/EN\n\nCOLECCIÓN COMPLETA\n\nInstrumentos de escritura de autor\n\nPlumas fuente, tintas y accesorios de las casas que representamos en México. Cada pieza se puede probar con tinta en nuestros talleres.\n\nTodas238\nKaweco60\nLaban103\nPelikan2\nPlatinum72\nVisconti1\n\n27 MODELOS\n\nORDENAR\nDestacadas\nPrecio: menor a mayor\nPrecio: mayor a menor\nNombre\nMODELOS\n10\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nEbonita con laca urushi aplicada a mano\nPLUMÍN\nOro 18k · Ancho (B) · tamaño grande\n\nPLATINUM\n\nIzumo Kaga Makie Hama No Matsu\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nEbonita con laca urushi aplicada a mano\nPLUMÍN\nOro 18k · Ancho (B) · tamaño grande\n\nPLATINUM\n\nIzumo Yakumonuri Togi Yakumo\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nCeluloide\nPLUMÍN\nOro 14k · Ancho (B)\n\nPLATINUM\n\n#3776 Celluloid Chinkin B 14k\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nEbonita con laca urushi aplicada a mano\nPLUMÍN\nOro 18k · Medio (M) · tamaño grande\n\nPLATINUM\n\nIzumo Tamenuri M Akatame 18k\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCUERPO\nAcrílico negro pulido, puntas planas\nPLUMÍN\nOro 14k · Medio (M) · FLAF, con baño de rutenio\n\nPLATINUM\n\n#3776 Century Travia M 14k\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nCalico\n\nCUERPO\nCeluloide\nPLUMÍN\nOro 14k · Medio (M)\n\nPLATINUM\n\n#3776 Celluloid\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nGinkgo\n\nCUERPO\nIncrustación de oro puro, técnica Higo Zogan\nPLUMÍN\nOro 14k · Medio (M)\n\nPLATI"
+ },
+ "ficha_laban_sun": {
+  "url": "https://tallerdeletras.com.mx/pluma/6a850383c81e846e91471af5",
+  "imgs": [
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6a850383c81e846e91471af5-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6a850383c81e846e91471af5-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@83136a684f98ddc2967f7a5953343a47657b1680/pruebas/realismo-fotos/oficiales_oscuro/6a850383c81e846e91471af5_1.jpg?px=1",
+    "w": 1600,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@83136a684f98ddc2967f7a5953343a47657b1680/pruebas/realismo-fotos/oficiales_oscuro/6a850383c81e846e91471af5_1.jpg?px=1",
+    "w": 1600,
+    "vis": true,
+    "cw": 640,
+    "ch": 799,
+    "alt": "Laban Sun Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6afbd1aa9cd5d9708fe46ca8-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6afbd1aa9cd5d9708fe46ca8-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Oceana Gold Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6afbd1aa9cd5d9708fe46ca8-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6afbd1aa9cd5d9708fe46ca8-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban BLUE MIRAGE FOUNTAIN PEN de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Wisteria Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Taroko Fountain Pen Emerald Green de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   }
+  ],
+  "canvas": [
+   {
+    "w": 1550,
+    "h": 1000,
+    "vis": 1550
+   },
+   {
+    "w": 300,
+    "h": 150,
+    "vis": 1550
+   }
+  ],
+  "con": [],
+  "red": [],
+  "texto": "INICIO\nCOLECCIÓN\nMARCAS\nNOSOTROS\nTaller de Letras\nHABLA CON UN ESPECIALISTA\nES/EN\nCOLECCIÓN\n/\nLABAN\nFOTO OFICIAL DE LA MARCA\n01 / 01\n\nLABAN\n\nSun\n\n$4,480 MXN\n\nIVA INCLUIDO\n\nLa colección Laban 325 transforma los colores de la naturaleza en instrumentos de escritura de gran personalidad. Sus cuerpos de resina o acetato presentan patrones y tonalidades de gran profundidad, complementados por elegantes detalles dorados.\n\nLEER LA HISTORIA COMPLETA ↓\nCANTIDAD\nCOMPRAR AHORA\nAGREGAR AL CARRITO\nSOLICITAR ASESORÍA POR WHATSAPP\n\nPruébala con tinta\n\nEn Roma Norte, Lomas y Puebla\n\nEnvío a todo México\n\nO recoge sin costo en tienda\n\nAsesoría personal\n\nUn especialista te responde\n\n01\n\nLa pieza\n\nCada combinación de color le da un carácter diferente a una de las siluetas más reconocibles de Laban.\n\nCuerpo pulido con detalles bañados en oro. Sistema de carga por cartucho o convertidor y plumín de acero con acabado dorado.\n\n02\n\nFicha técnica\nTIPO\nPluma fuente\nLARGO\n14.8 cm\nLARGO CON CAPUCHÓN PUESTO\n17.3 cm\nDIÁMETRO\n13.7 mm\nDIÁMETRO DEL CAPUCHÓN\n16.5 mm\nPESO\n36 g\nMATERIAL\nResina con detalles bañados en oro.\nREFERENCIA\nTF-325-SUN(G)-EF\nMás de Laban\nVER TODA LA CASA\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nOro\n\nCUERPO\nAbulón natural bajo una estructura metálica calada\nPLUMÍN\nAcero inoxidable\n\nLABAN\n\nOceana\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nBlue Mirage\n\nCUERPO\nResina con patrones orgánicos\nPLUMÍN\nAcero #6 con baño de oro, fabricación alemana\n\nLABAN\n\nMirage\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUEN"
+ },
+ "ficha_kaweco_brass": {
+  "url": "https://tallerdeletras.com.mx/pluma/6a849b8df9dccd922e3925eb",
+  "imgs": [
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925eb-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6a849b8df9dccd922e3925eb-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a3fe6688ac5d5eec0f4783a3d2cedf166a3347b2/pruebas/realismo-fotos/oficiales_oscuro/6a849b8df9dccd922e3925eb_c.jpg?px=1",
+    "w": 1600,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a3fe6688ac5d5eec0f4783a3d2cedf166a3347b2/pruebas/realismo-fotos/oficiales_oscuro/6a849b8df9dccd922e3925eb_1.jpg?px=1",
+    "w": 1600,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a3fe6688ac5d5eec0f4783a3d2cedf166a3347b2/pruebas/realismo-fotos/oficiales_oscuro/6a849b8df9dccd922e3925eb_c.jpg?px=1",
+    "w": 1600,
+    "vis": true,
+    "cw": 640,
+    "ch": 799,
+    "alt": "Kaweco BRASS SPORT Fountain Pen de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392621-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco SPORT Fountain Pen Ebonit de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392621-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392622-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco STEEL Sport Fountain Pen de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@37415be176864a6ab0c3e1d0575c7805a81a3bf8/renders_web/6a849b8df9dccd922e392622-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a849b8df9dccd922e3925f7-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco COLLECTION Fountain Pen Liliput Kolibri de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a849b8df9dccd922e3925f7-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925f9-cerrada.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Kaweco COLLECTION Fountain Pen Ruby de Kaweco"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_web/6a849b8df9dccd922e3925f9-abierta.webp",
+    "w": 0,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   }
+  ],
+  "canvas": [
+   {
+    "w": 1550,
+    "h": 1000,
+    "vis": 1550
+   },
+   {
+    "w": 300,
+    "h": 150,
+    "vis": 1550
+   }
+  ],
+  "con": [],
+  "red": [],
+  "texto": "INICIO\nCOLECCIÓN\nMARCAS\nNOSOTROS\nTaller de Letras\nHABLA CON UN ESPECIALISTA\nES/EN\nCOLECCIÓN\n/\nKAWECO\nFOTO OFICIAL DE LA MARCA\n01 / 02\n\nKAWECO\n\nBrass Sport\n\n$2,411 MXN\n\nIVA INCLUIDO\n\nModelo pesado de la serie Sport fabricado en latón de alta calidad con un toque individual. Con el uso diario, el latón desarrolla una pátina natural y única. El robusto latón se complementa con elementos plateados finos, como la tapa con logo y el plumín.\n\nLEER LA HISTORIA COMPLETA ↓\nCANTIDAD\nPIEZA AGOTADA\nSOLICITAR ASESORÍA POR WHATSAPP\n\nPruébala con tinta\n\nEn Roma Norte, Lomas y Puebla\n\nEnvío a todo México\n\nO recoge sin costo en tienda\n\nAsesoría personal\n\nUn especialista te responde\n\n01\n\nLa pieza\n\nEl instrumento de escritura ya presiona ligeramente sobre el papel por sí mismo debido a su gran peso. Esta característica le permite escribir de manera más prolongada y cómoda. Hay cinco tamaños de plumín diferentes disponibles, que van desde extra fino hasta extra grueso.\n\nMientras que el plumín extra fino (EF) es adecuado para caligrafías pequeñas y delicadas, el plumín extra grueso (BB) se usa a menudo para firmas grandes y dramáticas. Para principiantes, recomendamos el tamaño de plumín medio (M). Todos los plumines son fabricados en Alemania.\n\nLEER MÁS ↓\n\n02\n\nFicha técnica\nTIPO\nPluma fuente\nLARGO\n10.5 cm\nLARGO CON CAPUCHÓN PUESTO\n13.0 cm\nPESO\n41,6 g\nCLASE DE PESO\nPesado\nMATERIAL\nLatón\nCOLOR\nLatón\nACABADOS\nPlateado\nCOLOR DE ESCRITURA\nAzul\nEMPAQUE\nCaja de lata\nPLUMINES\nExtra Fine, Fine, Medium, Br"
+ },
+ "ficha_platinum_chinkin": {
+  "url": "https://tallerdeletras.com.mx/pluma/6afbceab9916ea11a21168f1",
+  "imgs": [
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6afbceab9916ea11a21168f1-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@317ebe864e52bf37fb6a05bd07161a63f99d5000/renders_web/6afbceab9916ea11a21168f1-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a3fe6688ac5d5eec0f4783a3d2cedf166a3347b2/pruebas/realismo-fotos/oficiales_oscuro/6afbceab9916ea11a21168f1_1.jpg?px=1",
+    "w": 1600,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a3fe6688ac5d5eec0f4783a3d2cedf166a3347b2/pruebas/realismo-fotos/oficiales_oscuro/6afbceab9916ea11a21168f1_2.jpg?px=1",
+    "w": 1600,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a3fe6688ac5d5eec0f4783a3d2cedf166a3347b2/pruebas/realismo-fotos/oficiales_oscuro/6afbceab9916ea11a21168f1_1.jpg?px=1",
+    "w": 1600,
+    "vis": true,
+    "cw": 640,
+    "ch": 799,
+    "alt": "Platinum #3776 Celluloid Chinkin B 14k de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168f2-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168f2-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Biso Flame Red M de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168f2-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6afbceab9916ea11a21168f2-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6afbceab9916ea11a21168bb-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6afbceab9916ea11a21168bb-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Pluma de escritorio EF de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6afbceab9916ea11a21168bb-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@79cf09f1077e4806b1cdde50afce8766ee681497/renders_web/6afbceab9916ea11a21168bb-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6afbceab9916ea11a21168bc-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6afbceab9916ea11a21168bc-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Pluma de escritorio EF (empaque individual) de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6afbceab9916ea11a21168bc-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a5ded5f0db9348ad1b2d48fb532548dfb6c46a29/renders_web/6afbceab9916ea11a21168bc-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_tienda/6afbceab9916ea11a21168bd-frente.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_tienda/6afbceab9916ea11a21168bd-frente.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Platinum Kit de limpieza de Platinum"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_tienda/6afbceab9916ea11a21168bd-tres_cuartos.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@34809a86738f1cc08b99a2446fa6e6443c5aa973/renders_tienda/6afbceab9916ea11a21168bd-tres_cuartos.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   }
+  ],
+  "canvas": [
+   {
+    "w": 1550,
+    "h": 1000,
+    "vis": 1550
+   },
+   {
+    "w": 300,
+    "h": 150,
+    "vis": 1550
+   }
+  ],
+  "con": [],
+  "red": [],
+  "texto": "INICIO\nCOLECCIÓN\nMARCAS\nNOSOTROS\nTaller de Letras\nHABLA CON UN ESPECIALISTA\nES/EN\nCOLECCIÓN\n/\nPLATINUM\nFOTO OFICIAL DE LA MARCA\n01 / 02\n\nPLATINUM\n\n#3776 Celluloid Chinkin B 14k\n\n$43,800 MXN\n\nIVA INCLUIDO\n\nPluma fuente #3776 de celuloide con técnica Chinkin: polvo de platino en grabados de arabesco. Plumín de oro 14k B.\n\nLEER LA HISTORIA COMPLETA ↓\nCANTIDAD\nSolo 1 disponible\nCOMPRAR AHORA\nAGREGAR AL CARRITO\nSOLICITAR ASESORÍA POR WHATSAPP\n\nPruébala con tinta\n\nEn Roma Norte, Lomas y Puebla\n\nEnvío a todo México\n\nO recoge sin costo en tienda\n\nAsesoría personal\n\nUn especialista te responde\n\n01\n\nLa pieza\n\nEl celuloide es el material clásico de la pluma fuente: se trabaja en bloques que se tornean a mano, y cada pieza conserva un dibujo propio.\n\nComo toda #3776, lleva el capuchón Slip & Seal de Platinum, que sella el plumín para que la tinta no se seque aunque la pluma pase tiempo sin usarse. El nombre #3776 viene de la altura del monte Fuji: 3,776 metros.\n\n02\n\nFicha técnica\nTIPO\nPluma fuente\nCUERPO\nCeluloide\nPLUMÍN\nOro 14k · Ancho (B)\nCARGA\nCartucho o convertidor\nCAPUCHÓN\nSlip & Seal, a rosca\nORIGEN\nJapón\nLARGO\n13.9 cm\nDIÁMETRO DEL CAPUCHÓN\n15.5 mm\nREFERENCIA\nPTB-80000SR 55B\nMás de Platinum\nVER TODA LA CASA\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nFlame Red\n\nCUERPO\nResina perlada\nPLUMÍN\nMedio (M) · Acero inoxidable con baño de oro\n\nPLATINUM\n\nBiso\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nPLUMÍN\nExtra fino (EF) · Acero inoxidable\nCARGA\nCartucho\n\nPLATINUM\n\nPluma de escritorio EF\n\nEN E"
+ },
+ "ficha_laban_mop": {
+  "url": "https://tallerdeletras.com.mx/pluma/6a848aa2c8f5b250af830e74",
+  "imgs": [
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6a848aa2c8f5b250af830e74-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@a4665880702844ae79a0034f1d8663bc872ead65/renders_web/6a848aa2c8f5b250af830e74-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@83136a684f98ddc2967f7a5953343a47657b1680/pruebas/realismo-fotos/oficiales_oscuro/6a848aa2c8f5b250af830e74_1.jpg?px=1",
+    "w": 1600,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://base44.app/api/apps/6a55743f56c7f45c615f8543/files/mp/public/6a55743f56c7f45c615f8543/08b39d8298de3734b4f1436a3823eb4d_laban-MOP-Fountain-Pen-2.jpg?px=1",
+    "w": 2000,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@83136a684f98ddc2967f7a5953343a47657b1680/pruebas/realismo-fotos/oficiales_oscuro/6a848aa2c8f5b250af830e74_1.jpg?px=1",
+    "w": 1600,
+    "vis": true,
+    "cw": 640,
+    "ch": 799,
+    "alt": "Laban MOP Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6afbd1aa9cd5d9708fe46ca8-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6afbd1aa9cd5d9708fe46ca8-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Oceana Gold Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6afbd1aa9cd5d9708fe46ca8-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@175bf807c982595b736355d82efa5fa7af8fd14a/renders_web/6afbd1aa9cd5d9708fe46ca8-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban BLUE MIRAGE FOUNTAIN PEN de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85006f87a2e52193df6268-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Wisteria Fountain Pen de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@92057ecad03674887ef812016389f2e8a8532174/renders_web/6a8503d082af1f31354385cb-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-cerrada.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": "Laban Taroko Fountain Pen Emerald Green de Laban"
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   },
+   {
+    "src": "https://cdn.jsdelivr.net/gh/castaingts-sudo/taller-de-letras-assets@aa5c425c0c94b8f575b9a19ab65bf4409ac90e9d/renders_web/6a85039d6504591bd9b45243-abierta.webp",
+    "w": 1920,
+    "vis": true,
+    "cw": 322,
+    "ch": 419,
+    "alt": ""
+   }
+  ],
+  "canvas": [
+   {
+    "w": 1550,
+    "h": 1000,
+    "vis": 1550
+   },
+   {
+    "w": 300,
+    "h": 150,
+    "vis": 1550
+   }
+  ],
+  "con": [],
+  "red": [],
+  "texto": "INICIO\nCOLECCIÓN\nMARCAS\nNOSOTROS\nTaller de Letras\nHABLA CON UN ESPECIALISTA\nES/EN\nCOLECCIÓN\n/\nLABAN\nFOTO OFICIAL DE LA MARCA\n01 / 02\n\nLABAN\n\nMOP\n\n$9,540 MXN\n\nIVA INCLUIDO\n\nPluma fuente de apariencia luminosa y refinada, elaborada con cuerpo de madreperla y detalles metálicos terminados en rodio. La madreperla aporta profundidad, brillo y sutiles variaciones naturales que hacen que cada pieza tenga un carácter particular.\n\nLEER LA HISTORIA COMPLETA ↓\nCANTIDAD\nCOMPRAR AHORA\nAGREGAR AL CARRITO\nSOLICITAR ASESORÍA POR WHATSAPP\n\nPruébala con tinta\n\nEn Roma Norte, Lomas y Puebla\n\nEnvío a todo México\n\nO recoge sin costo en tienda\n\nAsesoría personal\n\nUn especialista te responde\n\n01\n\nLa pieza\n\nCuerpo de madreperla natural con detalles bañados en rodio. Equipada con plumín de acero y sistema de cartucho o convertidor.\n\n02\n\nFicha técnica\nTIPO\nPluma fuente\nCUERPO\nMadreperla\nHERRAJES\nBaño de rodio\nCARGA\nCartucho o convertidor\nLARGO\n14.4 cm\nLARGO CON CAPUCHÓN PUESTO\n17.5 cm\nDIÁMETRO\n13.5 mm\nDIÁMETRO DEL CAPUCHÓN\n15.9 mm\nPESO\n61 g\nREFERENCIA\nMP-F201-EF\nMás de Laban\nVER TODA LA CASA\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nOro\n\nCUERPO\nAbulón natural bajo una estructura metálica calada\nPLUMÍN\nAcero inoxidable\n\nLABAN\n\nOceana\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nBlue Mirage\n\nCUERPO\nResina con patrones orgánicos\nPLUMÍN\nAcero #6 con baño de oro, fabricación alemana\n\nLABAN\n\nMirage\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nLARGO\n14.8 cm\n\nLABAN\n\nWisteria\n\nEN EXISTENCIA\n\nVER PIEZA\n\nPLUMA FUENTE\n\nEm"
+ },
+ "ficha_maze": {
+  "url": "https://tallerdeletras.com.mx/pluma/6a9b43f57b6bebb22e2117d8",
+  "imgs": [
+   {
+    "src": "https://media.base44.com/images/public/6a55743f56c7f45c615f8543/1ecefd2b95f3cfad6d670447c2a58c49_visconti-maze-oficial-1.jpg?px=1",
+    "w": 1200,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://media.base44.com/images/public/6a55743f56c7f45c615f8543/74bd6a1fcdca047ee6c170600d5d9bc1_visconti-maze-oficial-2.jpg?px=1",
+    "w": 1200,
+    "vis": true,
+    "cw": 76,
+    "ch": 95,
+    "alt": ""
+   },
+   {
+    "src": "https://media.base44.com/images/public/6a55743f56c7f45c615f8543/1ecefd2b95f3cfad6d670447c2a58c49_visconti-maze-oficial-1.jpg?px=1",
+    "w": 1200,
+    "vis": true,
+    "cw": 640,
+    "ch": 799,
+    "alt": "MAZE de Visconti"
+   }
+  ],
+  "canvas": [
+   {
+    "w": 1550,
+    "h": 1000,
+    "vis": 1550
+   },
+   {
+    "w": 300,
+    "h": 150,
+    "vis": 1550
+   }
+  ],
+  "con": [],
+  "red": [],
+  "texto": "INICIO\nCOLECCIÓN\nMARCAS\nNOSOTROS\nTaller de Letras\nHABLA CON UN ESPECIALISTA\nES/EN\nCOLECCIÓN\n/\nVISCONTI\nFOTO OFICIAL DE LA MARCA\n01 / 02\n\nVISCONTI\n\nMaze\n\n$106,680 MXN\n\nIVA INCLUIDO\n\nLa Pluma Visconti Maze pluma de Edición Limitada, solo 188 ejemplares alrededor del mundo, una gran pluma. Este modelo rinde homenaje al legendario Laberinto de Creta y a su guardián, el Minotauro.\n\nLEER LA HISTORIA COMPLETA ↓\nCANTIDAD\nSolo 1 disponible\nCOMPRAR AHORA\nAGREGAR AL CARRITO\nSOLICITAR ASESORÍA POR WHATSAPP\n\nPruébala con tinta\n\nEn Roma Norte, Lomas y Puebla\n\nEnvío a todo México\n\nO recoge sin costo en tienda\n\nAsesoría personal\n\nUn especialista te responde\n\n01\n\nLa pieza\n\nPlasmado en una gran pieza que cautiva a la vista por su gran belleza de detalle.\n\nHecho a mano en Florencia, Italia\n\nLEER MÁS ↓\n\n02\n\nFicha técnica\nTIPO\nPluma fuente\nCUERPO\nAcrílico transparente con laberinto de latón dorado y esmalte\nHERRAJES\nOro amarillo satinado y paladio envejecido\nPLUMÍN\nOro 18k\nCARGA\nPower Filler de Visconti, tinta de frasco\nCAPUCHÓN\nDe rosca, no se pone atrás\nEDICIÓN\nLimitada a 188 piezas en el mundo\nORIGEN\nItalia\nLARGO\n15.1 cm\nDIÁMETRO\n18.5 mm\nPESO\n77.2 g\nEDICIÓN LIMITADA\nSólo 188 piezas en todo el mundo\nMATERIAL DEL CUERPO\nAcrílico transparente con laberinto interior dorado\nELEMENTOS ARTÍSTICOS\nEsfera de rubí, escultura de Minotauro de bronce, adornos de bronce envejecido\nSISTEMA DE LLENADO\nMecanismo Power Filler ultrafino\nCLIP\nChapado en oro con logotipo VISCONTI esmaltado en rojo\n\nEscríbenos, te "
+ }
+}
