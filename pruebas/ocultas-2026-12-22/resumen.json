@@ -511,21 +511,6 @@
   ]
  },
  {
-  "id": "6a84ffe11321f8bb39751d1d",
-  "nombre": "Laban Antique Gold",
-  "glb": "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/laban_antique_gold.glb",
-  "peso": 843156,
-  "estado": "parecida",
-  "diferencias": "Modelo nuevo medido a ojo en su foto: latón envejecido satinado, cuerpo que se adelgaza al remate, capuchón escalonado con clip recto y banda con Laban; plumín de oro entero.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-plumin.webp"
-  ]
- },
- {
   "id": "6a85011fd0263dc5abc79f89",
   "nombre": "Laban Flora Black",
   "glb": "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/laban_flora_black.glb",
@@ -541,66 +526,6 @@
   ]
  },
  {
-  "id": "6a85007e8f8ed5b54dbe4d6d",
-  "nombre": "Laban Pocket Brown Bear",
-  "glb": "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/laban_pocket_brown_bear.glb",
-  "peso": 269880,
-  "estado": "parecida",
-  "diferencias": "Modelo nuevo de bolsillo facetado medido a ojo en su foto: sección de cromo cóncava, aro de cromo bajo el remate negro, clip recto; carey ámbar y café en bandas largas; plumín de oro entero.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/renders_web/6a85007e8f8ed5b54dbe4d6d-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/renders_web/6a85007e8f8ed5b54dbe4d6d-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/renders_web/6a85007e8f8ed5b54dbe4d6d-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/renders_web/6a85007e8f8ed5b54dbe4d6d-plumin.webp"
-  ]
- },
- {
-  "id": "6a8502a8df5adfa042c699d1",
-  "nombre": "Laban Pocket Tiger King",
-  "glb": "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/laban_pocket_tiger_king.glb",
-  "peso": 334456,
-  "estado": "parecida",
-  "diferencias": "Mismo modelo de bolsillo facetado en resina de astillas naranja, negro, verde y crema; plumín de oro entero.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/renders_web/6a8502a8df5adfa042c699d1-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/renders_web/6a8502a8df5adfa042c699d1-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/renders_web/6a8502a8df5adfa042c699d1-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/renders_web/6a8502a8df5adfa042c699d1-plumin.webp"
-  ]
- },
- {
-  "id": "6a84fffa50e12c8cde61b866",
-  "nombre": "Laban Rose Gold",
-  "glb": "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/laban_antique_rose_gold.glb",
-  "peso": 878096,
-  "estado": "parecida",
-  "diferencias": "Mismo modelo que la Antique Gold en oro rosa envejecido claro y dorado; plumín de oro entero.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-plumin.webp"
-  ]
- },
- {
-  "id": "6a850335e4dcccd7a69678d9",
-  "nombre": "Laban Pocket Seastar Blue",
-  "glb": "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/laban_pocket_seastar_blue.glb",
-  "peso": 257892,
-  "estado": "parecida",
-  "diferencias": "Mismo modelo de bolsillo facetado en azul rey profundo con zonas casi negras y café cobrizo oscuro en bandas largas; remate café oscuro; plumín de oro entero.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-plumin.webp"
-  ]
- },
- {
   "id": "6a850267454658486dbd9a33",
   "nombre": "Laban Mento Tiger Twister",
   "glb": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/laban_mento_tiger_twister.glb",
@@ -613,6 +538,81 @@
    "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-abierta.webp",
    "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-capuchon.webp",
    "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a85007e8f8ed5b54dbe4d6d",
+  "nombre": "Laban Pocket Brown Bear",
+  "glb": "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/laban_pocket_brown_bear.glb",
+  "peso": 285344,
+  "estado": "parecida",
+  "diferencias": "Modelo nuevo de bolsillo facetado medido a ojo en su foto: sección de cromo cóncava, aro de cromo bajo el remate negro, clip recto; carey ámbar y café en bandas largas; plumín de oro con punta de acero.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/renders_web/6a85007e8f8ed5b54dbe4d6d-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/renders_web/6a85007e8f8ed5b54dbe4d6d-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/renders_web/6a85007e8f8ed5b54dbe4d6d-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85007e8f8ed5b54dbe4d6d/renders_web/6a85007e8f8ed5b54dbe4d6d-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a850335e4dcccd7a69678d9",
+  "nombre": "Laban Pocket Seastar Blue",
+  "glb": "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/laban_pocket_seastar_blue.glb",
+  "peso": 273340,
+  "estado": "parecida",
+  "diferencias": "Mismo modelo de bolsillo facetado en azul rey profundo con zonas casi negras y café cobrizo oscuro en bandas largas; remate café oscuro; plumín de oro con punta de acero.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a8502a8df5adfa042c699d1",
+  "nombre": "Laban Pocket Tiger King",
+  "glb": "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/laban_pocket_tiger_king.glb",
+  "peso": 349920,
+  "estado": "parecida",
+  "diferencias": "Mismo modelo de bolsillo facetado en resina de astillas naranja, negro, verde y crema; plumín de oro con punta de acero.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/renders_web/6a8502a8df5adfa042c699d1-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/renders_web/6a8502a8df5adfa042c699d1-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/renders_web/6a8502a8df5adfa042c699d1-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/renders_web/6a8502a8df5adfa042c699d1-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a84ffe11321f8bb39751d1d",
+  "nombre": "Laban Antique Gold",
+  "glb": "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/laban_antique_gold.glb",
+  "peso": 858604,
+  "estado": "parecida",
+  "diferencias": "Modelo nuevo medido a ojo en su foto: latón envejecido satinado, cuerpo que se adelgaza al remate, capuchón escalonado con clip recto y banda con Laban; plumín de oro con punta de acero.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a84fffa50e12c8cde61b866",
+  "nombre": "Laban Rose Gold",
+  "glb": "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/laban_antique_rose_gold.glb",
+  "peso": 893544,
+  "estado": "parecida",
+  "diferencias": "Mismo modelo que la Antique Gold en oro rosa envejecido claro y dorado; plumín de oro con punta de acero.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-plumin.webp"
   ]
  }
 ]
