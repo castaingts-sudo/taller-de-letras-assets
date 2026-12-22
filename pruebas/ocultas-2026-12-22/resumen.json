@@ -539,5 +539,35 @@
    "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-capuchon.webp",
    "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-plumin.webp"
   ]
+ },
+ {
+  "id": "6a84ffe11321f8bb39751d1d",
+  "nombre": "Laban Antique Gold",
+  "glb": "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/laban_antique_gold.glb",
+  "peso": 843156,
+  "estado": "parecida",
+  "diferencias": "Modelo nuevo medido a ojo en su foto: latón envejecido satinado, cuerpo que se adelgaza al remate, capuchón escalonado con clip recto y banda con Laban; plumín de oro entero.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/renders_web/6a84ffe11321f8bb39751d1d-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a84fffa50e12c8cde61b866",
+  "nombre": "Laban Rose Gold",
+  "glb": "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/laban_antique_rose_gold.glb",
+  "peso": 837144,
+  "estado": "parecida",
+  "diferencias": "Mismo modelo que la Antique Gold en oro rosa envejecido satinado; plumín de oro entero.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-plumin.webp"
+  ]
  }
 ]
