@@ -509,5 +509,35 @@
    "pruebas/ocultas-2026-12-22/6a8501624b597d03b93da981/renders_web/6a8501624b597d03b93da981-capuchon.webp",
    "pruebas/ocultas-2026-12-22/6a8501624b597d03b93da981/renders_web/6a8501624b597d03b93da981-plumin.webp"
   ]
+ },
+ {
+  "id": "6a85011fd0263dc5abc79f89",
+  "nombre": "Laban Flora Black",
+  "glb": "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/laban_flora_black.glb",
+  "peso": 829784,
+  "estado": "parecida",
+  "diferencias": "Modelo de la familia Galileo en metal negro con jaula de arcos ojivales sobre fondo plateado, rosca y remate plateados y plumín negro; jaula dibujada, no copia exacta.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a850267454658486dbd9a33",
+  "nombre": "Laban Mento Tiger Twister",
+  "glb": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/laban_mento_tiger_twister.glb",
+  "peso": 319784,
+  "estado": "parecida",
+  "diferencias": "Silueta de la familia Taroko con herrajes de cromo y resina en remolinos café humo, negro y ámbar de su foto; clip, remates y sección son los de la Taroko.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-plumin.webp"
+  ]
  }
 ]
