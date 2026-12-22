@@ -1,0 +1,132 @@
+{
+ "fotos": [
+  {
+   "pieza": "Platinum Tinta Pigment 60 ml Rose Red (INKG-1500)",
+   "pid": "6afbceab9916ea11a21168c4",
+   "archivo": "6afbceab9916ea11a21168c4__platinum-pigment-ink-bottle__0.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0659/6388/4787/products/PT16711-RD_Platinum-Pigment-Ink-Bottle-Rosered_P3.jpg",
+   "producto_origen": "Platinum Pigment Ink Bottle",
+   "tienda": "cultpens.com",
+   "px": [
+    950,
+    950
+   ],
+   "cumple_800": true
+  },
+  {
+   "pieza": "Platinum Tinta Pigment 60 ml Blue (INKG-1500)",
+   "pid": "6afbceab9916ea11a21168c5",
+   "archivo": "6afbceab9916ea11a21168c5__platinum-pigment-ink-bottle__1.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0659/6388/4787/products/PT16711-BU_Platinum-Pigment-Ink-Bottle-Blue_P1.jpg",
+   "producto_origen": "Platinum Pigment Ink Bottle",
+   "tienda": "cultpens.com",
+   "px": [
+    950,
+    950
+   ],
+   "cumple_800": true
+  },
+  {
+   "pieza": "Platinum Tinta Pigment 60 ml Brun Sepia (INKG-1500)",
+   "pid": "6afbceab9916ea11a21168c6",
+   "archivo": "6afbceab9916ea11a21168c6__platinum-pigment-ink-bottle__2.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0659/6388/4787/products/PT16711-BR_Platinum-Pigment-Ink-Bottle-Brown_P3.jpg",
+   "producto_origen": "Platinum Pigment Ink Bottle",
+   "tienda": "cultpens.com",
+   "px": [
+    950,
+    950
+   ],
+   "cumple_800": true
+  },
+  {
+   "pieza": "Platinum Tinta Chou Kuro 60 ml (INKC-5000)",
+   "pid": "6afbceab9916ea11a21168c3",
+   "archivo": "6afbceab9916ea11a21168c3__platinum-pigmented-carbon-ink-chou-kuro-2__0.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/PT00025_Platinum-Pigmented-Carbon-Ink-Chou-Kuro_P1.jpg",
+   "producto_origen": "Platinum Pigmented Black Carbon Ink Chou Kuro 60ml",
+   "tienda": "cultpens.com",
+   "px": [
+    1080,
+    1080
+   ],
+   "cumple_800": true
+  },
+  {
+   "pieza": "Platinum Tinta Chou Kuro 60 ml (INKC-5000), fondo negro",
+   "pid": "6afbceab9916ea11a21168c3",
+   "archivo": "6afbceab9916ea11a21168c3__platinum-pigmented-carbon-ink-chou-kuro-2__1.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/PT00025_Platinum-Pigmented-Carbon-Ink-Chou-Kuro_P2.jpg",
+   "producto_origen": "Platinum Pigmented Black Carbon Ink Chou Kuro 60ml",
+   "tienda": "cultpens.com",
+   "px": [
+    1080,
+    1080
+   ],
+   "cumple_800": true
+  },
+  {
+   "pieza": "Pelikan Toledo M700",
+   "pid": "6ac0595a9b00a05607510afc",
+   "archivo": "6ac0595a9b00a05607510afc__pelikan-toledo-m700-fountain-pen__0.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0659/6388/4787/products/PK05187-ZZZ_Pelikan-Toledo-M700-Fountain-Pen-Gold-Cap_P1.jpg",
+   "producto_origen": "Pelikan Toledo M700 Fountain Pen",
+   "tienda": "cultpens.com",
+   "px": [
+    950,
+    950
+   ],
+   "cumple_800": true
+  },
+  {
+   "pieza": "Pelikan Toledo M900 (si la de la tienda es la grande)",
+   "pid": "6ac0595a9b00a05607510afc",
+   "archivo": "6ac0595a9b00a05607510afc__pelikan-toledo-m900-fountain-pen__0.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0659/6388/4787/products/PK05193-ZZZ_Pelikan-Toledo-M900-Fountain-Pen-Gold-Cap_P1.jpg",
+   "producto_origen": "Pelikan Toledo M900 Fountain Pen",
+   "tienda": "cultpens.com",
+   "px": [
+    950,
+    950
+   ],
+   "cumple_800": true
+  },
+  {
+   "pieza": "Platinum Convertidor Dorado (solo 600 px)",
+   "pid": "6afbceab9916ea11a21168b9",
+   "archivo": "6afbceab9916ea11a21168b9__platinum-converter__0.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0659/6388/4787/products/PT16593_Platinum-Gold-Converter_P1.jpg",
+   "producto_origen": "Platinum Converter",
+   "tienda": "cultpens.com",
+   "px": [
+    600,
+    600
+   ],
+   "cumple_800": false
+  },
+  {
+   "pieza": "Platinum Convertidor Plateado (solo 600 px)",
+   "pid": "6afbceab9916ea11a21168b8",
+   "archivo": "6afbceab9916ea11a21168b8__platinum-converter-chrome__0.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0659/6388/4787/products/PT42514_Platinum-Silver-Converter_P1.jpg",
+   "producto_origen": "Platinum Converter Chrome",
+   "tienda": "cultpens.com",
+   "px": [
+    600,
+    600
+   ],
+   "cumple_800": false
+  }
+ ],
+ "sin_foto_en_la_studio": [
+  "Platinum SPC-200 y SPG-500 60 (kits de limpieza: la Studio solo tiene 500 px)",
+  "Platinum ICL-1200 y ICL-1200E",
+  "Platinum INKM-1200 28 Silky Purple (solo la foto oficial ya usada)",
+  "Platinum Izumo Kaga Makie Hama no Matsu PIZ-500000",
+  "Laban Taroko GR",
+  "Laban Taroko Pinnacle",
+  "Laban Midnight Mirage Rollerball (solo hay de la pluma fuente 326)",
+  "Laban convertidores Standard y Deluxe",
+  "Laban Crystal Inkwell"
+ ]
+}
