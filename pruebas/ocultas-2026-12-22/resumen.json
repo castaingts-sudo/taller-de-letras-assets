@@ -1,20 +1,5 @@
 [
  {
-  "id": "6a848aa2c8f5b250af830e74",
-  "nombre": "Laban MOP pluma fuente",
-  "glb": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/laban_mop.glb",
-  "peso": 675488,
-  "estado": "parecida",
-  "diferencias": "Grabado del plumín y del labio dibujado, no copiado; el nácar repite cada 52 mm.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-plumin.webp"
-  ]
- },
- {
   "id": "6a848aa2c8f5b250af830e75",
   "nombre": "Laban MOP Rollerball",
   "glb": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e75/laban_mop_roller.glb",
@@ -33,15 +18,30 @@
   "id": "6a85014c70f122da033354ea",
   "nombre": "Laban Galileo",
   "glb": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/laban_galileo.glb",
-  "peso": 591980,
+  "peso": 655172,
   "estado": "parecida",
-  "diferencias": "Dibujo de la jaula al estilo, no copia exacta; faltan logo L y triángulo negro del clip y el grabado del medallón.",
+  "diferencias": "Jaula y coral trazados de la foto oficial (cara visible desenrollada, repetida en espejo alrededor); falta logo L del clip y grabado del medallón.",
   "hoja": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/hoja.jpg",
   "renders_web": [
    "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-cerrada.webp",
    "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-abierta.webp",
    "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-capuchon.webp",
    "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a848aa2c8f5b250af830e74",
+  "nombre": "Laban MOP pluma fuente",
+  "glb": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/laban_mop.glb",
+  "peso": 676464,
+  "estado": "parecida",
+  "diferencias": "Labio y plumín ya en cromo claro; grabado del plumín y del labio dibujado, no copiado; el nácar repite cada 52 mm.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-plumin.webp"
   ]
  }
 ]
