@@ -556,21 +556,6 @@
   ]
  },
  {
-  "id": "6a850335e4dcccd7a69678d9",
-  "nombre": "Laban Pocket Seastar Blue",
-  "glb": "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/laban_pocket_seastar_blue.glb",
-  "peso": 269912,
-  "estado": "parecida",
-  "diferencias": "Mismo modelo de bolsillo facetado en resina azul con remolinos cobre en bandas largas; plumín de oro entero.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-plumin.webp"
-  ]
- },
- {
   "id": "6a8502a8df5adfa042c699d1",
   "nombre": "Laban Pocket Tiger King",
   "glb": "pruebas/ocultas-2026-12-22/6a8502a8df5adfa042c699d1/laban_pocket_tiger_king.glb",
@@ -586,21 +571,6 @@
   ]
  },
  {
-  "id": "6a850267454658486dbd9a33",
-  "nombre": "Laban Mento Tiger Twister",
-  "glb": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/laban_mento_tiger_twister.glb",
-  "peso": 288300,
-  "estado": "parecida",
-  "diferencias": "Silueta de la familia Taroko con remate redondo, clip recto y herrajes de cromo; bandas largas onduladas café humo con vetas ámbar y punta del capuchón naranja; bandas dibujadas, no copia exacta.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-plumin.webp"
-  ]
- },
- {
   "id": "6a84fffa50e12c8cde61b866",
   "nombre": "Laban Rose Gold",
   "glb": "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/laban_antique_rose_gold.glb",
@@ -613,6 +583,36 @@
    "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-abierta.webp",
    "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-capuchon.webp",
    "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a850335e4dcccd7a69678d9",
+  "nombre": "Laban Pocket Seastar Blue",
+  "glb": "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/laban_pocket_seastar_blue.glb",
+  "peso": 257892,
+  "estado": "parecida",
+  "diferencias": "Mismo modelo de bolsillo facetado en azul rey profundo con zonas casi negras y café cobrizo oscuro en bandas largas; remate café oscuro; plumín de oro entero.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a850335e4dcccd7a69678d9/renders_web/6a850335e4dcccd7a69678d9-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a850267454658486dbd9a33",
+  "nombre": "Laban Mento Tiger Twister",
+  "glb": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/laban_mento_tiger_twister.glb",
+  "peso": 288832,
+  "estado": "parecida",
+  "diferencias": "Silueta de la familia Taroko con remate redondo, clip recto y herrajes de cromo; bandas largas onduladas café humo casi negro con pocas vetas ámbar y punta del capuchón naranja; bandas dibujadas, no copia exacta.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-plumin.webp"
   ]
  }
 ]
