@@ -511,36 +511,6 @@
   ]
  },
  {
-  "id": "6a85011fd0263dc5abc79f89",
-  "nombre": "Laban Flora Black",
-  "glb": "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/laban_flora_black.glb",
-  "peso": 829784,
-  "estado": "parecida",
-  "diferencias": "Modelo de la familia Galileo en metal negro con jaula de arcos ojivales sobre fondo plateado, rosca y remate plateados y plumín negro; jaula dibujada, no copia exacta.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-plumin.webp"
-  ]
- },
- {
-  "id": "6a850267454658486dbd9a33",
-  "nombre": "Laban Mento Tiger Twister",
-  "glb": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/laban_mento_tiger_twister.glb",
-  "peso": 319784,
-  "estado": "parecida",
-  "diferencias": "Silueta de la familia Taroko con herrajes de cromo y resina en remolinos café humo, negro y ámbar de su foto; clip, remates y sección son los de la Taroko.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-plumin.webp"
-  ]
- },
- {
   "id": "6a84ffe11321f8bb39751d1d",
   "nombre": "Laban Antique Gold",
   "glb": "pruebas/ocultas-2026-12-22/6a84ffe11321f8bb39751d1d/laban_antique_gold.glb",
@@ -568,6 +538,36 @@
    "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-abierta.webp",
    "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-capuchon.webp",
    "pruebas/ocultas-2026-12-22/6a84fffa50e12c8cde61b866/renders_web/6a84fffa50e12c8cde61b866-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a850267454658486dbd9a33",
+  "nombre": "Laban Mento Tiger Twister",
+  "glb": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/laban_mento_tiger_twister.glb",
+  "peso": 298808,
+  "estado": "parecida",
+  "diferencias": "Silueta de la familia Taroko con remate redondo, clip recto, herrajes de cromo y remolinos grandes café humo con vetas ámbar; sección de la misma resina; la punta del capuchón no es naranja lisa.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a850267454658486dbd9a33/renders_web/6a850267454658486dbd9a33-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a85011fd0263dc5abc79f89",
+  "nombre": "Laban Flora Black",
+  "glb": "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/laban_flora_black.glb",
+  "peso": 784192,
+  "estado": "parecida",
+  "diferencias": "Modelo de la familia Galileo en metal negro con malla gruesa de arcos ojivales con relieve sobre plateado oscuro, rosca y remate plateados y plumín negro; malla dibujada, no copia exacta.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85011fd0263dc5abc79f89/renders_web/6a85011fd0263dc5abc79f89-plumin.webp"
   ]
  }
 ]
