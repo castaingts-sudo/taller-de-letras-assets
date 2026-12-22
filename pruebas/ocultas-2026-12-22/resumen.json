@@ -169,14 +169,12 @@
   "nombre": "Platinum Tinta 60 ml Smoke Black",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/platinum_tinta_60_cd.glb",
   "peso": 64516,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; las fotos Mixable muestran el mismo frasco rojo, color de la muestra",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/renders_web/6afbceab9916ea11a21168cd-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/renders_web/6afbceab9916ea11a21168cd-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/renders_web/6afbceab9916ea11a21168cd-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/renders_web/6afbceab9916ea11a21168cd-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/renders_web/6afbceab9916ea11a21168cd-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/renders_web/6afbceab9916ea11a21168cd-tres_cuartos.webp"
   ]
  },
  {
@@ -184,14 +182,12 @@
   "nombre": "Platinum Tinta 60 ml Flame Red",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/platinum_tinta_60_ce.glb",
   "peso": 64516,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; las fotos Mixable muestran el mismo frasco rojo, color de la muestra",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/renders_web/6afbceab9916ea11a21168ce-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/renders_web/6afbceab9916ea11a21168ce-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/renders_web/6afbceab9916ea11a21168ce-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/renders_web/6afbceab9916ea11a21168ce-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/renders_web/6afbceab9916ea11a21168ce-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/renders_web/6afbceab9916ea11a21168ce-tres_cuartos.webp"
   ]
  },
  {
@@ -199,14 +195,12 @@
   "nombre": "Platinum Tinta 60 ml Cyclamen Pink",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/platinum_tinta_60_cf.glb",
   "peso": 64516,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; las fotos Mixable muestran el mismo frasco rojo, color de la muestra",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/renders_web/6afbceab9916ea11a21168cf-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/renders_web/6afbceab9916ea11a21168cf-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/renders_web/6afbceab9916ea11a21168cf-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/renders_web/6afbceab9916ea11a21168cf-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/renders_web/6afbceab9916ea11a21168cf-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/renders_web/6afbceab9916ea11a21168cf-tres_cuartos.webp"
   ]
  },
  {
@@ -214,14 +208,12 @@
   "nombre": "Platinum Tinta 60 ml Silky Purple",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/platinum_tinta_60_d0.glb",
   "peso": 64516,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; la foto oficial sale roja, color de su muestra morada; las fotos Mixable muestran el mismo frasco rojo, color de la muestra",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/renders_web/6afbceab9916ea11a21168d0-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/renders_web/6afbceab9916ea11a21168d0-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/renders_web/6afbceab9916ea11a21168d0-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/renders_web/6afbceab9916ea11a21168d0-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/renders_web/6afbceab9916ea11a21168d0-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/renders_web/6afbceab9916ea11a21168d0-tres_cuartos.webp"
   ]
  },
  {
@@ -229,14 +221,12 @@
   "nombre": "Platinum Tinta 60 ml Leaf Green",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/platinum_tinta_60_d1.glb",
   "peso": 64516,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; las fotos Mixable muestran el mismo frasco rojo, color de la muestra",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/renders_web/6afbceab9916ea11a21168d1-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/renders_web/6afbceab9916ea11a21168d1-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/renders_web/6afbceab9916ea11a21168d1-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/renders_web/6afbceab9916ea11a21168d1-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/renders_web/6afbceab9916ea11a21168d1-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/renders_web/6afbceab9916ea11a21168d1-tres_cuartos.webp"
   ]
  },
  {
@@ -244,29 +234,12 @@
   "nombre": "Platinum Tinta 60 ml Aurora Blue",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/platinum_tinta_60_d2.glb",
   "peso": 64516,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; las fotos Mixable muestran el mismo frasco rojo, color de la muestra",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/renders_web/6afbceab9916ea11a21168d2-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/renders_web/6afbceab9916ea11a21168d2-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/renders_web/6afbceab9916ea11a21168d2-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/renders_web/6afbceab9916ea11a21168d2-plumin.webp"
-  ]
- },
- {
-  "id": "6afbceab9916ea11a21168d3",
-  "nombre": "Platinum Tinta 60 ml Aqua Blue",
-  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/platinum_tinta_60_d3.glb",
-  "peso": 64516,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; las fotos Mixable muestran el mismo frasco rojo, color de la muestra",
-  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/renders_web/6afbceab9916ea11a21168d3-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/renders_web/6afbceab9916ea11a21168d3-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/renders_web/6afbceab9916ea11a21168d3-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/renders_web/6afbceab9916ea11a21168d3-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/renders_web/6afbceab9916ea11a21168d2-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/renders_web/6afbceab9916ea11a21168d2-tres_cuartos.webp"
   ]
  },
  {
@@ -274,29 +247,12 @@
   "nombre": "Platinum Tinta 60 ml Earth Brown",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/platinum_tinta_60_d4.glb",
   "peso": 64516,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; las fotos Mixable muestran el mismo frasco rojo, color de la muestra",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/renders_web/6afbceab9916ea11a21168d4-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/renders_web/6afbceab9916ea11a21168d4-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/renders_web/6afbceab9916ea11a21168d4-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/renders_web/6afbceab9916ea11a21168d4-plumin.webp"
-  ]
- },
- {
-  "id": "6afbceab9916ea11a21168c7",
-  "nombre": "Platinum Tinta 60 ml Cassis Black",
-  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/platinum_tinta_60_c7.glb",
-  "peso": 1102424,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; caja Classic Ink redibujada",
-  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/renders_web/6afbceab9916ea11a21168c7-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/renders_web/6afbceab9916ea11a21168c7-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/renders_web/6afbceab9916ea11a21168c7-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/renders_web/6afbceab9916ea11a21168c7-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/renders_web/6afbceab9916ea11a21168d4-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/renders_web/6afbceab9916ea11a21168d4-tres_cuartos.webp"
   ]
  },
  {
@@ -304,14 +260,12 @@
   "nombre": "Platinum Tinta 60 ml Forest Black",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/platinum_tinta_60_c8.glb",
   "peso": 1016028,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; caja Classic Ink redibujada",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/renders_web/6afbceab9916ea11a21168c8-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/renders_web/6afbceab9916ea11a21168c8-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/renders_web/6afbceab9916ea11a21168c8-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/renders_web/6afbceab9916ea11a21168c8-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/renders_web/6afbceab9916ea11a21168c8-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/renders_web/6afbceab9916ea11a21168c8-tres_cuartos.webp"
   ]
  },
  {
@@ -319,14 +273,12 @@
   "nombre": "Platinum Tinta 60 ml Citrus Black",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/platinum_tinta_60_c9.glb",
   "peso": 1179748,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; caja Classic Ink redibujada",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/renders_web/6afbceab9916ea11a21168c9-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/renders_web/6afbceab9916ea11a21168c9-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/renders_web/6afbceab9916ea11a21168c9-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/renders_web/6afbceab9916ea11a21168c9-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/renders_web/6afbceab9916ea11a21168c9-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/renders_web/6afbceab9916ea11a21168c9-tres_cuartos.webp"
   ]
  },
  {
@@ -334,14 +286,12 @@
   "nombre": "Platinum Tinta 60 ml Khaki Black",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/platinum_tinta_60_ca.glb",
   "peso": 1074328,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; caja Classic Ink redibujada",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/renders_web/6afbceab9916ea11a21168ca-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/renders_web/6afbceab9916ea11a21168ca-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/renders_web/6afbceab9916ea11a21168ca-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/renders_web/6afbceab9916ea11a21168ca-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/renders_web/6afbceab9916ea11a21168ca-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/renders_web/6afbceab9916ea11a21168ca-tres_cuartos.webp"
   ]
  },
  {
@@ -349,14 +299,12 @@
   "nombre": "Platinum Tinta 60 ml Sepia Black",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/platinum_tinta_60_cb.glb",
   "peso": 1041584,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; caja Classic Ink redibujada",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/renders_web/6afbceab9916ea11a21168cb-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/renders_web/6afbceab9916ea11a21168cb-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/renders_web/6afbceab9916ea11a21168cb-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/renders_web/6afbceab9916ea11a21168cb-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/renders_web/6afbceab9916ea11a21168cb-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/renders_web/6afbceab9916ea11a21168cb-tres_cuartos.webp"
   ]
  },
  {
@@ -364,14 +312,12 @@
   "nombre": "Platinum Tinta 60 ml Lavender Black",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/platinum_tinta_60_cc.glb",
   "peso": 1121400,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; caja Classic Ink redibujada; la foto oficial de la ficha es de Carbon Ink",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/renders_web/6afbceab9916ea11a21168cc-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/renders_web/6afbceab9916ea11a21168cc-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/renders_web/6afbceab9916ea11a21168cc-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/renders_web/6afbceab9916ea11a21168cc-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/renders_web/6afbceab9916ea11a21168cc-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/renders_web/6afbceab9916ea11a21168cc-tres_cuartos.webp"
   ]
  },
  {
@@ -379,14 +325,12 @@
   "nombre": "Platinum Tinta 60 ml Pigment Rose Red",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/platinum_tinta_60_c4.glb",
   "peso": 56316,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; sin foto oficial, color por referencia",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/renders_web/6afbceab9916ea11a21168c4-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/renders_web/6afbceab9916ea11a21168c4-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/renders_web/6afbceab9916ea11a21168c4-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/renders_web/6afbceab9916ea11a21168c4-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/renders_web/6afbceab9916ea11a21168c4-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/renders_web/6afbceab9916ea11a21168c4-tres_cuartos.webp"
   ]
  },
  {
@@ -394,14 +338,12 @@
   "nombre": "Platinum Tinta 60 ml Pigment Blue",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/platinum_tinta_60_c5.glb",
   "peso": 54132,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; sin foto oficial, color por referencia",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/renders_web/6afbceab9916ea11a21168c5-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/renders_web/6afbceab9916ea11a21168c5-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/renders_web/6afbceab9916ea11a21168c5-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/renders_web/6afbceab9916ea11a21168c5-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/renders_web/6afbceab9916ea11a21168c5-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/renders_web/6afbceab9916ea11a21168c5-tres_cuartos.webp"
   ]
  },
  {
@@ -409,14 +351,12 @@
   "nombre": "Platinum Tinta 60 ml Pigment Brun Sepia",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/platinum_tinta_60_c6.glb",
   "peso": 58240,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; sin foto oficial, color por referencia",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/renders_web/6afbceab9916ea11a21168c6-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/renders_web/6afbceab9916ea11a21168c6-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/renders_web/6afbceab9916ea11a21168c6-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/renders_web/6afbceab9916ea11a21168c6-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/renders_web/6afbceab9916ea11a21168c6-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/renders_web/6afbceab9916ea11a21168c6-tres_cuartos.webp"
   ]
  },
  {
@@ -424,14 +364,38 @@
   "nombre": "Platinum Tinta 60 ml Chou Kuro Black",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/platinum_tinta_60_c3.glb",
   "peso": 58364,
-  "estado": "parecida",
-  "diferencias": "Frasco Platinum 60 ml simplificado (vidrio sin refracción real), etiqueta redibujada; sin foto oficial, color por referencia",
+  "estado": "aún no",
+  "diferencias": "v1 no aceptada: la forma del frasco no es la real; se rehace igual que los pilotos Aqua Blue y Cassis Black",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/renders_web/6afbceab9916ea11a21168c3-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/renders_web/6afbceab9916ea11a21168c3-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/renders_web/6afbceab9916ea11a21168c3-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/renders_web/6afbceab9916ea11a21168c3-plumin.webp"
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/renders_web/6afbceab9916ea11a21168c3-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/renders_web/6afbceab9916ea11a21168c3-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168d3",
+  "nombre": "Platinum Tinta Mixable 60 ml Aqua Blue",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/platinum_tinta_60_d3.glb",
+  "peso": 101520,
+  "estado": "parecida",
+  "diferencias": "Piloto v2: frasco de planta cuadrada girada (arista al frente), fondo grueso, cuello con rosca y tinta azul, cuerpo casi negro, tapa ancha estriada, óvalo chico arriba a la izquierda; vidrio sin refracción",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/renders_web/6afbceab9916ea11a21168d3-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/renders_web/6afbceab9916ea11a21168d3-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c7",
+  "nombre": "Platinum Tinta Classic 60 ml Cassis Black",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/platinum_tinta_60_c7.glb",
+  "peso": 481772,
+  "estado": "parecida",
+  "diferencias": "Piloto v2: mismo frasco más chico con cara al frente; etiqueta, cara y tapa de la caja rectificadas de la foto; costados de la caja generados; vidrio sin refracción",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/renders_web/6afbceab9916ea11a21168c7-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/renders_web/6afbceab9916ea11a21168c7-tres_cuartos.webp"
   ]
  }
 ]
