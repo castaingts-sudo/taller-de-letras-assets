@@ -30,21 +30,6 @@
   ]
  },
  {
-  "id": "6a85014c70f122da033354ea",
-  "nombre": "Laban Galileo",
-  "glb": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/laban_galileo.glb",
-  "peso": 655172,
-  "estado": "aún no",
-  "diferencias": "De lejos se parece (densidad y color); de cerca la jaula trazada se ve con bordes dentados. Pendiente: redibujar con curvas limpias de ancho constante y el marco del clip.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-plumin.webp"
-  ]
- },
- {
   "id": "6a85030069664760a100965c",
   "nombre": "Laban Rosa Spring",
   "glb": "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/laban_rosa_spring.glb",
@@ -72,6 +57,21 @@
    "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-abierta.webp",
    "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-capuchon.webp",
    "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a85014c70f122da033354ea",
+  "nombre": "Laban Galileo",
+  "glb": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/laban_galileo.glb",
+  "peso": 742832,
+  "estado": "parecida",
+  "diferencias": "Jaula redibujada a vector con los motivos de la foto (no copia línea por línea); falta logo L del clip y grabado del medallón.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-plumin.webp"
   ]
  }
 ]
