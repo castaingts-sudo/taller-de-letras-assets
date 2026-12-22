@@ -15,21 +15,6 @@
   ]
  },
  {
-  "id": "6a85014c70f122da033354ea",
-  "nombre": "Laban Galileo",
-  "glb": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/laban_galileo.glb",
-  "peso": 655172,
-  "estado": "parecida",
-  "diferencias": "Jaula y coral trazados de la foto oficial (cara visible desenrollada, repetida en espejo alrededor); falta logo L del clip y grabado del medallón.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-plumin.webp"
-  ]
- },
- {
   "id": "6a848aa2c8f5b250af830e74",
   "nombre": "Laban MOP pluma fuente",
   "glb": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/laban_mop.glb",
@@ -42,6 +27,51 @@
    "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-abierta.webp",
    "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-capuchon.webp",
    "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a85014c70f122da033354ea",
+  "nombre": "Laban Galileo",
+  "glb": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/laban_galileo.glb",
+  "peso": 655172,
+  "estado": "aún no",
+  "diferencias": "De lejos se parece (densidad y color); de cerca la jaula trazada se ve con bordes dentados. Pendiente: redibujar con curvas limpias de ancho constante y el marco del clip.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a85030069664760a100965c",
+  "nombre": "Laban Rosa Spring",
+  "glb": "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/laban_rosa_spring.glb",
+  "peso": 426912,
+  "estado": "parecida",
+  "diferencias": "Escamas generadas con la paleta de la foto, no copia de la pieza; grabado del plumín dibujado.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/renders_web/6a85030069664760a100965c-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/renders_web/6a85030069664760a100965c-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/renders_web/6a85030069664760a100965c-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/renders_web/6a85030069664760a100965c-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a8502f15abbbc4493c228f0",
+  "nombre": "Laban Rosa Sky Blue",
+  "glb": "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/laban_rosa_sky_blue.glb",
+  "peso": 432640,
+  "estado": "parecida",
+  "diferencias": "Escamas generadas con la paleta de la foto, no copia de la pieza; grabado del plumín dibujado.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-plumin.webp"
   ]
  }
 ]
