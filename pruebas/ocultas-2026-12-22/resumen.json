@@ -1,0 +1,453 @@
+[
+ {
+  "id": "6a848aa2c8f5b250af830e75",
+  "nombre": "Laban MOP Rollerball",
+  "glb": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e75/laban_mop_roller.glb",
+  "peso": 547228,
+  "estado": "parecida",
+  "diferencias": "Recambio genérico negro; grabado del labio dibujado.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e75/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e75/renders_web/6a848aa2c8f5b250af830e75-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e75/renders_web/6a848aa2c8f5b250af830e75-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e75/renders_web/6a848aa2c8f5b250af830e75-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e75/renders_web/6a848aa2c8f5b250af830e75-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a848aa2c8f5b250af830e74",
+  "nombre": "Laban MOP pluma fuente",
+  "glb": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/laban_mop.glb",
+  "peso": 676464,
+  "estado": "parecida",
+  "diferencias": "Labio y plumín ya en cromo claro; grabado del plumín y del labio dibujado, no copiado; el nácar repite cada 52 mm.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e74/renders_web/6a848aa2c8f5b250af830e74-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a85030069664760a100965c",
+  "nombre": "Laban Rosa Spring",
+  "glb": "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/laban_rosa_spring.glb",
+  "peso": 426912,
+  "estado": "parecida",
+  "diferencias": "Escamas generadas con la paleta de la foto, no copia de la pieza; grabado del plumín dibujado.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/renders_web/6a85030069664760a100965c-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/renders_web/6a85030069664760a100965c-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/renders_web/6a85030069664760a100965c-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85030069664760a100965c/renders_web/6a85030069664760a100965c-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a8502f15abbbc4493c228f0",
+  "nombre": "Laban Rosa Sky Blue",
+  "glb": "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/laban_rosa_sky_blue.glb",
+  "peso": 409244,
+  "estado": "parecida",
+  "diferencias": "Turquesa parejo con motas claras de poco contraste, generado con la paleta de la foto; grabado del plumín dibujado.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a8502f15abbbc4493c228f0/renders_web/6a8502f15abbbc4493c228f0-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a85014c70f122da033354ea",
+  "nombre": "Laban Galileo",
+  "glb": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/laban_galileo.glb",
+  "peso": 742832,
+  "estado": "parecida",
+  "diferencias": "Jaula redibujada a vector con los motivos de la foto (no copia línea por línea); falta logo L del clip y grabado del medallón.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a848aa2c8f5b250af830e7a",
+  "nombre": "Laban Skeleton Rose Gold",
+  "glb": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e7a/laban_skeleton_rose_gold.glb",
+  "peso": 682472,
+  "estado": "parecida",
+  "diferencias": "Trazo al estilo de la foto, no copia exacta; cuerpo nacarado por textura (no deja ver el convertidor); largo cerrado supuesto 146 mm.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e7a/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e7a/renders_web/6a848aa2c8f5b250af830e7a-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e7a/renders_web/6a848aa2c8f5b250af830e7a-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e7a/renders_web/6a848aa2c8f5b250af830e7a-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a848aa2c8f5b250af830e7a/renders_web/6a848aa2c8f5b250af830e7a-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a85039d6504591bd9b45243",
+  "nombre": "Laban Taroko Emerald Green",
+  "glb": "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/laban_taroko_emerald.glb",
+  "peso": 369560,
+  "estado": "parecida",
+  "diferencias": "Jaspeado verde generado con la paleta de la foto; medallón del plumín simplificado; la foto _1 de la ficha es la versión rollerball, comparé con la _2.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/renders_web/6a85039d6504591bd9b45243-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/renders_web/6a85039d6504591bd9b45243-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/renders_web/6a85039d6504591bd9b45243-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/renders_web/6a85039d6504591bd9b45243-plumin.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168ec",
+  "nombre": "Platinum #3776 Century Rose",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ec/platinum_3776_century_rose.glb",
+  "peso": 403084,
+  "estado": "parecida",
+  "diferencias": "Estrías del cristal horneadas en textura (no son reflejos reales); grabados de banda y plumín dibujados.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ec/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ec/renders_web/6afbceab9916ea11a21168ec-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ec/renders_web/6afbceab9916ea11a21168ec-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ec/renders_web/6afbceab9916ea11a21168ec-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ec/renders_web/6afbceab9916ea11a21168ec-plumin.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168ee",
+  "nombre": "Platinum #3776 Pure Gold Zogan Ginkgo",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ee/platinum_3776_zogan_ginkgo.glb",
+  "peso": 407892,
+  "estado": "parecida",
+  "diferencias": "Motivo desenrollado de la foto oficial (foto pequeña: algo suave de muy cerca), repetido 3 veces alrededor.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ee/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ee/renders_web/6afbceab9916ea11a21168ee-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ee/renders_web/6afbceab9916ea11a21168ee-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ee/renders_web/6afbceab9916ea11a21168ee-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ee/renders_web/6afbceab9916ea11a21168ee-plumin.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168ed",
+  "nombre": "Platinum #3776 Pure Gold Zogan Sakura",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ed/platinum_3776_zogan_sakura.glb",
+  "peso": 453436,
+  "estado": "parecida",
+  "diferencias": "Motivo desenrollado de la foto oficial (foto pequeña: algo suave de muy cerca), repetido 3 veces alrededor.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ed/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ed/renders_web/6afbceab9916ea11a21168ed-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ed/renders_web/6afbceab9916ea11a21168ed-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ed/renders_web/6afbceab9916ea11a21168ed-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ed/renders_web/6afbceab9916ea11a21168ed-plumin.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168cd",
+  "nombre": "Platinum Tinta Mixable 60 ml Smoke Black",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/platinum_tinta_60_cd.glb",
+  "peso": 135860,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de planta cuadrada girada, caras planas, costados redondos, hombros caídos; fondo grueso con canto claro. Tinta hasta la pared, casi negra con el color junto al cuello y en la rosca; óvalo MIXABLE INK chico. Color de la muestra rayada. Vidrio sin refracción. Las fotos Mixable muestran el mismo frasco: color de la muestra.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/renders_web/6afbceab9916ea11a21168cd-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/renders_web/6afbceab9916ea11a21168cd-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168ce",
+  "nombre": "Platinum Tinta Mixable 60 ml Flame Red",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/platinum_tinta_60_ce.glb",
+  "peso": 135596,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de planta cuadrada girada, caras planas, costados redondos, hombros caídos; fondo grueso con canto claro. Tinta hasta la pared, casi negra con el color junto al cuello y en la rosca; óvalo MIXABLE INK chico. Color de la muestra rayada. Vidrio sin refracción. Las fotos Mixable muestran el mismo frasco: color de la muestra.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/renders_web/6afbceab9916ea11a21168ce-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ce/renders_web/6afbceab9916ea11a21168ce-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168cf",
+  "nombre": "Platinum Tinta Mixable 60 ml Cyclamen Pink",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/platinum_tinta_60_cf.glb",
+  "peso": 135600,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de planta cuadrada girada, caras planas, costados redondos, hombros caídos; fondo grueso con canto claro. Tinta hasta la pared, casi negra con el color junto al cuello y en la rosca; óvalo MIXABLE INK chico. Color de la muestra rayada. Vidrio sin refracción. Las fotos Mixable muestran el mismo frasco: color de la muestra.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/renders_web/6afbceab9916ea11a21168cf-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cf/renders_web/6afbceab9916ea11a21168cf-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168d0",
+  "nombre": "Platinum Tinta Mixable 60 ml Silky Purple",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/platinum_tinta_60_d0.glb",
+  "peso": 135872,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de planta cuadrada girada, caras planas, costados redondos, hombros caídos; fondo grueso con canto claro. Tinta hasta la pared, casi negra con el color junto al cuello y en la rosca; óvalo MIXABLE INK chico. Color de la muestra rayada. Vidrio sin refracción. La foto oficial del frasco sale roja: el color sale de su muestra morada. Las fotos Mixable muestran el mismo frasco: color de la muestra.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/renders_web/6afbceab9916ea11a21168d0-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d0/renders_web/6afbceab9916ea11a21168d0-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168d1",
+  "nombre": "Platinum Tinta Mixable 60 ml Leaf Green",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/platinum_tinta_60_d1.glb",
+  "peso": 135868,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de planta cuadrada girada, caras planas, costados redondos, hombros caídos; fondo grueso con canto claro. Tinta hasta la pared, casi negra con el color junto al cuello y en la rosca; óvalo MIXABLE INK chico. Color de la muestra rayada. Vidrio sin refracción. Las fotos Mixable muestran el mismo frasco: color de la muestra.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/renders_web/6afbceab9916ea11a21168d1-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d1/renders_web/6afbceab9916ea11a21168d1-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168d2",
+  "nombre": "Platinum Tinta Mixable 60 ml Aurora Blue",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/platinum_tinta_60_d2.glb",
+  "peso": 135864,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de planta cuadrada girada, caras planas, costados redondos, hombros caídos; fondo grueso con canto claro. Tinta hasta la pared, casi negra con el color junto al cuello y en la rosca; óvalo MIXABLE INK chico. Color de la muestra rayada. Vidrio sin refracción. Las fotos Mixable muestran el mismo frasco: color de la muestra.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/renders_web/6afbceab9916ea11a21168d2-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d2/renders_web/6afbceab9916ea11a21168d2-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168d3",
+  "nombre": "Platinum Tinta Mixable 60 ml Aqua Blue",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/platinum_tinta_60_d3.glb",
+  "peso": 135868,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de planta cuadrada girada, caras planas, costados redondos, hombros caídos; fondo grueso con canto claro. Tinta hasta la pared, casi negra con el color junto al cuello y en la rosca; óvalo MIXABLE INK chico. Color de la muestra rayada. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/renders_web/6afbceab9916ea11a21168d3-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d3/renders_web/6afbceab9916ea11a21168d3-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168d4",
+  "nombre": "Platinum Tinta Mixable 60 ml Earth Brown",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/platinum_tinta_60_d4.glb",
+  "peso": 135868,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de planta cuadrada girada, caras planas, costados redondos, hombros caídos; fondo grueso con canto claro. Tinta hasta la pared, casi negra con el color junto al cuello y en la rosca; óvalo MIXABLE INK chico. Color de la muestra rayada. Vidrio sin refracción. Las fotos Mixable muestran el mismo frasco: color de la muestra.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/renders_web/6afbceab9916ea11a21168d4-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168d4/renders_web/6afbceab9916ea11a21168d4-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c7",
+  "nombre": "Platinum Tinta Classic 60 ml Cassis Black",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/platinum_tinta_60_c7.glb",
+  "peso": 544020,
+  "estado": "parecida",
+  "diferencias": "v2: Mismo frasco más chico, cara al frente, etiqueta sacada de su foto oficial. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados con papel moteado del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/renders_web/6afbceab9916ea11a21168c7-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c7/renders_web/6afbceab9916ea11a21168c7-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c8",
+  "nombre": "Platinum Tinta Classic 60 ml Forest Black",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/platinum_tinta_60_c8.glb",
+  "peso": 513988,
+  "estado": "parecida",
+  "diferencias": "v2: Mismo frasco más chico, cara al frente, etiqueta sacada de su foto oficial. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados con papel moteado del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/renders_web/6afbceab9916ea11a21168c8-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c8/renders_web/6afbceab9916ea11a21168c8-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c9",
+  "nombre": "Platinum Tinta Classic 60 ml Citrus Black",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/platinum_tinta_60_c9.glb",
+  "peso": 654604,
+  "estado": "parecida",
+  "diferencias": "v2: Mismo frasco más chico, cara al frente, etiqueta sacada de su foto oficial. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados con papel moteado del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/renders_web/6afbceab9916ea11a21168c9-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c9/renders_web/6afbceab9916ea11a21168c9-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168ca",
+  "nombre": "Platinum Tinta Classic 60 ml Khaki Black",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/platinum_tinta_60_ca.glb",
+  "peso": 558208,
+  "estado": "parecida",
+  "diferencias": "v2: Mismo frasco más chico, cara al frente, etiqueta sacada de su foto oficial. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados con papel moteado del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/renders_web/6afbceab9916ea11a21168ca-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168ca/renders_web/6afbceab9916ea11a21168ca-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168cb",
+  "nombre": "Platinum Tinta Classic 60 ml Sepia Black",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/platinum_tinta_60_cb.glb",
+  "peso": 486184,
+  "estado": "parecida",
+  "diferencias": "v2: Mismo frasco más chico, cara al frente, etiqueta sacada de su foto oficial. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados con papel moteado del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/renders_web/6afbceab9916ea11a21168cb-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cb/renders_web/6afbceab9916ea11a21168cb-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168cc",
+  "nombre": "Platinum Tinta Classic 60 ml Lavender Black",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/platinum_tinta_60_cc.glb",
+  "peso": 565612,
+  "estado": "parecida",
+  "diferencias": "v2: Mismo frasco más chico, cara al frente, etiqueta sacada de su foto oficial. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados con papel moteado del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/renders_web/6afbceab9916ea11a21168cc-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cc/renders_web/6afbceab9916ea11a21168cc-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c4",
+  "nombre": "Platinum Tinta Pigment Rose Red 60 ml",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/platinum_tinta_60_c4.glb",
+  "peso": 121088,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco redondeado como la referencia (Carbon/Pigment), óvalo PIGMENT INK del color de la tinta. Sin foto oficial en la tienda: forma y etiqueta por referencia. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/renders_web/6afbceab9916ea11a21168c4-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c4/renders_web/6afbceab9916ea11a21168c4-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c5",
+  "nombre": "Platinum Tinta Pigment Blue 60 ml",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/platinum_tinta_60_c5.glb",
+  "peso": 119976,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco redondeado como la referencia (Carbon/Pigment), óvalo PIGMENT INK del color de la tinta. Sin foto oficial en la tienda: forma y etiqueta por referencia. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/renders_web/6afbceab9916ea11a21168c5-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c5/renders_web/6afbceab9916ea11a21168c5-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c6",
+  "nombre": "Platinum Tinta Pigment Brun Sepia 60 ml",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/platinum_tinta_60_c6.glb",
+  "peso": 122372,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco redondeado como la referencia (Carbon/Pigment), óvalo PIGMENT INK del color de la tinta. Sin foto oficial en la tienda: forma y etiqueta por referencia. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/renders_web/6afbceab9916ea11a21168c6-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c6/renders_web/6afbceab9916ea11a21168c6-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c3",
+  "nombre": "Platinum Tinta Chou Kuro 60 ml Black",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/platinum_tinta_60_c3.glb",
+  "peso": 123572,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco redondeado como la referencia (Carbon), óvalo negro CHOU KURO en dorado, sin rectángulo. Sin foto oficial en la tienda: forma y etiqueta por referencia. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/renders_web/6afbceab9916ea11a21168c3-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/renders_web/6afbceab9916ea11a21168c3-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6a9b43f57b6bebb22e2117d8",
+  "nombre": "Visconti Maze",
+  "glb": "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/visconti_maze.glb",
+  "peso": 2108824,
+  "estado": "parecida",
+  "diferencias": "v3 con las dos fotos oficiales: gunmetal oscuro, capuchón ahumado, laberinto de muros de oro en ángulo recto sobre fondo dorado, medallón rectificado de la foto 2, banda MAZE, clip con VISCONTI largo. El trazo del laberinto es propio (no copia exacta); el cristal no refracta.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-plumin.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168bf",
+  "nombre": "Platinum Tinta Black 60 ml (INK-1200)",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168bf/platinum_tinta_60_bf.glb",
+  "peso": 464416,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de su foto oficial, cara al frente, óvalo INK sacado de la foto. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168bf/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168bf/renders_web/6afbceab9916ea11a21168bf-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168bf/renders_web/6afbceab9916ea11a21168bf-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c0",
+  "nombre": "Platinum Tinta Red 60 ml (INK-1200)",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c0/platinum_tinta_60_c0.glb",
+  "peso": 525976,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de su foto oficial, cara al frente, óvalo INK sacado de la foto. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c0/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c0/renders_web/6afbceab9916ea11a21168c0-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c0/renders_web/6afbceab9916ea11a21168c0-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c1",
+  "nombre": "Platinum Tinta Blue Black 60 ml (INK-1200)",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c1/platinum_tinta_60_c1.glb",
+  "peso": 511532,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de su foto oficial, cara al frente, óvalo INK sacado de la foto. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c1/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c1/renders_web/6afbceab9916ea11a21168c1-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c1/renders_web/6afbceab9916ea11a21168c1-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6afbceab9916ea11a21168c2",
+  "nombre": "Platinum Tinta Carbon Black 60 ml (INKC-1500)",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/platinum_tinta_60_c2.glb",
+  "peso": 477400,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de su foto oficial, cara al frente, óvalo CARBON INK sacado de la foto. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/renders_web/6afbceab9916ea11a21168c2-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/renders_web/6afbceab9916ea11a21168c2-tres_cuartos.webp"
+  ]
+ }
+]
