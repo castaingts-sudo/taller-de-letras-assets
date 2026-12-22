@@ -150,21 +150,6 @@
   ]
  },
  {
-  "id": "6a9b43f57b6bebb22e2117d8",
-  "nombre": "Visconti Maze",
-  "glb": "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/visconti_maze.glb",
-  "peso": 2394840,
-  "estado": "parecida",
-  "diferencias": "v2: laberinto con relieve de la foto, medallón grande del casco, minotauro en el remate, cristal liso, greca continua, VISCONTI en el clip. Medallón y minotauro salen del relieve estimado de la foto; el cristal no refracta.",
-  "hoja": "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/hoja.jpg",
-  "renders_web": [
-   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-cerrada.webp",
-   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-abierta.webp",
-   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-capuchon.webp",
-   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-plumin.webp"
-  ]
- },
- {
   "id": "6afbceab9916ea11a21168cd",
   "nombre": "Platinum Tinta Mixable 60 ml Smoke Black",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168cd/platinum_tinta_60_cd.glb",
@@ -396,6 +381,21 @@
   "renders_web": [
    "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/renders_web/6afbceab9916ea11a21168c3-frente.webp",
    "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c3/renders_web/6afbceab9916ea11a21168c3-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6a9b43f57b6bebb22e2117d8",
+  "nombre": "Visconti Maze",
+  "glb": "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/visconti_maze.glb",
+  "peso": 2108824,
+  "estado": "parecida",
+  "diferencias": "v3 con las dos fotos oficiales: gunmetal oscuro, capuchón ahumado, laberinto de muros de oro en ángulo recto sobre fondo dorado, medallón rectificado de la foto 2, banda MAZE, clip con VISCONTI largo. El trazo del laberinto es propio (no copia exacta); el cristal no refracta.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a9b43f57b6bebb22e2117d8/renders_web/6a9b43f57b6bebb22e2117d8-plumin.webp"
   ]
  }
 ]
