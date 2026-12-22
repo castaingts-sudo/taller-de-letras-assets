@@ -399,10 +399,53 @@
   ]
  },
  {
+  "id": "6afbceab9916ea11a21168c2",
+  "nombre": "Platinum Tinta Carbon Black 60 ml (INKC-1500)",
+  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/platinum_tinta_60_c2.glb",
+  "peso": 478524,
+  "estado": "parecida",
+  "diferencias": "v2: Frasco de su foto oficial, cara al frente, óvalo CARBON INK sacado de la foto. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados del mismo tono. Vidrio sin refracción.",
+  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/renders_web/6afbceab9916ea11a21168c2-frente.webp",
+   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/renders_web/6afbceab9916ea11a21168c2-tres_cuartos.webp"
+  ]
+ },
+ {
+  "id": "6a85038d527feeb7843ad597",
+  "nombre": "Laban Taroko Autumn Red",
+  "glb": "pruebas/ocultas-2026-12-22/6a85038d527feeb7843ad597/laban_taroko_autumn_red.glb",
+  "peso": 371536,
+  "estado": "parecida",
+  "diferencias": "Modelo de la Taroko Emerald aprobada con celuloide en manchas de la paleta de su foto; jaspeado generado, no copia mancha por mancha.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85038d527feeb7843ad597/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85038d527feeb7843ad597/renders_web/6a85038d527feeb7843ad597-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85038d527feeb7843ad597/renders_web/6a85038d527feeb7843ad597-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85038d527feeb7843ad597/renders_web/6a85038d527feeb7843ad597-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85038d527feeb7843ad597/renders_web/6a85038d527feeb7843ad597-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a8503c39a2a2f3d65ab99d8",
+  "nombre": "Laban Taroko Dark Forest",
+  "glb": "pruebas/ocultas-2026-12-22/6a8503c39a2a2f3d65ab99d8/laban_taroko_dark_forest.glb",
+  "peso": 384352,
+  "estado": "parecida",
+  "diferencias": "Modelo de la Taroko Emerald aprobada con celuloide en manchas de la paleta de su foto; jaspeado generado, no copia mancha por mancha.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a8503c39a2a2f3d65ab99d8/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a8503c39a2a2f3d65ab99d8/renders_web/6a8503c39a2a2f3d65ab99d8-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a8503c39a2a2f3d65ab99d8/renders_web/6a8503c39a2a2f3d65ab99d8-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a8503c39a2a2f3d65ab99d8/renders_web/6a8503c39a2a2f3d65ab99d8-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a8503c39a2a2f3d65ab99d8/renders_web/6a8503c39a2a2f3d65ab99d8-plumin.webp"
+  ]
+ },
+ {
   "id": "6afbceab9916ea11a21168bf",
   "nombre": "Platinum Tinta Black 60 ml (INK-1200)",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168bf/platinum_tinta_60_bf.glb",
-  "peso": 462596,
+  "peso": 457248,
   "estado": "parecida",
   "diferencias": "v2: Frasco de su foto oficial, cara al frente, óvalo INK sacado de la foto. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados del mismo tono. Vidrio sin refracción.",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168bf/hoja.jpg",
@@ -415,7 +458,7 @@
   "id": "6afbceab9916ea11a21168c0",
   "nombre": "Platinum Tinta Red 60 ml (INK-1200)",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c0/platinum_tinta_60_c0.glb",
-  "peso": 568224,
+  "peso": 591268,
   "estado": "parecida",
   "diferencias": "v2: Frasco de su foto oficial, cara al frente, óvalo INK sacado de la foto. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados del mismo tono. Vidrio sin refracción.",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c0/hoja.jpg",
@@ -428,7 +471,7 @@
   "id": "6afbceab9916ea11a21168c1",
   "nombre": "Platinum Tinta Blue Black 60 ml (INK-1200)",
   "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c1/platinum_tinta_60_c1.glb",
-  "peso": 526164,
+  "peso": 528444,
   "estado": "parecida",
   "diferencias": "v2: Frasco de su foto oficial, cara al frente, óvalo INK sacado de la foto. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados del mismo tono. Vidrio sin refracción.",
   "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c1/hoja.jpg",
@@ -438,16 +481,33 @@
   ]
  },
  {
-  "id": "6afbceab9916ea11a21168c2",
-  "nombre": "Platinum Tinta Carbon Black 60 ml (INKC-1500)",
-  "glb": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/platinum_tinta_60_c2.glb",
-  "peso": 478524,
+  "id": "6a8502d42ca27507611cb495",
+  "nombre": "Laban Rosa Lilac",
+  "glb": "pruebas/ocultas-2026-12-22/6a8502d42ca27507611cb495/laban_rosa_lilac.glb",
+  "peso": 379268,
   "estado": "parecida",
-  "diferencias": "v2: Frasco de su foto oficial, cara al frente, óvalo CARBON INK sacado de la foto. Caja detrás a la derecha: cara frontal y tapa rectificadas de su foto; costados del mismo tono. Vidrio sin refracción.",
-  "hoja": "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/hoja.jpg",
+  "diferencias": "Modelo de las Rosa aprobadas con celuloide lila, blanco y verde olivo de su foto y banda de oro con Laban; jaspeado generado.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a8502d42ca27507611cb495/hoja.jpg",
   "renders_web": [
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/renders_web/6afbceab9916ea11a21168c2-frente.webp",
-   "pruebas/ocultas-2026-12-22/6afbceab9916ea11a21168c2/renders_web/6afbceab9916ea11a21168c2-tres_cuartos.webp"
+   "pruebas/ocultas-2026-12-22/6a8502d42ca27507611cb495/renders_web/6a8502d42ca27507611cb495-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a8502d42ca27507611cb495/renders_web/6a8502d42ca27507611cb495-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a8502d42ca27507611cb495/renders_web/6a8502d42ca27507611cb495-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a8502d42ca27507611cb495/renders_web/6a8502d42ca27507611cb495-plumin.webp"
+  ]
+ },
+ {
+  "id": "6a8501624b597d03b93da981",
+  "nombre": "Laban Galileo Rose Gold",
+  "glb": "pruebas/ocultas-2026-12-22/6a8501624b597d03b93da981/laban_galileo_rose_gold.glb",
+  "peso": 670612,
+  "estado": "parecida",
+  "diferencias": "Modelo de la Galileo aprobada en oro rosa con fondo marfil, jaula plateada, rosca y remate de resina marfil y plumín de oro; mismo dibujo de jaula.",
+  "hoja": "pruebas/ocultas-2026-12-22/6a8501624b597d03b93da981/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a8501624b597d03b93da981/renders_web/6a8501624b597d03b93da981-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a8501624b597d03b93da981/renders_web/6a8501624b597d03b93da981-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a8501624b597d03b93da981/renders_web/6a8501624b597d03b93da981-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a8501624b597d03b93da981/renders_web/6a8501624b597d03b93da981-plumin.webp"
   ]
  }
 ]
