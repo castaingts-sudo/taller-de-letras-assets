@@ -73,5 +73,20 @@
    "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-capuchon.webp",
    "pruebas/ocultas-2026-12-22/6a85014c70f122da033354ea/renders_web/6a85014c70f122da033354ea-plumin.webp"
   ]
+ },
+ {
+  "id": "6a85039d6504591bd9b45243",
+  "nombre": "Laban Taroko Emerald Green",
+  "glb": "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/laban_taroko_emerald.glb",
+  "peso": 369420,
+  "estado": "parecida",
+  "diferencias": "Jaspeado verde generado con la paleta de la foto; medallón del plumín simplificado; la foto _1 de la ficha muestra la versión rollerball, comparé con la _2 (pluma fuente).",
+  "hoja": "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/hoja.jpg",
+  "renders_web": [
+   "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/renders_web/6a85039d6504591bd9b45243-cerrada.webp",
+   "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/renders_web/6a85039d6504591bd9b45243-abierta.webp",
+   "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/renders_web/6a85039d6504591bd9b45243-capuchon.webp",
+   "pruebas/ocultas-2026-12-22/6a85039d6504591bd9b45243/renders_web/6a85039d6504591bd9b45243-plumin.webp"
+  ]
  }
 ]
